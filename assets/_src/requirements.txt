@@ -1,0 +1,4 @@
+# Dépendance de développement de gen_visuels.py (bannière et séparateur du
+# README). Aucune action GitHub ne l'installe : les outils de validation
+# (outils/) n'utilisent que la bibliothèque standard de Python et de Ruby.
+fonttools==4.69.1

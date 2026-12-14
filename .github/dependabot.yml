@@ -1,0 +1,18 @@
+# Tient à jour les actions GitHub, épinglées par SHA dans .github/workflows/,
+# et la dépendance de développement du générateur de visuels.
+# Une seule proposition groupée par écosystème et par mois : assez pour suivre
+# les correctifs de sécurité, pas assez pour noyer le dépôt.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ['*']
+
+  - package-ecosystem: pip
+    directory: /assets/_src
+    schedule:
+      interval: monthly
