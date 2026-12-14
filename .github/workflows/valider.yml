@@ -33,15 +33,15 @@ jobs:
   valider:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
           fetch-depth: 0
 
-      - uses: ruby/setup-ruby@v1
+      - uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
         with:
           ruby-version: '3.3'
 
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
         with:
           python-version: '3.12'
 
@@ -51,8 +51,10 @@ jobs:
       # passer une regression sur les 123 autres. Cela coute 1,6 s.
       - name: Lister les fichiers à valider
         id: fichiers
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
         run: |
-          base="${{ github.event.pull_request.base.sha }}"
+          base="$BASE"
           outillage=$(git diff --name-only "$base" HEAD \
                       -- 'outils/check_trad.rb' 'outils/*.tbl' \
                          'outils/glyphes_disponibles.json' 'docs/Dictionnaire.md' || true)
@@ -83,13 +85,18 @@ jobs:
       # traductions par du vide — c'est ce que fait une copie périmée d'un
       # fork, et ça efface le travail des autres à la fusion.
       - name: Valider
+        env:
+          LISTE: ${{ steps.fichiers.outputs.liste }}
+          BASE: ${{ github.event.pull_request.base.sha }}
         run: |
-          liste="${{ steps.fichiers.outputs.liste }}"
+          liste="$LISTE"
           if [ -z "$(echo "$liste" | tr -d '[:space:]')" ]; then
             echo "aucun fichier de traduction à valider"
             exit 0
           fi
-          echo "$liste" | xargs ruby outils/check_trad.rb --annoter             --base "${{ github.event.pull_request.base.sha }}"
+          # `-d '\n'` : chaque ligne est exactement un argument, donc un nom de
+          # fichier venu d'un fork (espaces, guillemets) ne peut pas devenir une option.
+          echo "$liste" | xargs -d '\n' ruby outils/check_trad.rb --annoter --base "$BASE"
 
       # Les noms d'objets ne se contredisent-ils pas d'un fichier a l'autre ?
       # Sur TOUT le corpus, parce qu'une incoherence se voit en rapprochant
@@ -158,14 +165,16 @@ jobs:
         if: always()
         env:
           DEPOT: ${{ github.server_url }}/${{ github.repository }}
+          LISTE: ${{ steps.fichiers.outputs.liste }}
+          BASE: ${{ github.event.pull_request.base.sha }}
         run: |
-          liste="${{ steps.fichiers.outputs.liste }}"
+          liste="$LISTE"
           [ -z "$(echo "$liste" | tr -d '[:space:]')" ] && exit 0
           {
             echo "## Validation"
             echo
             echo '```text'
-            echo "$liste" | xargs ruby outils/check_trad.rb               --base "${{ github.event.pull_request.base.sha }}" 2>&1 || true
+            echo "$liste" | xargs -d '\n' ruby outils/check_trad.rb --base "$BASE" 2>&1 || true
             echo '```'
             echo
             echo "Le détail des messages est expliqué dans [la FAQ]($DEPOT/blob/main/docs/FAQ.md)."

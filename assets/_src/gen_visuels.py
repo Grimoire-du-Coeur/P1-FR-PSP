@@ -12,7 +12,7 @@ du README via <img>, ce qui bloque toute police externe, et un <text>
 vivant s'afficherait différemment selon l'OS. Les animations sont en CSS ;
 avec « réduire les animations », tout s'affiche à l'arrêt.
 
-Dépendance de développement : fontTools (pip install fonttools).
+Dépendance de développement : fontTools (pip install -r assets/_src/requirements.txt).
 """
 
 # Les gabarits SVG ci-dessous sont des lignes longues par nature : les couper
