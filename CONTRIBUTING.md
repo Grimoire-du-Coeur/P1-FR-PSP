@@ -299,6 +299,10 @@ ta proposition et on passe à la suite.
 Ouvre une [issue](../../issues/new/choose) avec la capture d'écran et, si tu
 l'as, l'identifiant de la réplique. Pas besoin de savoir la corriger.
 
+Tu testes un correctif sur toute une session ? Le gabarit **Bêta test** de la même
+page regroupe tout dans une seule issue : version du correctif, émulateur ou
+console, passage joué, et une capture par problème.
+
 ---
 
 ## Ce que tu acceptes en contribuant

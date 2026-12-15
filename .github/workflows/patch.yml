@@ -36,8 +36,9 @@ jobs:
         # fabrique a partir de l'ensemble, et un fichier d'EBOOT, de donjon ou
         # de negociation casse se verrait en jeu, pas ici. Les fichiers
         # techniques (prefixe _) ne sont pas des traductions.
+        # `-d '\n'` : une ligne = un argument, comme dans valider.yml.
         run: |
-          git ls-files 'trad/**.json' | grep -v '/_' | xargs ruby outils/check_trad.rb
+          git ls-files 'trad/**.json' | grep -v '/_' | xargs -d '\n' ruby outils/check_trad.rb
 
       # Bloquant, ici : une version qui nomme un objet de deux facons est un
       # bug qu'on expedie, et le joueur le verra entre son inventaire et un

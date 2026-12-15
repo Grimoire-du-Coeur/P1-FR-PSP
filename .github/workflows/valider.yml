@@ -5,6 +5,11 @@
 # presque toutes, puisque « modifier ce fichier » depuis le navigateur crée un
 # fork — donne au robot un jeton en lecture seule, avec lequel il ne peut pas
 # commenter. Les annotations, elles, passent toujours.
+#
+# Après chaque fusion sur `main`, les mêmes contrôles tournent sur TOUT le
+# corpus : une proposition n'est validée que sur ses fichiers, et deux
+# propositions justes séparément peuvent se contredire une fois réunies (place
+# d'un démon, noms d'objets).
 name: Valider les traductions
 
 on:
@@ -25,6 +30,31 @@ on:
       - 'outils/tics_personnages.json'
       - 'outils/noms_tolerances.json'
       - 'docs/Dictionnaire.md'
+      - 'outils/tests/**'
+      - '.github/workflows/valider.yml'
+
+  # Mêmes chemins que ci-dessus : garder les deux listes identiques. Sans ce
+  # filtre, chaque commit du robot du suivi relancerait la validation.
+  push:
+    branches: [main]
+    paths:
+      - 'trad/**.json'
+      # Le validateur et le dictionnaire qu'il lit : les changer peut casser la
+      # validation de TOUS les fichiers, pas seulement de ceux qu'on modifie.
+      - 'outils/check_trad.rb'
+      - 'outils/*.tbl'
+      - 'outils/glyphes_disponibles.json'
+      - 'outils/coherence_noms.py'
+      - 'outils/largeur_pixels.py'
+      - 'outils/largeurs_glyphes.json'
+      - 'outils/relire_fautes.py'
+      - 'outils/fautes_tolerees.json'
+      - 'outils/voix_personnages.py'
+      - 'outils/tics_personnages.json'
+      - 'outils/noms_tolerances.json'
+      - 'docs/Dictionnaire.md'
+      - 'outils/tests/**'
+      - '.github/workflows/valider.yml'
 
 permissions:
   contents: read
@@ -53,18 +83,24 @@ jobs:
         id: fichiers
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
+          EVENEMENT: ${{ github.event_name }}
         run: |
           base="$BASE"
-          outillage=$(git diff --name-only "$base" HEAD \
-                      -- 'outils/check_trad.rb' 'outils/*.tbl' \
-                         'outils/glyphes_disponibles.json' 'docs/Dictionnaire.md' || true)
-          if [ -n "$outillage" ]; then
-            echo "outillage modifié — validation de tout le dépôt :"
-            echo "$outillage"
+          if [ "$EVENEMENT" != "pull_request" ]; then
+            echo "poussée sur main — validation de tout le dépôt"
             liste=$(git ls-files 'trad/**.json' | grep -v '/_' || true)
           else
-            liste=$(git diff --name-only --diff-filter=d "$base" HEAD -- 'trad/**.json' \
-                    | grep -v '/_' || true)
+            outillage=$(git diff --name-only "$base" HEAD \
+                        -- 'outils/check_trad.rb' 'outils/*.tbl' \
+                           'outils/glyphes_disponibles.json' 'docs/Dictionnaire.md' || true)
+            if [ -n "$outillage" ]; then
+              echo "outillage modifié — validation de tout le dépôt :"
+              echo "$outillage"
+              liste=$(git ls-files 'trad/**.json' | grep -v '/_' || true)
+            else
+              liste=$(git diff --name-only --diff-filter=d "$base" HEAD -- 'trad/**.json' \
+                      | grep -v '/_' || true)
+            fi
           fi
           echo "liste<<FIN" >> "$GITHUB_OUTPUT"
           echo "$liste" >> "$GITHUB_OUTPUT"
@@ -96,7 +132,10 @@ jobs:
           fi
           # `-d '\n'` : chaque ligne est exactement un argument, donc un nom de
           # fichier venu d'un fork (espaces, guillemets) ne peut pas devenir une option.
-          echo "$liste" | xargs -d '\n' ruby outils/check_trad.rb --annoter --base "$BASE"
+          options=(--annoter)
+          # Sur push il n'y a pas de branche cible : pas de `--base`, jamais `--base ""`.
+          if [ -n "$BASE" ]; then options+=(--base "$BASE"); fi
+          echo "$liste" | xargs -d '\n' ruby outils/check_trad.rb "${options[@]}"
 
       # Les noms d'objets ne se contredisent-ils pas d'un fichier a l'autre ?
       # Sur TOUT le corpus, parce qu'une incoherence se voit en rapprochant
@@ -170,12 +209,33 @@ jobs:
         run: |
           liste="$LISTE"
           [ -z "$(echo "$liste" | tr -d '[:space:]')" ] && exit 0
+          options=()
+          if [ -n "$BASE" ]; then options+=(--base "$BASE"); fi
           {
             echo "## Validation"
             echo
             echo '```text'
-            echo "$liste" | xargs -d '\n' ruby outils/check_trad.rb --base "$BASE" 2>&1 || true
+            echo "$liste" | xargs -d '\n' ruby outils/check_trad.rb "${options[@]}" 2>&1 || true
             echo '```'
             echo
             echo "Le détail des messages est expliqué dans [la FAQ]($DEPOT/blob/main/docs/FAQ.md)."
           } >> "$GITHUB_STEP_SUMMARY"
+
+  # Les contrôleurs se contrôlent aussi : de tout petits fichiers dont on
+  # connaît le verdict d'avance. Un outil qui se met à tout accepter ne fait
+  # aucun bruit, et c'est le pire des silences.
+  outils:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+
+      - uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
+        with:
+          ruby-version: '3.3'
+
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: '3.12'
+
+      - name: Tester les outils
+        run: python -m unittest discover -s outils/tests -v
