@@ -367,7 +367,8 @@ Comment la tenir :
   la différence ;
 - un gabarit d'issue pour les remontées, avec capture d'écran, lieu dans le jeu
   et sauvegarde si possible. Une remontée sans capture coûte une heure à
-  retrouver ;
+  retrouver. Il existe : c'est le gabarit
+  [« Bêta test »](../../../issues/new/choose) ;
 - ce qu'on cherche nommément : du texte coupé à l'écran, un fichier entier
   resté en anglais (symptôme d'un bloc qui déborde encore), un nom d'objet
   incohérent entre deux endroits, un plantage.

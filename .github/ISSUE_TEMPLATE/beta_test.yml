@@ -1,0 +1,78 @@
+# Le compte rendu d'une session de bêta test : une issue par session, sur le
+# modèle de la première remontée (#130) — une capture, une ligne, et on recommence.
+name: Bêta test
+description: Compte rendu d'une session de jeu avec le correctif — ce qui a été testé, ce qui cloche
+title: '[Bêta] '
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de tester. Une issue par session de jeu : tout ce que tu as vu, au même endroit.
+        **Ne joins jamais l'ISO ni un fichier du jeu** : des captures suffisent.
+  - type: input
+    id: version
+    attributes:
+      label: Version du correctif
+      description: Le numéro de la version ou, à défaut, la date du correctif que tu as appliqué.
+      placeholder: 'v0.2, ou correctif du 12/12/2026'
+    validations:
+      required: true
+  - type: dropdown
+    id: plateforme
+    attributes:
+      label: Émulateur ou console
+      options:
+        - PPSSPP (Windows, macOS, Linux)
+        - PPSSPP (Android, iOS)
+        - PSP
+        - PS Vita (Adrenaline)
+        - Autre (précise ci-dessous)
+    validations:
+      required: true
+  - type: input
+    id: reglages
+    attributes:
+      label: Version et réglages
+      description: Version de PPSSPP, remplacement de textures activé ou non, pack HD installé ou non. Les accents en dépendent.
+      placeholder: 'PPSSPP 1.19, remplacement de textures activé, pack HD'
+    validations:
+      required: false
+  - type: input
+    id: passage
+    attributes:
+      label: Chapitre ou lieu
+      description: D'où à où tu as joué.
+      placeholder: "De l'intro à l'invocation des Personae (hôpital)"
+    validations:
+      required: true
+  - type: textarea
+    id: teste
+    attributes:
+      label: Ce que tu as testé
+      description: Dialogues, menus, combats, négociations, boutiques, sauvegarde…
+    validations:
+      required: true
+  - type: textarea
+    id: problemes
+    attributes:
+      label: Problèmes rencontrés
+      description: |
+        Un problème à la fois : la capture d'écran (glisse-la dans le champ), puis une ligne qui dit ce qui cloche.
+        On cherche surtout : texte coupé, texte resté en anglais, nom incohérent d'un endroit à l'autre, accent mal dessiné, plantage.
+        Rien vu ? Écris « Rien à signaler » : c'est aussi une information.
+      placeholder: |
+        (capture)
+        Le nom de Yukino s'affiche « je commence ».
+
+        (capture)
+        Après Philemon, une réplique est restée en anglais.
+    validations:
+      required: true
+  - type: textarea
+    id: remarques
+    attributes:
+      label: Autre chose ?
+      description: Une impression générale, une blague qui tombe à plat, un nom qui sonne faux. Si tu as une sauvegarde proche d'un problème, dis-le.
+    validations:
+      required: false
