@@ -19,6 +19,8 @@
 
 </div>
 
+**Page du projet : [personalegrimoireducoeur.fr/p1](https://personalegrimoireducoeur.fr/p1/)**
+
 <img src="assets/persona-psp.jpg" align="right" width="220" alt="Shin Megami Tensei: Persona (PSP)">
 
 **Traduction française de *Shin Megami Tensei: Persona*** (PSP, version
@@ -176,6 +178,10 @@ besoin du jeu pour contribuer, mais si tu l'as :
 
 **Aucune ISO n'est distribuée ici, et il n'en sera jamais distribué.**
 
+Quand le correctif sortira, la marche à suivre sera sur [la page du projet](https://personalegrimoireducoeur.fr/p1/), et il pourra aussi
+s'appliquer dans [le patcher en ligne](https://personalegrimoireducoeur.fr/patcher/), sans rien installer. Pour régler
+PPSSPP, il y a le [guide PPSSPP](https://personalegrimoireducoeur.fr/guide-ppsspp/).
+
 ## Structure
 
 ```text
@@ -213,3 +219,10 @@ L'illustration de couverture et les captures d'écran appartiennent à
 Atlus / SEGA ; elles ne sont reproduites qu'à titre d'identification du jeu.
 La traduction française, elle, est publiée sous
 [CC BY-NC-SA 4.0](LICENSE). Le texte anglais d'origine appartient à Atlus.
+
+## Liens
+
+- [Page du projet](https://personalegrimoireducoeur.fr/p1/)
+- [Fiche du jeu](https://personalegrimoireducoeur.fr/jeux/persona-1-psp-fr/)
+- [Patcher en ligne](https://personalegrimoireducoeur.fr/patcher/)
+- [Guide PPSSPP](https://personalegrimoireducoeur.fr/guide-ppsspp/)
