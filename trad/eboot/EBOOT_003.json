@@ -38,14 +38,14 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2C07A4",
     "en": "Equip{SAUT}",
-    "fr": "Équiper{SAUT}",
+    "fr": "Armer{SAUT}",
     "max": 5,
     "_occurrences": 2
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2C07B0",
     "en": "Cancel{SAUT}",
-    "fr": "Annuler{SAUT}",
+    "fr": "Retour{SAUT}",
     "max": 6,
     "_occurrences": 4
   },
@@ -88,7 +88,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2C0884",
     "en": "A few.{SAUT}",
-    "fr": "Un peu.{SAUT}",
+    "fr": "Peu.{SAUT}",
     "max": 6
   },
   {
@@ -112,7 +112,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2C08D8",
     "en": "Yeah.{SAUT}",
-    "fr": "Ouais.{SAUT}",
+    "fr": "Oui.{SAUT}",
     "max": 5
   },
   {
@@ -258,7 +258,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2C0B92",
     "en": "[0000]Fight Hariti{SAUT}",
-    "fr": "[0000]Battre Hariti{SAUT}",
+    "fr": "Battre Hariti{SAUT}",
     "max": 12
   },
   {
@@ -439,14 +439,14 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2C0F36",
     "en": "Controls{SAUT}",
-    "fr": "Commandes{SAUT}",
+    "fr": "Touches{SAUT}",
     "max": 8,
     "_occurrences": 2
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2C0F48",
     "en": "Tips{SAUT}",
-    "fr": "Astuces{SAUT}",
+    "fr": "Aide{SAUT}",
     "max": 4
   },
   {
@@ -520,7 +520,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2C10CE",
     "en": "[0000][0000][0000][0000][0000]Kind woman(*TERMINATOR*)",
-    "fr": "[0000][0000][0000][0000][0000]Femme douce(*TERMINATOR*)",
+    "fr": "[0000][0000][0000][0000]Femme douce(*TERMINATOR*)",
     "max": 10
   },
   {
@@ -532,7 +532,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2C1132",
     "en": "[0000]Angry man(*TERMINATOR*)",
-    "fr": "[0000]Homme fâché(*TERMINATOR*)",
+    "fr": "[0000]Furieux(*TERMINATOR*)",
     "max": 9
   },
   {

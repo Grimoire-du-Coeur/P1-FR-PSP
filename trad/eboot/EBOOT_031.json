@@ -1,5 +1,107 @@
 [
   {
+    "id": "EBOOT.BIN:BE2:OFF_2ACC0C",
+    "en": "Snappish{FERME}",
+    "fr": "Hargneux{FERME}",
+    "max": 8
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2ACC1E",
+    "en": " Timid{FERME}",
+    "fr": "Timide{FERME}",
+    "max": 6
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2ACC2C",
+    "en": "Forceful{FERME}",
+    "fr": "Brutal{FERME}",
+    "max": 8
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2ACC3E",
+    "en": " Gloomy{FERME}",
+    "fr": " Morose{FERME}",
+    "max": 7
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2ACC4E",
+    "en": " Joyful{FERME}",
+    "fr": " Joyeux{FERME}",
+    "max": 7
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2ACC5E",
+    "en": " Foolish{FERME}",
+    "fr": " Idiot{FERME}",
+    "max": 8
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2ACC70",
+    "en": "Wise{FERME}",
+    "fr": "Sage{FERME}",
+    "max": 4
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2ACC82",
+    "en": " > Obtained a Life Stone.{FERME}",
+    "fr": "> Obtenu: Pierre de vie.{FERME}",
+    "max": 25
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2ACCD0",
+    "en": "No(*RESPONSE*) Yes(*RESPONSE*)Ignore(*RESPONSE*) Answer(*RESPONSE*) ......(*RESPONSE*) Wait a minute!(*RESPONSE*) ",
+    "fr": "Non(*RESPONSE*) Oui(*RESPONSE*)Ignorer(*RESPONSE*) Répondre(*RESPONSE*)......(*RESPONSE*)Une minute!(*RESPONSE*) ",
+    "max": 42
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2ACDC0",
+    "en": "Think again.(*RESPONSE*) Alright.(*RESPONSE*) I can't give you any.(*RESPONSE*)It's yours.(*RESPONSE*)No way.(*RESPONSE*)Oh, all right.(*RESPONSE*) Get your own.(*RESPONSE*)Here, take it.(*RESPONSE*) Nope! Nuh-uh!(*RESPONSE*)Fiiiine...(*RESPONSE*) No way! Get lost!(*RESPONSE*)Here y'go!(*RESPONSE*) No.(*RESPONSE*)Yes.(*RESPONSE*) I'm afraid not.(*RESPONSE*)Here you are.(*RESPONSE*)Screw that!(*RESPONSE*)Oh well, sure.(*RESPONSE*) You don't get any.(*RESPONSE*) Take it!(*RESPONSE*) Out of the question.(*RESPONSE*) Very well.(*RESPONSE*) It's not for you.(*RESPONSE*)Very well, take it.(*RESPONSE*)No. Way.(*RESPONSE*) Okay.(*RESPONSE*)Eh, never mind.(*RESPONSE*)Take it, you thief!(*RESPONSE*)No!(*RESPONSE*)Okay!(*RESPONSE*)You can't have any!(*RESPONSE*)Sure, here you go.(*RESPONSE*) Don't give(*RESPONSE*) Give(*RESPONSE*) ",
+    "fr": "Repense-y.(*RESPONSE*) D'accord.(*RESPONSE*) Je peux rien donner.(*RESPONSE*)C'est à toi.(*RESPONSE*)Jamais.(*RESPONSE*)Bon, d'accord.(*RESPONSE*) Trouve le tien.(*RESPONSE*)Tiens, prends.(*RESPONSE*) Non! Nan-nan!(*RESPONSE*)Booon...(*RESPONSE*) Jamais! Dégage!(*RESPONSE*)Et voilà!(*RESPONSE*) Non.(*RESPONSE*)Oui.(*RESPONSE*) Désolé, non.(*RESPONSE*)Tiens, voilà.(*RESPONSE*)Tu rêves!(*RESPONSE*)Bon, allez.(*RESPONSE*) Tu n'auras rien.(*RESPONSE*) Prends!(*RESPONSE*) Hors de question.(*RESPONSE*) Très bien.(*RESPONSE*) Pas pour toi.(*RESPONSE*)Très bien, prends.(*RESPONSE*)Ja. Mais.(*RESPONSE*) Entendu.(*RESPONSE*)Bah, laisse.(*RESPONSE*)Prends, voleur!(*RESPONSE*)Non!(*RESPONSE*)Oui!(*RESPONSE*)Tu n'auras rien!(*RESPONSE*)Tiens, voilà.(*RESPONSE*) Refuser(*RESPONSE*) Donner(*RESPONSE*) ",
+    "max": 424
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2AD1C0",
+    "en": "Get out of my sight.(*RESPONSE*) Pay me a tribute.(*RESPONSE*)I want a spell card.(*RESPONSE*) Get outta here.(*RESPONSE*)Fork something over.(*RESPONSE*) Spell card. Now.(*RESPONSE*) Just go already!(*RESPONSE*) Like, gimme an item!(*RESPONSE*) Um, a spell card?(*RESPONSE*)Be on your way.(*RESPONSE*)May I have an item?(*RESPONSE*)A spell card, please.(*RESPONSE*)Get outta here!(*RESPONSE*)Gimme what you got.(*RESPONSE*)Spell card! Hit me!(*RESPONSE*)Leave my sight.(*RESPONSE*)Compensate me.(*RESPONSE*) I need a spell card.(*RESPONSE*) Get outta here!(*RESPONSE*)Give me your stuff!(*RESPONSE*)Spell card! Now!(*RESPONSE*) Go away!(*RESPONSE*) I want something.(*RESPONSE*)Spell card, please!(*RESPONSE*)Get out of here.(*RESPONSE*) Give me something.(*RESPONSE*) I want a spell card!(*RESPONSE*) ",
+    "fr": "Hors de ma vue.(*RESPONSE*) Paie ton tribut.(*RESPONSE*)Une carte de sort.(*RESPONSE*) Dégage d'ici.(*RESPONSE*)Allonge la monnaie.(*RESPONSE*) Carte de sort. Là.(*RESPONSE*) Allez, dégage!(*RESPONSE*) Genre, file un truc!(*RESPONSE*) Euh, une carte de sort?(*RESPONSE*)Va ton chemin.(*RESPONSE*)Un objet, peut-être?(*RESPONSE*)Une carte de sort, oui.(*RESPONSE*)Dégage d'ici!(*RESPONSE*)File ce que tu as.(*RESPONSE*)Carte de sort! Vas-y!(*RESPONSE*)Quitte ma vue.(*RESPONSE*)Dédommage-moi.(*RESPONSE*) Une carte de sort, vite.(*RESPONSE*) Dégage d'ici!(*RESPONSE*)File-moi tes trucs!(*RESPONSE*)Carte de sort! Vite!(*RESPONSE*) Va-t'en!(*RESPONSE*) Je veux un truc.(*RESPONSE*)Carte de sort, merci!(*RESPONSE*)Sors d'ici.(*RESPONSE*) Donne-moi un truc.(*RESPONSE*) Je veux une carte!(*RESPONSE*) ",
+    "max": 479
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2AD6CA",
+    "en": " Reiji performed a magic trick!{FERME}",
+    "fr": " Reiji a fait un tour de magie!{FERME}",
+    "max": 31
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2AD70A",
+    "en": " > Reiji gave a loud yell!{FERME}",
+    "fr": " > Reiji a poussé un cri!{FERME}",
+    "max": 26
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2AD742",
+    "en": " Reiji threatened the demon!{FERME}",
+    "fr": " Reiji a menacé le démon!{FERME}",
+    "max": 28
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2AD77E",
+    "en": " Reiji ignored the demon!{FERME}",
+    "fr": " Reiji a ignoré le démon!{FERME}",
+    "max": 25
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2AD7B2",
+    "en": " > Yukino ignored the demon!{FERME}",
+    "fr": " > Yukino a ignoré le démon!{FERME}",
+    "max": 28
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2AD7EE",
+    "en": " Yukino scolded the demon!{FERME}",
+    "fr": " Yukino a grondé le démon!{FERME}",
+    "max": 26
+  },
+  {
     "id": "EBOOT.BIN:BE2:OFF_2AD826",
     "en": " Yukino tried a logical appeal!{FERME}",
     "fr": " Yukino a tenté de raisonner!{FERME}",
@@ -32,7 +134,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2AD956",
     "en": " > Ayase dissed the demon!{FERME}",
-    "fr": "> Ayase a insulté le démon!{FERME}",
+    "fr": "> Ayase a raillé le démon!{FERME}",
     "max": 26
   },
   {
@@ -104,13 +206,13 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2ADBFE",
     "en": " Nanjo tried bribing the demon with{SAUT}",
-    "fr": "Nanjo a tenté de soudoyer le démon avec{SAUT}",
+    "fr": "Nanjo a voulu acheter le démon d'un{SAUT}",
     "max": 35
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2ADC46",
     "en": "an item!{FERME}",
-    "fr": "un objet!{FERME}",
+    "fr": "cadeau!{FERME}",
     "max": 8
   },
   {
@@ -146,7 +248,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2ADD72",
     "en": " > Maki made something up!{FERME}",
-    "fr": "> Maki a raconté un bobard!{FERME}",
+    "fr": "> Maki a sorti un bobard!{FERME}",
     "max": 26
   },
   {
@@ -194,7 +296,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2B1C94",
     "en": "Agastya Tree{FERME}",
-    "fr": "Arbre Agastya{FERME}",
+    "fr": "Agastya{FERME}",
     "max": 12
   },
   {
@@ -518,113 +620,5 @@
     "fr": "             Classe 3-7{FERME}",
     "max": 23,
     "_occurrences": 2
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2B6688",
-    "en": "              Boxing Club{FERME}",
-    "fr": "             Club de boxe{FERME}",
-    "max": 25,
-    "_occurrences": 2
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2B66BC",
-    "en": "            Archery Club{FERME}",
-    "fr": "     Club de tir à l'arc{FERME}",
-    "max": 24,
-    "_occurrences": 2
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2B674E",
-    "en": "           Art Room{FERME}",
-    "fr": "        Salle d'art{FERME}",
-    "max": 19
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2B6776",
-    "en": "               Gym{FERME}",
-    "fr": "               Gym{FERME}",
-    "max": 18
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2B679C",
-    "en": "                    Class 3-3{FERME}",
-    "fr": "                   Classe 3-3{FERME}",
-    "max": 29
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2B67D8",
-    "en": "              Class 1-2{FERME}",
-    "fr": "             Classe 1-2{FERME}",
-    "max": 23,
-    "_occurrences": 2
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2B6808",
-    "en": "              Class 1-6{FERME}",
-    "fr": "             Classe 1-6{FERME}",
-    "max": 23,
-    "_occurrences": 2
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2B6838",
-    "en": "              Class 2-2{FERME}",
-    "fr": "             Classe 2-2{FERME}",
-    "max": 23,
-    "_occurrences": 2
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2B6868",
-    "en": "              Principal's Office{FERME}",
-    "fr": "             Bureau du proviseur{FERME}",
-    "max": 32
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2B68AA",
-    "en": "     Gym Stage{FERME}",
-    "fr": "  Scène du gym{FERME}",
-    "max": 14
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2B68C8",
-    "en": "              1F Entrance Hall{FERME}",
-    "fr": "              RC Hall d'entrée{FERME}",
-    "max": 30
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2B6906",
-    "en": "       Gym Storage{FERME}",
-    "fr": "   Débarras du gym{FERME}",
-    "max": 18
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2B6A7E",
-    "en": "           SEBEC Building{FERME}",
-    "fr": "           Immeuble SEBEC{FERME}",
-    "max": 25
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2B6AB2",
-    "en": "         Kaneda Mansion{FERME}",
-    "fr": "         Manoir Kaneda{FERME}",
-    "max": 23
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2B6B20",
-    "en": "  Agastya Tree{FERME}",
-    "fr": " Arbre Agastya{FERME}",
-    "max": 14,
-    "_occurrences": 2
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2B6B6E",
-    "en": "           Entrance{FERME}",
-    "fr": "           Entrée{FERME}",
-    "max": 19
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2B6B96",
-    "en": "               Exhibition Room{FERME}",
-    "fr": "            Salle d'exposition{FERME}",
-    "max": 30
   }
 ]

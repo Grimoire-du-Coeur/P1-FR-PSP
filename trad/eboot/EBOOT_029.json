@@ -1,5 +1,89 @@
 [
   {
+    "id": "EBOOT.BIN:BE2:OFF_2A97E2",
+    "en": "Only one of us is gonna die of old age,{SAUT}",
+    "fr": "Un seul de nous mourra de vieillesse,{SAUT}",
+    "max": 39
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2A9832",
+    "en": "and it ain't you... Go to hell!{FERME}",
+    "fr": "et pas toi... Va en enfer!{FERME}",
+    "max": 31
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2A9882",
+    "en": "This isn't your lucky day... You won't{SAUT}",
+    "fr": "Pas ton jour de chance... Tu sortiras{SAUT}",
+    "max": 38
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2A98D0",
+    "en": "be leaving here alive.{FERME}",
+    "fr": "pas d'ici vivant.{FERME}",
+    "max": 22
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2A98FE",
+    "en": " > Reiji is thinking of an unrelated{SAUT}",
+    "fr": " > Reiji pense à tout autre{SAUT}",
+    "max": 36
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2A9948",
+    "en": "thing.{FERME}",
+    "fr": "chose.{FERME}",
+    "max": 6
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2A9956",
+    "en": " > Reiji whistles to himself.{FERME}",
+    "fr": " > Reiji sifflote.{FERME}",
+    "max": 29
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2A99C0",
+    "en": "I should decide soon which photo I'm{SAUT}",
+    "fr": "Je devrais choisir quelle photo je{SAUT}",
+    "max": 36
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2A9A0A",
+    "en": "going to enter in the next contest...{FERME}",
+    "fr": "présente au prochain concours...{FERME}",
+    "max": 37
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2A9A68",
+    "en": "Hm...? Did I remember to turn the lights{SAUT}",
+    "fr": "Hm...? J'ai bien éteint la lumière en{SAUT}",
+    "max": 40
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2A9ABA",
+    "en": "off when I left?{FERME}",
+    "fr": "partant?{FERME}",
+    "max": 16
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2A9AEC",
+    "en": "Hmm... what should I make for dinner...?{FERME}",
+    "fr": "Hmm... je fais quoi à dîner, ce soir...?{FERME}",
+    "max": 40
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2A9B50",
+    "en": "Stay quiet for once and listen to what{SAUT}",
+    "fr": "Tais-toi une seconde et écoute ce que{SAUT}",
+    "max": 38
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2A9B9E",
+    "en": "others have to say!{ATTENTE}",
+    "fr": "les autres disent!{ATTENTE}",
+    "max": 19
+  },
+  {
     "id": "EBOOT.BIN:BE2:OFF_2A9BD8",
     "en": "And don't you make fun of them, or I'll{SAUT}",
     "fr": "Et te moque pas d'eux, ou je te le{SAUT}",
@@ -14,7 +98,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A9C60",
     "en": "Stop whining! No one likes it!{FERME}",
-    "fr": "Arrête de geindre! C'est lourd!{FERME}",
+    "fr": "Arrête de geindre! T'es lourd!{FERME}",
     "max": 30
   },
   {
@@ -50,13 +134,13 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A9E18",
     "en": "already.{FERME}",
-    "fr": "comme ça.{FERME}",
+    "fr": "partout.{FERME}",
     "max": 8
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2A9E3C",
     "en": "Y'know, I've been thinking about the{SAUT}",
-    "fr": "Tu sais, j'ai réfléchi à la différence{SAUT}",
+    "fr": "Dis, j'ai réfléchi à la différence{SAUT}",
     "max": 36
   },
   {
@@ -110,7 +194,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2AA138",
     "en": "You'll be calling ME a demon soon.{ATTENTE}",
-    "fr": "C'est MOI que tu vas appeler démon.{ATTENTE}",
+    "fr": "C'est MOI que tu appelleras démon.{ATTENTE}",
     "max": 34
   },
   {
@@ -158,7 +242,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2AA39C",
     "en": "make me blow your brains out!{FERME}",
-    "fr": "à te faire sauter la cervelle!{FERME}",
+    "fr": "à t'exploser la cervelle!{FERME}",
     "max": 29
   },
   {
@@ -212,7 +296,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2AA64E",
     "en": "Ooooh, my chest is sore...{SAUT}",
-    "fr": "Ooooh, ma poitrine me lance...{SAUT}",
+    "fr": "Ooooh, ma poitrine...{SAUT}",
     "max": 26
   },
   {
@@ -224,7 +308,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2AA6DE",
     "en": "C'mon, don't make that awful face...{SAUT}",
-    "fr": "Allez, fais pas cette tête affreuse...{SAUT}",
+    "fr": "Allez, fais pas cette tête...{SAUT}",
     "max": 36
   },
   {
@@ -266,7 +350,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2AA91C",
     "en": "style is like, PRE-prehistoric.{FERME}",
-    "fr": "ton look genre PRÉ-préhistorique.{FERME}",
+    "fr": "ton look PRÉ-préhistorique.{FERME}",
     "max": 31
   },
   {
@@ -332,7 +416,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2AAC86",
     "en": "my sweet child.{FERME}",
-    "fr": "mon doux enfant.{FERME}",
+    "fr": "mon tout petit.{FERME}",
     "max": 15
   },
   {
@@ -350,7 +434,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2AAD46",
     "en": " > Elly sang her favorite song.{FERME}",
-    "fr": "> Elly a chanté son air préféré.{FERME}",
+    "fr": "> Elly a chanté son air favori.{FERME}",
     "max": 31
   },
   {
@@ -398,7 +482,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2AAFDA",
     "en": "can't escape?{ATTENTE}",
-    "fr": "on ne sort pas?{ATTENTE}",
+    "fr": "nul ne sort?{ATTENTE}",
     "max": 13
   },
   {
@@ -416,7 +500,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2AB0A4",
     "en": "Ah, my dear child... [FFF3]!{SAUT}",
-    "fr": "Ah, mon cher enfant... [FFF3]!{SAUT}",
+    "fr": "Ah, mon enfant... [FFF3]!{SAUT}",
     "max": 22
   },
   {
@@ -428,7 +512,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2AB0F8",
     "en": "I'm only in this human form 'cause I{SAUT}",
-    "fr": "J'ai cette forme humaine parce que j'ai{SAUT}",
+    "fr": "Cette forme humaine? C'est que j'ai{SAUT}",
     "max": 36
   },
   {
@@ -494,7 +578,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2AB406",
     "en": " > Mark danced crazy!{FERME}",
-    "fr": "> Mark s'est déchaîné!{FERME}",
+    "fr": "> Mark a tout donné!{FERME}",
     "max": 21
   },
   {
@@ -512,91 +596,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2AB4DC",
     "en": "humans and your kind.{FERME}",
-    "fr": "entre l'homme et vous.{FERME}",
+    "fr": "entre nous et vous.{FERME}",
     "max": 21
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2AB516",
-    "en": "Your beauty is... stunning.{FERME}",
-    "fr": "Votre beauté... sidérante.{FERME}",
-    "max": 27
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2AB55E",
-    "en": "You have NO idea how honored I am to{SAUT}",
-    "fr": "Vous n'imaginez PAS l'honneur que j'ai{SAUT}",
-    "max": 36
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2AB5A8",
-    "en": "speak to a demon of your status...{FERME}",
-    "fr": "de parler à un démon de votre rang...{FERME}",
-    "max": 34
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2AB5FE",
-    "en": "I've never known such a dunce!{FERME}",
-    "fr": "Je n'ai jamais vu pareil cancre!{FERME}",
-    "max": 30
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2AB64A",
-    "en": "You're an utter imbecile!{FERME}",
-    "fr": "Quel parfait imbécile!{FERME}",
-    "max": 25
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2AB68E",
-    "en": "Hmph... [FFFC]What a cretin.{FERME}",
-    "fr": "Hmph... [FFFC]Quel crétin.{FERME}",
-    "max": 22
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2AB6CE",
-    "en": "\"Good\" humans and \"evil\" demons...{SAUT}",
-    "fr": "\"Bons\" humains, \"mauvais\" démons...{SAUT}",
-    "max": 34
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2AB714",
-    "en": "Pure nonsense! Cooperation is vital!{FERME}",
-    "fr": "Absurde! La coopération est vitale!{FERME}",
-    "max": 36
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2AB76E",
-    "en": "Are you happy with your station in life?{SAUT}",
-    "fr": "Votre condition vous satisfait-elle?{SAUT}",
-    "max": 40
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2AB7C0",
-    "en": "Then act, or nothing will change!{FERME}",
-    "fr": "Alors agissez, ou rien ne changera!{FERME}",
-    "max": 33
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2AB812",
-    "en": "The masses are only truly happy when{SAUT}",
-    "fr": "Les masses ne sont vraiment heureuses{SAUT}",
-    "max": 36
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2AB85C",
-    "en": "being shepherded by the elite!{FERME}",
-    "fr": "que guidées par l'élite!{FERME}",
-    "max": 30
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2AB8AA",
-    "en": "Here, have a signed photo!{FERME}",
-    "fr": "Tenez, une photo dédicacée!{FERME}",
-    "max": 26
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2AB8EE",
-    "en": "Here, a down payment... a coin whose{SAUT}",
-    "fr": "Tenez, un acompte... une pièce dont{SAUT}",
-    "max": 36
   }
 ]

@@ -1,5 +1,38 @@
 [
   {
+    "id": "EBOOT.BIN:BE2:OFF_27A1FC",
+    "en": "Prevents escape from battle, 3 turns(*TERMINATOR*)",
+    "fr": "Empêche la fuite, 3 tours(*TERMINATOR*)",
+    "max": 36
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_27A246",
+    "en": " Summons multiple demons(*TERMINATOR*)",
+    "fr": "Invoque plusieurs démons(*TERMINATOR*)",
+    "max": 24
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_27A278",
+    "en": "Heavy Miracle damage (area)(*TERMINATOR*)",
+    "fr": "Miracle lourd (zone)(*TERMINATOR*)",
+    "max": 27,
+    "_occurrences": 2
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_27A2E8",
+    "en": "Heavy Curse damage (area)(*TERMINATOR*)",
+    "fr": "Curse lourd (zone)(*TERMINATOR*)",
+    "max": 25,
+    "_occurrences": 2
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_27A350",
+    "en": "Medium Elec damage+Shock (area)(*TERMINATOR*)",
+    "fr": "Élec moyen+Choc (zone)(*TERMINATOR*)",
+    "max": 31,
+    "_occurrences": 2
+  },
+  {
     "id": "EBOOT.BIN:BE2:OFF_27A3D0",
     "en": "Medium Blast damage (area)(*TERMINATOR*)",
     "fr": "Éclat moyen (zone)(*TERMINATOR*)",
@@ -83,7 +116,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_27A83C",
     "en": "Lowers experience (1 foe)(*TERMINATOR*)",
-    "fr": "Baisse expérience (1 enn.)(*TERMINATOR*)",
+    "fr": "Baisse l'EXP (1 enn.)(*TERMINATOR*)",
     "max": 25
   },
   {
@@ -575,38 +608,5 @@
     "en": "                                                                            Absorb: 100% Blast{SAUT}",
     "fr": "                                                                          Absorbe: 100% Éclat{SAUT}",
     "max": 94
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_27C1CA",
-    "en": "Weak: Electric, Nuclear, Gravity{FERME}",
-    "fr": "Faible: Élec, Atome, Gravité{FERME}",
-    "max": 32
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_27C20C",
-    "en": "                                                                            Strong: Element, Force{SAUT}",
-    "fr": "                                                                            Fort: Éléments, Force{SAUT}",
-    "max": 98
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_27C2D2",
-    "en": "Weak: Physical{FERME}",
-    "fr": "Faible: Physique{FERME}",
-    "max": 14,
-    "_occurrences": 7
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_27C2F0",
-    "en": "                                                                                          Repel: 50% Physical{SAUT}",
-    "fr": "                                                                                       Renvoie: 50% Physique{SAUT}",
-    "max": 109,
-    "_occurrences": 3
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_27C3CC",
-    "en": "Weak: Element, Force{FERME}",
-    "fr": "Faible: Élément, Force{FERME}",
-    "max": 20,
-    "_occurrences": 9
   }
 ]

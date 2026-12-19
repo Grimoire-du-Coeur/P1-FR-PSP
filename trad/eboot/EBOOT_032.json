@@ -1,5 +1,113 @@
 [
   {
+    "id": "EBOOT.BIN:BE2:OFF_2B6688",
+    "en": "              Boxing Club{FERME}",
+    "fr": "             Club de boxe{FERME}",
+    "max": 25,
+    "_occurrences": 2
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2B66BC",
+    "en": "            Archery Club{FERME}",
+    "fr": "     Club de tir à l'arc{FERME}",
+    "max": 24,
+    "_occurrences": 2
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2B674E",
+    "en": "           Art Room{FERME}",
+    "fr": "        Salle d'art{FERME}",
+    "max": 19
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2B6776",
+    "en": "               Gym{FERME}",
+    "fr": "               Gym{FERME}",
+    "max": 18
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2B679C",
+    "en": "                    Class 3-3{FERME}",
+    "fr": "                   Classe 3-3{FERME}",
+    "max": 29
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2B67D8",
+    "en": "              Class 1-2{FERME}",
+    "fr": "             Classe 1-2{FERME}",
+    "max": 23,
+    "_occurrences": 2
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2B6808",
+    "en": "              Class 1-6{FERME}",
+    "fr": "             Classe 1-6{FERME}",
+    "max": 23,
+    "_occurrences": 2
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2B6838",
+    "en": "              Class 2-2{FERME}",
+    "fr": "             Classe 2-2{FERME}",
+    "max": 23,
+    "_occurrences": 2
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2B6868",
+    "en": "              Principal's Office{FERME}",
+    "fr": "             Bureau du proviseur{FERME}",
+    "max": 32
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2B68AA",
+    "en": "     Gym Stage{FERME}",
+    "fr": "  Scène du gym{FERME}",
+    "max": 14
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2B68C8",
+    "en": "              1F Entrance Hall{FERME}",
+    "fr": "              RC Hall d'entrée{FERME}",
+    "max": 30
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2B6906",
+    "en": "       Gym Storage{FERME}",
+    "fr": "   Débarras du gym{FERME}",
+    "max": 18
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2B6A7E",
+    "en": "           SEBEC Building{FERME}",
+    "fr": "           Immeuble SEBEC{FERME}",
+    "max": 25
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2B6AB2",
+    "en": "         Kaneda Mansion{FERME}",
+    "fr": "         Manoir Kaneda{FERME}",
+    "max": 23
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2B6B20",
+    "en": "  Agastya Tree{FERME}",
+    "fr": " Arbre Agastya{FERME}",
+    "max": 14,
+    "_occurrences": 2
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2B6B6E",
+    "en": "           Entrance{FERME}",
+    "fr": "           Entrée{FERME}",
+    "max": 19
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2B6B96",
+    "en": "               Exhibition Room{FERME}",
+    "fr": "            Salle d'exposition{FERME}",
+    "max": 30
+  },
+  {
     "id": "EBOOT.BIN:BE2:OFF_2B6BD4",
     "en": "        Agastya Tree{FERME}",
     "fr": "       Arbre Agastya{FERME}",

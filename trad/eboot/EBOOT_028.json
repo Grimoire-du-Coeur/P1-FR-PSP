@@ -1,8 +1,93 @@
 [
   {
+    "id": "EBOOT.BIN:BE2:OFF_2A59A2",
+    "en": " > The demon is scared.{FERME}",
+    "fr": " > Le démon a peur.{FERME}",
+    "max": 23
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2A59D2",
+    "en": " > The demon is terrified!{FERME}",
+    "fr": " > Le démon est terrifié!{FERME}",
+    "max": 26
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2A5A0A",
+    "en": " The demon ran away.{FERME}",
+    "fr": " Le démon a fui.{FERME}",
+    "max": 20,
+    "_occurrences": 2
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2A5A36",
+    "en": " The demon is fascinated.{FERME}",
+    "fr": " Le démon est fasciné.{FERME}",
+    "max": 25
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2A5A6A",
+    "en": " > The demon is charmed!{FERME}",
+    "fr": " > Le démon est charmé!{FERME}",
+    "max": 24
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2A5A9E",
+    "en": " But you just glared back!{FERME}",
+    "fr": " Mais vous l'avez toisé!{FERME}",
+    "max": 26
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2A5AD6",
+    "en": " The demon intimidated you!{FERME}",
+    "fr": " Le démon vous a intimidé!{FERME}",
+    "max": 27
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2A5B0E",
+    "en": " > The demon is coercing you...{FERME}",
+    "fr": "> Le démon vous menace...{FERME}",
+    "max": 31
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2A5B4E",
+    "en": " > The demon surprised you!{FERME}",
+    "fr": " > Le démon vous a surpris!{FERME}",
+    "max": 27
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2A5B86",
+    "en": " > The demon is pissed off!{FERME}",
+    "fr": " > Le démon est furieux!{FERME}",
+    "max": 27
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2A5BBE",
+    "en": " > The demon is losing it.{FERME}",
+    "fr": " > Le démon perd la tête.{FERME}",
+    "max": 26
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2A5BF6",
+    "en": " The demon is panicking!{FERME}",
+    "fr": " Le démon panique!{FERME}",
+    "max": 24
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2A5C56",
+    "en": " The demon is worked up.{FERME}",
+    "fr": " Le démon s'agite.{FERME}",
+    "max": 24
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2A5C8A",
+    "en": " Obtained the [FFF3]{SAUT}",
+    "fr": " Obtenu: [FFF3],{SAUT}",
+    "max": 14
+  },
+  {
     "id": "EBOOT.BIN:BE2:OFF_2A5CAA",
     "en": "spell card.{FERME}",
-    "fr": "carte de sort.{FERME}",
+    "fr": "une carte.{FERME}",
     "max": 11,
     "_occurrences": 2
   },
@@ -21,13 +106,13 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A5D20",
     "en": "spell card?{FERME}",
-    "fr": "carte de sort?{FERME}",
+    "fr": "la carte?{FERME}",
     "max": 11
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2A5D3A",
     "en": " You have too many spell cards!{FERME}",
-    "fr": "Vous avez trop de cartes de sort!{FERME}",
+    "fr": "Trop de cartes de sort!{FERME}",
     "max": 31
   },
   {
@@ -39,7 +124,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A5DC6",
     "en": " > The demon left.{FERME}",
-    "fr": "> Le démon s'en va.{FERME}",
+    "fr": "> Le démon part.{FERME}",
     "max": 18
   },
   {
@@ -63,7 +148,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A7D64",
     "en": "Gyahaha! Gyahaha! What's this!?{SAUT}",
-    "fr": "Gyahaha! Gyahaha! C'est quoi ça!?{SAUT}",
+    "fr": "Gyahaha! Gyaha! C'est quoi ça!?{SAUT}",
     "max": 31
   },
   {
@@ -136,7 +221,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A805A",
     "en": " ...You carry too many needless cards.[FFFC]{SAUT}",
-    "fr": "...Vous portez trop de cartes inutiles.[FFFC]{SAUT}",
+    "fr": "...Vous avez trop de cartes inutiles.[FFFC]{SAUT}",
     "max": 38,
     "_occurrences": 2
   },
@@ -150,7 +235,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A80F8",
     "en": "the situation.{FERME}",
-    "fr": "pas réglé cela.{FERME}",
+    "fr": "pas réglé ça.{FERME}",
     "max": 14,
     "_occurrences": 2
   },
@@ -187,7 +272,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A8274",
     "en": "YOU HAVE TOO MANY CARDS! [FFFC]GWAOHHHH!{SAUT}",
-    "fr": "TOI AVOIR TROP DE CARTES! [FFFC]GWAOHHHH!{SAUT}",
+    "fr": "TOI AVOIR TROP DE CARTES! [FFFC]GWAOHHH!{SAUT}",
     "max": 34
   },
   {
@@ -229,13 +314,13 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A84DE",
     "en": "hurry and throw some away, I'll do it{SAUT}",
-    "fr": "dépêches pas d'en jeter, je le fais{SAUT}",
+    "fr": "dépêches pas d'en jeter, je m'en{SAUT}",
     "max": 37
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2A852A",
     "en": "for you!{FERME}",
-    "fr": "pour toi!{FERME}",
+    "fr": "charge!{FERME}",
     "max": 8
   },
   {
@@ -247,7 +332,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A858C",
     "en": "me, throw someone else's card away.{FERME}",
-    "fr": "jette la carte de quelqu'un d'autre.{FERME}",
+    "fr": "jette la carte d'un autre.{FERME}",
     "max": 35
   },
   {
@@ -313,7 +398,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A8866",
     "en": "card away.{FERME}",
-    "fr": "d'un autre.{FERME}",
+    "fr": "d'autrui.{FERME}",
     "max": 10
   },
   {
@@ -355,7 +440,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A8A1C",
     "en": "Why you little...![FFFC]{SAUT}",
-    "fr": "Espèce de petit...![FFFC]{SAUT}",
+    "fr": "Sale petit...![FFFC]{SAUT}",
     "max": 18
   },
   {
@@ -367,7 +452,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A8A82",
     "en": "Keep the best and toss the rest!{FERME}",
-    "fr": "Garde les bonnes, jette le reste!{FERME}",
+    "fr": "Garde les bonnes, vire le reste!{FERME}",
     "max": 32
   },
   {
@@ -451,7 +536,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A94C8",
     "en": "chi alone...{FERME}",
-    "fr": "cette lampe...{FERME}",
+    "fr": "la lampe...{FERME}",
     "max": 12
   },
   {
@@ -463,7 +548,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A953E",
     "en": "off it...{FERME}",
-    "fr": "des yeux...{FERME}",
+    "fr": "des yeux.{FERME}",
     "max": 9
   },
   {
@@ -505,7 +590,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A96F4",
     "en": "dislocate your arms...{ATTENTE}",
-    "fr": "je te démets les bras...{ATTENTE}",
+    "fr": "les bras...{ATTENTE}",
     "max": 22
   },
   {
@@ -519,89 +604,5 @@
     "en": "snaps, and then I'll take your eyes...{FERME}",
     "fr": "ce qu'il craque, puis tes yeux...{FERME}",
     "max": 38
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A97E2",
-    "en": "Only one of us is gonna die of old age,{SAUT}",
-    "fr": "Un seul de nous mourra de vieillesse,{SAUT}",
-    "max": 39
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A9832",
-    "en": "and it ain't you... Go to hell!{FERME}",
-    "fr": "et c'est pas toi... Va en enfer!{FERME}",
-    "max": 31
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A9882",
-    "en": "This isn't your lucky day... You won't{SAUT}",
-    "fr": "Pas ton jour de chance... Tu sortiras{SAUT}",
-    "max": 38
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A98D0",
-    "en": "be leaving here alive.{FERME}",
-    "fr": "pas d'ici vivant.{FERME}",
-    "max": 22
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A98FE",
-    "en": " > Reiji is thinking of an unrelated{SAUT}",
-    "fr": " > Reiji pense à tout autre{SAUT}",
-    "max": 36
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A9948",
-    "en": "thing.{FERME}",
-    "fr": "chose.{FERME}",
-    "max": 6
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A9956",
-    "en": " > Reiji whistles to himself.{FERME}",
-    "fr": " > Reiji sifflote.{FERME}",
-    "max": 29
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A99C0",
-    "en": "I should decide soon which photo I'm{SAUT}",
-    "fr": "Je devrais choisir quelle photo je{SAUT}",
-    "max": 36
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A9A0A",
-    "en": "going to enter in the next contest...{FERME}",
-    "fr": "présente au prochain concours...{FERME}",
-    "max": 37
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A9A68",
-    "en": "Hm...? Did I remember to turn the lights{SAUT}",
-    "fr": "Hm...? J'ai bien éteint la lumière en{SAUT}",
-    "max": 40
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A9ABA",
-    "en": "off when I left?{FERME}",
-    "fr": "partant?{FERME}",
-    "max": 16
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A9AEC",
-    "en": "Hmm... what should I make for dinner...?{FERME}",
-    "fr": "Hmm... je fais quoi à dîner, ce soir...?{FERME}",
-    "max": 40
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A9B50",
-    "en": "Stay quiet for once and listen to what{SAUT}",
-    "fr": "Tais-toi une seconde et écoute ce que{SAUT}",
-    "max": 38
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A9B9E",
-    "en": "others have to say!{ATTENTE}",
-    "fr": "les autres disent!{ATTENTE}",
-    "max": 19
   }
 ]

@@ -11,7 +11,7 @@
 [![relecture : 4 % (11 scripts relus sur 284)](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Grimoire-du-Coeur/P1-FR-PSP/main/.github/badge_relecture.json)](SUIVI.md)
 
 [![dialogues : 100 % traduits (8 560 sur 8 572 textes)](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Grimoire-du-Coeur/P1-FR-PSP/main/.github/badge_dialogues.json)](SUIVI.md)
-[![eboot : 100 % traduits (2 956 sur 2 956 textes)](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Grimoire-du-Coeur/P1-FR-PSP/main/.github/badge_eboot.json)](SUIVI.md)
+[![eboot : 100 % traduits (2 973 sur 2 973 textes)](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Grimoire-du-Coeur/P1-FR-PSP/main/.github/badge_eboot.json)](SUIVI.md)
 [![donjons : 100 % traduits (130 sur 130 textes)](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Grimoire-du-Coeur/P1-FR-PSP/main/.github/badge_donjons.json)](SUIVI.md)
 [![négociations : 100 % traduits (12 487 sur 12 487 textes)](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Grimoire-du-Coeur/P1-FR-PSP/main/.github/badge_negociations.json)](SUIVI.md)
 [![noms : 100 % traduits (439 sur 439 textes)](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Grimoire-du-Coeur/P1-FR-PSP/main/.github/badge_noms.json)](SUIVI.md)

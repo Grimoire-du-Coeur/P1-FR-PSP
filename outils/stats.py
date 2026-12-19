@@ -108,7 +108,30 @@ def lire_relectures(chemin: Path):
     """
     fiches = {}
     try:
-        for issue in json.loads(chemin.read_text(encoding="utf-8")):
+        brut = json.loads(chemin.read_text(encoding="utf-8"))
+
+        # Deux entrees possibles, et les confondre faisait ecrire « 0 / 284 »
+        # alors que onze scripts etaient relus : la sortie BRUTE de `gh issue
+        # list` (une liste d'issues), ou l'etat DERIVE que le depot de
+        # relecture publie dans `data/etat.json` (un objet, clefs
+        # `zone__SCRIPT`). Le second fait autorite quand il est la — c'est lui
+        # que le site affiche, et deux sources qui divergent valent moins
+        # qu'une.
+        if isinstance(brut, dict) and isinstance(brut.get("scripts"), dict):
+            for cle, etat in brut["scripts"].items():
+                nom = cle.split("__", 1)[-1]
+                issues = etat.get("issues") or []
+                premiere = issues[0] if issues else {}
+                qui = nettoyer(str(premiere.get("qui", "")))
+                fiches[f"{Path(nom).stem}.json"] = {
+                    "relu": bool(etat.get("relu")),
+                    "en_cours": bool(etat.get("en_cours")),
+                    "qui": f"@{qui}" if qui else "",
+                    "numero": int(premiere.get("numero", 0) or 0),
+                }
+            return fiches
+
+        for issue in brut:
             titre = str(issue.get("title", ""))
             if ":" not in titre or not titre.lower().startswith("relecture"):
                 continue

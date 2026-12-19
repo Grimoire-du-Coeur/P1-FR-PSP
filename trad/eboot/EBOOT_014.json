@@ -301,13 +301,13 @@
   {
     "id": "EBOOT.BIN:LE_UI:OFF_1A3F64",
     "en": "Items",
-    "fr": "Objets",
+    "fr": "Objet",
     "max": 5
   },
   {
     "id": "EBOOT.BIN:LE_UI:OFF_1A3F8C",
     "en": "Equipment",
-    "fr": "Équipement",
+    "fr": "Équiper",
     "max": 9
   },
   {
@@ -337,25 +337,25 @@
   {
     "id": "EBOOT.BIN:LE_UI:OFF_1A4054",
     "en": "Use skills",
-    "fr": "User un don",
+    "fr": "Dons",
     "max": 10
   },
   {
     "id": "EBOOT.BIN:LE_UI:OFF_1A408C",
     "en": "Use items",
-    "fr": "User objet",
+    "fr": "Objets",
     "max": 9
   },
   {
     "id": "EBOOT.BIN:LE_UI:OFF_1A40C4",
     "en": "Change equipment",
-    "fr": "Changer équipement",
+    "fr": "Équipement",
     "max": 16
   },
   {
     "id": "EBOOT.BIN:LE_UI:OFF_1A40FC",
     "en": "Change／View Personas",
-    "fr": "Changer／voir Personae",
+    "fr": "Changer／voir",
     "max": 20
   },
   {
@@ -367,7 +367,7 @@
   {
     "id": "EBOOT.BIN:LE_UI:OFF_1A416C",
     "en": "View battle data",
-    "fr": "Données de combat",
+    "fr": "Données combat",
     "max": 16
   },
   {
@@ -436,7 +436,7 @@
   {
     "id": "EBOOT.BIN:LE_UI:OFF_1A4364",
     "en": "Always use weapon attacks",
-    "fr": "Toujours attaquer à l'arme",
+    "fr": "Toujours frapper à l'arme",
     "max": 25,
     "_occurrences": 2
   },
@@ -482,13 +482,13 @@
   {
     "id": "EBOOT.BIN:LE_UI:OFF_288D96",
     "en": "current unsaved data will be lost.",
-    "fr": "les données non sauvées seront perdues.",
+    "fr": "la partie non sauvée sera perdue.",
     "max": 34
   },
   {
     "id": "EBOOT.BIN:LE_UI:OFF_288DDC",
     "en": "Suspend game? The suspend save",
-    "fr": "Suspendre? La sauvegarde rapide",
+    "fr": "Arrêter? La sauvegarde rapide",
     "max": 30
   },
   {
@@ -500,7 +500,7 @@
   {
     "id": "EBOOT.BIN:LE_UI:OFF_288E68",
     "en": "Load data? Any current unsaved",
-    "fr": "Charger? Toutes les données non",
+    "fr": "Charger? Les données en cours",
     "max": 30
   },
   {

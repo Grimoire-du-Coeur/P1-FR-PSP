@@ -1,8 +1,86 @@
 [
   {
+    "id": "EBOOT.BIN:BE2:OFF_29DFA4",
+    "en": "Mr. Kandori, please step back!{ATTENTE}",
+    "fr": "M. Kandori, restez en retrait!{ATTENTE}",
+    "max": 30
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29DFF4",
+    "en": "All right, don't let a single one of{SAUT}",
+    "fr": "Bien. Qu'aucun d'entre eux ne{SAUT}",
+    "max": 36
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29E03E",
+    "en": "them escape!{ATTENTE}",
+    "fr": "s'échappe!{ATTENTE}",
+    "max": 12
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29E06A",
+    "en": "Gah! Watch it! What were you gonna do{SAUT}",
+    "fr": "Gah! Attention! Et si ça m'avait{SAUT}",
+    "max": 37
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29E0B6",
+    "en": "if that hit me!? Murderers!{ATTENTE}",
+    "fr": "touché, hein!? Assassins!{ATTENTE}",
+    "max": 27
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29E0F2",
+    "en": "Left M.I.B.{SAUT}",
+    "fr": "MIB gauche{SAUT}",
+    "max": 11
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29E10A",
+    "en": "Roger that.{ATTENTE}",
+    "fr": "Bien reçu.{ATTENTE}",
+    "max": 11
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29E126",
+    "en": "Right M.I.B.{SAUT}",
+    "fr": "MIB droite{SAUT}",
+    "max": 12
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29E140",
+    "en": "We can't have the company's secrets{SAUT}",
+    "fr": "Nos secrets d'entreprise ne doivent{SAUT}",
+    "max": 35
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29E188",
+    "en": "leaking out. Dispose of them.{ATTENTE}",
+    "fr": "pas fuiter. Éliminez-les.{ATTENTE}",
+    "max": 29
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29E1D6",
+    "en": "Haha...ha...! You're all so cool!{SAUT}",
+    "fr": "Haha...ha! Vous êtes trop cool!{SAUT}",
+    "max": 33
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29E21A",
+    "en": "It's reaaaally fascinating.{ATTENTE}",
+    "fr": "C'est vraiiiment fascinant.{ATTENTE}",
+    "max": 27
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29E262",
+    "en": "So c'mon, let us go! Pretty please?{ATTENTE}",
+    "fr": "Allez, laissez-nous filer! Pitié?{ATTENTE}",
+    "max": 35
+  },
+  {
     "id": "EBOOT.BIN:BE2:OFF_29E2BA",
     "en": "Waaaaaah! I don't wanna die!{ATTENTE}",
-    "fr": "Ouiiiiin! Je veux pas mourir!{ATTENTE}",
+    "fr": "Ouiiiin! Je veux pas mourir!{ATTENTE}",
     "max": 28
   },
   {
@@ -86,7 +164,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29E5D2",
     "en": "Owwwww! {PAUSE}[1000]That HURT!{ATTENTE}",
-    "fr": "Aïeeee! {PAUSE}[1000]Ça fait MAL!{ATTENTE}",
+    "fr": "Aïee! {PAUSE}[1000]Ça fait MAL!{ATTENTE}",
     "max": 18
   },
   {
@@ -116,13 +194,13 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29E6F0",
     "en": "Sheesh, that girl's crazy!{ATTENTE}",
-    "fr": "Pfff, cette fille est folle!{ATTENTE}",
+    "fr": "Pfff, elle est folle!{ATTENTE}",
     "max": 26
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_29E738",
     "en": "Eriko! This is no ordinary enemy!{ATTENTE}",
-    "fr": "Eriko! Cet ennemi n'est pas banal!{ATTENTE}",
+    "fr": "Eriko! Il n'a rien d'ordinaire!{ATTENTE}",
     "max": 33
   },
   {
@@ -134,13 +212,13 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29E7DE",
     "en": "a rather capable fencer.{ATTENTE}",
-    "fr": "je suis bonne escrimeuse.{ATTENTE}",
+    "fr": "je manie bien l'épée.{ATTENTE}",
     "max": 24
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_29E822",
     "en": "Eriko! Get back!{ATTENTE}",
-    "fr": "Eriko! En arrière!{ATTENTE}",
+    "fr": "Eriko! Recule!{ATTENTE}",
     "max": 16
   },
   {
@@ -205,6 +283,13 @@
     "_occurrences": 2
   },
   {
+    "id": "EBOOT.BIN:BE2:OFF_2A1EF4",
+    "en": " (*TEXTBOX_PARAM*)[0600][FF0C](*TEXTBOX_PARAM*)  learned{SAUT}",
+    "fr": " (*TEXTBOX_PARAM*)[0600][FF0C](*TEXTBOX_PARAM*)  apprend{SAUT}",
+    "max": 10,
+    "_occurrences": 2
+  },
+  {
     "id": "EBOOT.BIN:BE2:OFF_2A1F22",
     "en": " > [FF15]'s Persona, (*TEXTBOX_PARAM*)[0600][FF0C](*TEXTBOX_PARAM*) ,{SAUT}",
     "fr": "> Persona de [FF15], (*TEXTBOX_PARAM*)[0600][FF0C](*TEXTBOX_PARAM*) ,{SAUT}",
@@ -214,7 +299,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A1F50",
     "en": "reached rank (*VALUE*)!{ATTENTE}",
-    "fr": "passe au rang (*VALUE*)!{ATTENTE}",
+    "fr": "passe rang (*VALUE*)!{ATTENTE}",
     "max": 14,
     "_occurrences": 2
   },
@@ -275,7 +360,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A4F24",
     "en": "I don't need it.{ATTENTE}",
-    "fr": "Pas besoin de ça.{ATTENTE}",
+    "fr": "J'en veux pas.{ATTENTE}",
     "max": 16
   },
   {
@@ -317,7 +402,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A5126",
     "en": "card...{ATTENTE}",
-    "fr": "bizarre...{ATTENTE}",
+    "fr": "louche.{ATTENTE}",
     "max": 7
   },
   {
@@ -329,7 +414,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A5196",
     "en": "Is this (*TEXTBOX_PARAM*)[0500]Avatar(*TEXTBOX_PARAM*)  thingie related to{SAUT}",
-    "fr": "Ce truc d'(*TEXTBOX_PARAM*)[0500]Avatar(*TEXTBOX_PARAM*)  a un rapport avec{SAUT}",
+    "fr": "Ce truc d'(*TEXTBOX_PARAM*)[0500]Avatar(*TEXTBOX_PARAM*)  est lié à{SAUT}",
     "max": 34
   },
   {
@@ -353,7 +438,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A52E4",
     "en": "No way... for real!?{ATTENTE}",
-    "fr": "Non... pour de vrai!?{ATTENTE}",
+    "fr": "Non... c'est vrai!?{ATTENTE}",
     "max": 20
   },
   {
@@ -437,7 +522,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A56DA",
     "en": " spell card!(*OPTION*)",
-    "fr": "carte de sort!(*OPTION*)",
+    "fr": "carte!(*OPTION*)",
     "max": 12
   },
   {
@@ -455,13 +540,13 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A57E0",
     "en": "life stones.{FERME}",
-    "fr": "pierre de vie.{FERME}",
+    "fr": "pierre.{FERME}",
     "max": 12
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2A57FA",
     "en": " > But [FFF9] didn't have enough.{FERME}",
-    "fr": "> Mais [FFF9] n'en avait pas assez.{FERME}",
+    "fr": "> Mais [FFF9] en manquait.{FERME}",
     "max": 27
   },
   {
@@ -479,7 +564,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A587A",
     "en": " [FFF3] used a life stone.{FERME}",
-    "fr": "[FFF3] use une pierre de vie.{FERME}",
+    "fr": "[FFF3] use une pierre.{FERME}",
     "max": 20
   },
   {
@@ -517,90 +602,5 @@
     "en": " > The demon seems happy!{FERME}",
     "fr": " > Le démon a l'air ravi!{FERME}",
     "max": 25
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A59A2",
-    "en": " > The demon is scared.{FERME}",
-    "fr": " > Le démon a peur.{FERME}",
-    "max": 23
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A59D2",
-    "en": " > The demon is terrified!{FERME}",
-    "fr": " > Le démon est terrifié!{FERME}",
-    "max": 26
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A5A0A",
-    "en": " The demon ran away.{FERME}",
-    "fr": " Le démon a fui.{FERME}",
-    "max": 20,
-    "_occurrences": 2
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A5A36",
-    "en": " The demon is fascinated.{FERME}",
-    "fr": " Le démon est fasciné.{FERME}",
-    "max": 25
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A5A6A",
-    "en": " > The demon is charmed!{FERME}",
-    "fr": " > Le démon est charmé!{FERME}",
-    "max": 24
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A5A9E",
-    "en": " But you just glared back!{FERME}",
-    "fr": " Mais vous l'avez toisé!{FERME}",
-    "max": 26
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A5AD6",
-    "en": " The demon intimidated you!{FERME}",
-    "fr": " Le démon vous a intimidé!{FERME}",
-    "max": 27
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A5B0E",
-    "en": " > The demon is coercing you...{FERME}",
-    "fr": "> Le démon vous force la main...{FERME}",
-    "max": 31
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A5B4E",
-    "en": " > The demon surprised you!{FERME}",
-    "fr": " > Le démon vous a surpris!{FERME}",
-    "max": 27
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A5B86",
-    "en": " > The demon is pissed off!{FERME}",
-    "fr": " > Le démon est furieux!{FERME}",
-    "max": 27
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A5BBE",
-    "en": " > The demon is losing it.{FERME}",
-    "fr": " > Le démon perd la tête.{FERME}",
-    "max": 26
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A5BF6",
-    "en": " The demon is panicking!{FERME}",
-    "fr": " Le démon panique!{FERME}",
-    "max": 24
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A5C56",
-    "en": " The demon is worked up.{FERME}",
-    "fr": " Le démon s'agite.{FERME}",
-    "max": 24
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2A5C8A",
-    "en": " Obtained the [FFF3]{SAUT}",
-    "fr": " Obtenu: [FFF3],{SAUT}",
-    "max": 14
   }
 ]

@@ -1,5 +1,53 @@
 [
   {
+    "id": "EBOOT.BIN:BE2:OFF_28A4C6",
+    "en": "This must be the Deva System at work...{SAUT}",
+    "fr": "C'est sûrement le système Deva...{SAUT}",
+    "max": 39
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_28A516",
+    "en": "How dare Kandori unleash such madness!{ATTENTE}",
+    "fr": "Kandori ose déchaîner une telle folie!{ATTENTE}",
+    "max": 38
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_28A574",
+    "en": "What the--The school's gone! What happened{SAUT}",
+    "fr": "Quoi... Le lycée a disparu! Où sont Yuko{SAUT}",
+    "max": 42
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_28A5CA",
+    "en": "to Yuko and everyone!?{ATTENTE}",
+    "fr": "et les autres!?{ATTENTE}",
+    "max": 22
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_28A5FA",
+    "en": " (*SPEAKER*)Baffled office worker{SAUT}",
+    "fr": " (*SPEAKER*)Employé ahuri{SAUT}",
+    "max": 22
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_28A62A",
+    "en": "Oh, my God! The east half of town's{SAUT}",
+    "fr": "Mon Dieu! La moitié est de la ville{SAUT}",
+    "max": 35
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_28A672",
+    "en": "just... gone!{ATTENTE}",
+    "fr": "a... disparu!{ATTENTE}",
+    "max": 13
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_28A692",
+    "en": "Baffled office worker{SAUT}",
+    "fr": "Employé ahuri{SAUT}",
+    "max": 21
+  },
+  {
     "id": "EBOOT.BIN:BE2:OFF_28A6BE",
     "en": "Most of this place seems to be gone{SAUT}",
     "fr": "Ici aussi, presque tout a disparu,{SAUT}",
@@ -56,7 +104,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_28A976",
     "en": "I lose it. Why would we leave town!?{ATTENTE}",
-    "fr": "m'énerve. Pourquoi quitter la ville!?{ATTENTE}",
+    "fr": "m'énerve. Pourquoi fuir la ville!?{ATTENTE}",
     "max": 36
   },
   {
@@ -110,19 +158,19 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_28AC02",
     "en": "have stuff to do?{ATTENTE}",
-    "fr": "des trucs à faire?{ATTENTE}",
+    "fr": "un truc à faire?{ATTENTE}",
     "max": 17
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_28AC34",
     "en": "It's always been here on this side,{SAUT}",
-    "fr": "Pourtant ça a toujours été de ce{SAUT}",
+    "fr": "Pourtant ça a toujours été par{SAUT}",
     "max": 35
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_28AC7C",
     "en": "though.{ATTENTE}",
-    "fr": "côté-ci.{ATTENTE}",
+    "fr": "ici.{ATTENTE}",
     "max": 7
   },
   {
@@ -248,7 +296,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_28B30E",
     "en": "impossible to come here...{ATTENTE}",
-    "fr": "ne pouvait pas venir ici...{ATTENTE}",
+    "fr": "ne pouvait pas y venir...{ATTENTE}",
     "max": 26
   },
   {
@@ -369,6 +417,18 @@
     "fr": "            Gymnase St. Hermelin{FERME}",
     "max": 32,
     "_occurrences": 2
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_28FD5E",
+    "en": "               Avidya World{FERME}",
+    "fr": "               Monde Avidya{FERME}",
+    "max": 27
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_28FD96",
+    "en": "                   Avidya World{FERME}",
+    "fr": "                   Monde Avidya{FERME}",
+    "max": 31
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_28FDD6",
@@ -542,66 +602,6 @@
     "id": "EBOOT.BIN:BE2:OFF_29059C",
     "en": "                Hypnos Tower 4F{FERME}",
     "fr": "                Tour Hypnos 3e{FERME}",
-    "max": 31
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2905DC",
-    "en": "                Hypnos Tower 5F{FERME}",
-    "fr": "                Tour Hypnos 4e{FERME}",
-    "max": 31
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29061C",
-    "en": "                Hypnos Tower 6F{FERME}",
-    "fr": "                Tour Hypnos 5e{FERME}",
-    "max": 31
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29065C",
-    "en": "                Hypnos Tower 7F{FERME}",
-    "fr": "                Tour Hypnos 6e{FERME}",
-    "max": 31
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29069C",
-    "en": "                Hypnos Tower 8F{FERME}",
-    "fr": "                Tour Hypnos 7e{FERME}",
-    "max": 31
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2906DC",
-    "en": "                Devil's Peak 1F{FERME}",
-    "fr": "               Pic du Diable RC{FERME}",
-    "max": 31
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29071C",
-    "en": "                Devil's Peak 2F{FERME}",
-    "fr": "               Pic du Diable 1e{FERME}",
-    "max": 31
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29075C",
-    "en": "                Devil's Peak 3F{FERME}",
-    "fr": "               Pic du Diable 2e{FERME}",
-    "max": 31
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29079C",
-    "en": "                Devil's Peak 4F{FERME}",
-    "fr": "               Pic du Diable 3e{FERME}",
-    "max": 31
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2907DC",
-    "en": "                Devil's Peak 5F{FERME}",
-    "fr": "               Pic du Diable 4e{FERME}",
-    "max": 31
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29081C",
-    "en": "                Devil's Peak 6F{FERME}",
-    "fr": "               Pic du Diable 5e{FERME}",
     "max": 31
   }
 ]

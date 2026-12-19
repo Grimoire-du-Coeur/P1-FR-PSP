@@ -214,7 +214,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2CC23C",
     "en": "{PAGE}2[0000]through[0000]10[0000]are[0000]face[0000]value.[0000]J[0000]through{SAUT}",
-    "fr": "{PAGE}2[0000]à[0000]10[0000]valent[0000]leur[0000]chiffre.[0000]J[0000]à[0000]K[0000]valent{SAUT}",
+    "fr": "{PAGE}2[0000]à[0000]10[0000]valent[0000]leur[0000]chiffre.[0000]J[0000]à[0000]K[0000]font{SAUT}",
     "max": 31
   },
   {
@@ -529,7 +529,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2CCF64",
     "en": "Erase[0000]the[0000]selection[0000]window.{ATTENTE}",
-    "fr": "Effacer[0000]la[0000]fenêtre[0000]de[0000]choix.{ATTENTE}",
+    "fr": "Fermer[0000]la[0000]fenêtre[0000]de[0000]choix.{ATTENTE}",
     "max": 24,
     "_occurrences": 3
   },

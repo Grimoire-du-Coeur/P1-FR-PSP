@@ -1,5 +1,53 @@
 [
   {
+    "id": "EBOOT.BIN:BE2:OFF_286888",
+    "en": "DEATH",
+    "fr": "MORT",
+    "max": 5
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2868A0",
+    "en": "TEMPERANCE",
+    "fr": "TEMPÉRANCE",
+    "max": 10
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2868B8",
+    "en": "DEVIL",
+    "fr": "DIABLE",
+    "max": 5
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2868D0",
+    "en": "TOWER",
+    "fr": "TOUR",
+    "max": 5
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2868E8",
+    "en": "STAR",
+    "fr": "ÉTOILE",
+    "max": 4
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_286900",
+    "en": "MOON",
+    "fr": "LUNE",
+    "max": 4
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_286930",
+    "en": "JUDGEMENT",
+    "fr": "JUGEMENT",
+    "max": 9
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_286948",
+    "en": "WORLD",
+    "fr": "MONDE",
+    "max": 5
+  },
+  {
     "id": "EBOOT.BIN:BE2:OFF_286960",
     "en": "FOOL",
     "fr": "MAT",
@@ -392,7 +440,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_289CA6",
     "en": "...Are you planning to run away?{SAUT}",
-    "fr": "...Vous comptez prendre la fuite?{SAUT}",
+    "fr": "...Vous comptez vous enfuir?{SAUT}",
     "max": 32
   },
   {
@@ -524,13 +572,13 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_28A364",
     "en": "But... was this also part of Kandori's{SAUT}",
-    "fr": "Mais... est-ce là aussi un coup de{SAUT}",
+    "fr": "Mais... Kandori est-il aussi derrière{SAUT}",
     "max": 38
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_28A3B2",
     "en": "scheme?{ATTENTE}",
-    "fr": "Kandori?{ATTENTE}",
+    "fr": "ça?{ATTENTE}",
     "max": 7
   },
   {
@@ -550,53 +598,5 @@
     "en": "It's true! The school's really gone!{ATTENTE}",
     "fr": "C'est vrai! Le lycée a bien disparu!{ATTENTE}",
     "max": 36
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_28A4C6",
-    "en": "This must be the Deva System at work...{SAUT}",
-    "fr": "C'est sûrement le système Deva...{SAUT}",
-    "max": 39
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_28A516",
-    "en": "How dare Kandori unleash such madness!{ATTENTE}",
-    "fr": "Kandori ose déchaîner une telle folie!{ATTENTE}",
-    "max": 38
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_28A574",
-    "en": "What the--The school's gone! What happened{SAUT}",
-    "fr": "Quoi... Le lycée a disparu! Où sont Yuko{SAUT}",
-    "max": 42
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_28A5CA",
-    "en": "to Yuko and everyone!?{ATTENTE}",
-    "fr": "et les autres!?{ATTENTE}",
-    "max": 22
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_28A5FA",
-    "en": " (*SPEAKER*)Baffled office worker{SAUT}",
-    "fr": " (*SPEAKER*)Employé ahuri{SAUT}",
-    "max": 22
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_28A62A",
-    "en": "Oh, my God! The east half of town's{SAUT}",
-    "fr": "Mon Dieu! La moitié est de la ville{SAUT}",
-    "max": 35
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_28A672",
-    "en": "just... gone!{ATTENTE}",
-    "fr": "a... disparu!{ATTENTE}",
-    "max": 13
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_28A692",
-    "en": "Baffled office worker{SAUT}",
-    "fr": "Employé ahuri{SAUT}",
-    "max": 21
   }
 ]

@@ -32,7 +32,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2C96E4",
     "en": "{PAGE}Careful[0000]adjustment[0000]of[0000]the[0000]small[0000]reels{SAUT}",
-    "fr": "{PAGE}Bien[0000]régler[0000]les[0000]petits[0000]rouleaux[0000]est[0000]la{SAUT}",
+    "fr": "{PAGE}Bien[0000]caler[0000]les[0000]petits[0000]rouleaux[0000]est[0000]la{SAUT}",
     "max": 32
   },
   {
@@ -141,7 +141,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2CA034",
     "en": "through[0000]4,[0000]and[0000]up[0000]to[0000]four[0000]can[0000]cross{SAUT}",
-    "fr": "les[0000]mises[0000]1[0000]à[0000]4,[0000]et[0000]quatre[0000]les[0000]mises{SAUT}",
+    "fr": "les[0000]mises[0000]1[0000]à[0000]4,[0000]quatre[0000]les[0000]mises{SAUT}",
     "max": 28
   },
   {
@@ -310,7 +310,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2CA71A",
     "en": "horizontal[0000]lines,while[0000]3,[0000]4,[0000]7,{SAUT}",
-    "fr": "lignes[0000]horizontales,[0000]les[0000]3,[0000]4,[0000]7{SAUT}",
+    "fr": "lignes[0000]horizontales;[0000]3,[0000]4,[0000]7{SAUT}",
     "max": 27
   },
   {
@@ -340,7 +340,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2CA8C8",
     "en": "If[0000]your[0000]hand[0000]surpasses[0000]the[0000]dealer's[0000]and{SAUT}",
-    "fr": "Si[0000]votre[0000]main[0000]bat[0000]celle[0000]du[0000]croupier[0000]sans{SAUT}",
+    "fr": "Si[0000]votre[0000]main[0000]bat[0000]le[0000]croupier[0000]sans{SAUT}",
     "max": 33
   },
   {
@@ -566,7 +566,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2CB730",
     "en": "through[0000]K,[0000]forming[0000]blackjack,[0000]the{SAUT}",
-    "fr": "va[0000]de[0000]10[0000]à[0000]K,[0000]formant[0000]blackjack,[0000]la{SAUT}",
+    "fr": "va[0000]de[0000]10[0000]à[0000]K[0000](un[0000]blackjack),[0000]la{SAUT}",
     "max": 29
   },
   {

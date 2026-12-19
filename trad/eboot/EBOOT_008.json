@@ -20,7 +20,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2CF6D4",
     "en": "Stocked[0000]Personas{FERME}",
-    "fr": "Personae[0000]en[0000]stock{FERME}",
+    "fr": "Personae[0000]stockés{FERME}",
     "max": 15
   },
   {
@@ -308,7 +308,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D0532",
     "en": "trickier[0000]aspects[0000]of[0000]fusion.{ATTENTE}",
-    "fr": "des[0000]subtilités[0000]de[0000]la[0000]fusion.{ATTENTE}",
+    "fr": "des[0000]finesses[0000]de[0000]la[0000]fusion.{ATTENTE}",
     "max": 24
   },
   {
@@ -410,7 +410,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D0A0A",
     "en": "There[0000]is[0000]also[0000]Manual[0000]Fusion,[0000]which[0000]allows{SAUT}",
-    "fr": "Il[0000]y[0000]a[0000]aussi[0000]la[0000]fusion[0000]libre,[0000]où[0000]votre[0000]rôle{SAUT}",
+    "fr": "Il[0000]y[0000]a[0000]aussi[0000]la[0000]fusion[0000]libre:[0000]votre[0000]rôle{SAUT}",
     "max": 35
   },
   {
@@ -536,7 +536,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D102A",
     "en": "I'll[0000]fuse[0000]them[0000]together,[0000]thereby{SAUT}",
-    "fr": "je[0000]les[0000]fusionnerai,[0000]donnant[0000]vie[0000]à{SAUT}",
+    "fr": "je[0000]les[0000]fusionnerai[0000]pour[0000]créer{SAUT}",
     "max": 28
   },
   {
