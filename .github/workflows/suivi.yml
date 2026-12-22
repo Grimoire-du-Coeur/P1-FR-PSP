@@ -11,19 +11,14 @@ on:
     branches: [main]
     paths:
       - 'trad/**.json'
-  # Une proposition ouverte doit apparaitre en « en cours » TOUT DE SUITE :
-  # sinon deux personnes prennent le meme fichier dans la journee, et c'est
-  # precisement ce que le suivi existe pour eviter.
+  # Toutes les trois heures, pour qu'une proposition ouverte passe vite « en
+  # cours » : sinon deux personnes prennent le meme fichier.
   #
-  # `pull_request_target` et non `pull_request`, parce qu'une proposition
-  # venue d'un fork ne donne qu'un jeton en lecture seule, avec lequel on ne
-  # peut pas committer le suivi. En contrepartie ce declencheur s'execute
-  # avec les droits du depot : on ne recupere donc JAMAIS le code de la
-  # proposition -- checkout explicite de `main`, et rien d'autre.
-  pull_request_target:
-    types: [opened, reopened, closed, synchronize, ready_for_review]
+  # Avant, `pull_request_target` le faisait a la seconde. GitHub bloque ce
+  # declencheur par defaut sur les depots publics depuis le 02/12/2026 : chaque
+  # proposition affichait un echec au demarrage, et le suivi ne bougeait pas.
   schedule:
-    - cron: '17 6 * * *'
+    - cron: '17 */3 * * *'
   workflow_dispatch:
 
 permissions:
@@ -48,7 +43,7 @@ jobs:
       # et tout marche : c'est le cas aujourd'hui.
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
-          ref: main   # jamais le code de la proposition, voir le commentaire plus haut
+          ref: main
           token: ${{ secrets.SUIVI_TOKEN || github.token }}
 
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
