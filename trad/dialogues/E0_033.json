@@ -25,14 +25,14 @@
     "locuteur": "Maki",
     "en": "She disappeared... I feel like we did{SAUT}something bad to her.{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "Elle a disparu.. J'ai l'impression qu'on{SAUT}lui a fait du mal.{ATTENTE}"
+    "fr": "Elle a disparu... J'ai l'impression qu'on{SAUT}lui a fait du mal.{ATTENTE}"
   },
   {
     "id": "E0.BIN:119:0004",
     "locuteur": "Nanjo",
     "en": "Indeed... Why did you go and threaten{SAUT}her, Masao!?{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "En effet... Pourquoi l'avoir{SAUT}menacé, Masao!?{ATTENTE}"
+    "fr": "En effet... Pourquoi l'avoir{SAUT}menacée, Masao!?{ATTENTE}"
   },
   {
     "id": "E0.BIN:119:0005",
@@ -109,7 +109,7 @@
     "locuteur": "Nanjo",
     "en": "Good idea. Give it a try, Masao.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Bonne idée. Essaie donc, Masao.{ATTENTE}"
+    "fr": "Bonne idée. Essayez donc, Masao.{ATTENTE}"
   },
   {
     "id": "E0.BIN:119:0016",
@@ -170,14 +170,14 @@
     "locuteur": "Nanjo",
     "en": "Wait a second, (*APELLIDO_HEROE*)...{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Attends voir, (*APELLIDO_HEROE*)...{ATTENTE}"
+    "fr": "Attendez voir, (*APELLIDO_HEROE*)...{ATTENTE}"
   },
   {
     "id": "E0.BIN:128:0003",
     "locuteur": "Maki",
     "en": "'Sup, Nanjo?{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "'Hey, Nanjo?{ATTENTE}"
+    "fr": "Hé, Nanjo?{ATTENTE}"
   },
   {
     "id": "E0.BIN:128:0004",
@@ -191,7 +191,7 @@
     "locuteur": "Mark",
     "en": "Man, you've always been weird, but it's{SAUT}really ramped up lately.{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "Mince, t'as toujours été bizarre, mais{SAUT}la ça empire vraiment.{ATTENTE}"
+    "fr": "Mince, t'as toujours été bizarre, mais{SAUT}là, ça empire vraiment.{ATTENTE}"
   },
   {
     "id": "E0.BIN:128:0006",
@@ -226,7 +226,7 @@
     "locuteur": "Maki",
     "en": "Now what do we do!? We have to get{SAUT}Mai's compact back!{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "On fait quoi la!? Faut{SAUT}reprendre le poudrier de Mai!{ATTENTE}"
+    "fr": "On fait quoi là!? Faut{SAUT}reprendre le poudrier de Mai!{ATTENTE}"
   },
   {
     "id": "E0.BIN:128:0011",
@@ -261,7 +261,7 @@
     "locuteur": "Nanjo",
     "en": "A dirty trick, but one well played.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Un sale tour, mais bien joue.{ATTENTE}"
+    "fr": "Un sale tour, mais bien joué.{ATTENTE}"
   },
   {
     "id": "E0.BIN:128:0016",
@@ -310,7 +310,7 @@
     "locuteur": "Brown",
     "en": "That was... I... What was that!? Oh my{SAUT}God, I am so pissed off right now!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "C'était... I... C'était quoi!? Oh mon{SAUT}Dieu, je suis furax là!{ATTENTE}"
+    "fr": "C'était... Je... C'était quoi!? Oh mon{SAUT}Dieu, je suis furax là!{ATTENTE}"
   },
   {
     "id": "E0.BIN:128:0023",
@@ -474,14 +474,14 @@
     "locuteur": "Nanjo",
     "en": "...No, that's not it. But if I think of{SAUT}it another way... No, wait...{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "...Non, c'est pas ça. Mais si j'y pense{SAUT}autrement... Non, attends...{ATTENTE}"
+    "fr": "...Non, ce n'est pas ça. Et si j'y pense{SAUT}autrement... Non, un instant...{ATTENTE}"
   },
   {
     "id": "E0.BIN:128:0047",
     "locuteur": "Nanjo",
     "en": "Hm? Sorry, but I'm busy now.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Hm? Désolé je suis occupé.{ATTENTE}"
+    "fr": "Hm? Désolé, je suis occupé.{ATTENTE}"
   },
   {
     "id": "E0.BIN:128:0048",

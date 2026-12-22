@@ -144,7 +144,7 @@
     "locuteur": "Elly",
     "en": "Let's hurry after Mr. Kandori!{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Vite, suivons m. Kandori!{ATTENTE}"
+    "fr": "Vite, suivons M. Kandori!{ATTENTE}"
   },
   {
     "id": "E2.BIN:166:0009",
@@ -165,7 +165,7 @@
     "locuteur": "Brown",
     "en": "Are, uh... are we really in a rush{SAUT}to get to Kandori...?{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "On... on est vraiment presses d'aller{SAUT}voir Kandori...?{ATTENTE}"
+    "fr": "On... on est vraiment pressés d'aller{SAUT}voir Kandori...?{ATTENTE}"
   },
   {
     "id": "E2.BIN:166:0012",
@@ -220,7 +220,7 @@
     "locuteur": "Nanjo",
     "en": "...It's not as though I enjoy it.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "...C'est pas que ça me plaise.{ATTENTE}"
+    "fr": "...Ce n'est pas que cela me plaise.{ATTENTE}"
   },
   {
     "id": "E2.BIN:167:0007",
@@ -304,7 +304,7 @@
     "locuteur": "Ayase",
     "en": "That's SO not like Yuko! She's not{SAUT}that kinda girl!{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "C'est SO pas du tout Yuko! Elle est pas{SAUT}comme ça!{ATTENTE}"
+    "fr": "C'est TELLEMENT pas Yuko! Elle est pas{SAUT}comme ça!{ATTENTE}"
   },
   {
     "id": "E2.BIN:167:0019",

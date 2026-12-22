@@ -352,7 +352,7 @@
     "locuteur": "Mark",
     "en": "Tch, this is why I can't stand rich{SAUT}dudes like you...{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "Tss voilà pourquoi je hais{SAUT}les riches comme toi...{ATTENTE}"
+    "fr": "Tss, voilà pourquoi je hais{SAUT}les riches comme toi...{ATTENTE}"
   },
   {
     "id": "E2.BIN:056:0003",
@@ -387,7 +387,7 @@
     "locuteur": "Yukino",
     "en": "Looks like Yuko isn't home yet.{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "On dirait Yuko n'est pas là.{ATTENTE}"
+    "fr": "On dirait que Yuko n'est pas là.{ATTENTE}"
   },
   {
     "id": "E2.BIN:057:0019",
@@ -457,7 +457,7 @@
     "locuteur": "Old man",
     "en": "Now you listen here, Hiroshi. A man's{SAUT}soul is a complex thing.{ATTENTE}",
     "locuteur_fr": "Vieil homme",
-    "fr": "Écoute, Hiroshi. L'âme d'un homme{SAUT}est complexé.{ATTENTE}"
+    "fr": "Écoute, Hiroshi. L'âme d'un homme{SAUT}est complexe.{ATTENTE}"
   },
   {
     "id": "E2.BIN:065:0007",
@@ -541,14 +541,14 @@
     "locuteur": "Yukino",
     "en": "It was a good call, coming here. I'm sure{SAUT}Maki will be glad to see us.{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Bonne idée de venir. Je suis sûre{SAUT}Maki sera ravie de nous voir.{ATTENTE}"
+    "fr": "Bonne idée de venir. Je suis sûre{SAUT}que Maki sera ravie de nous voir.{ATTENTE}"
   },
   {
     "id": "E2.BIN:067:0004",
     "locuteur": "Patient",
     "en": "A high school girl? Hmm... I've never{SAUT}seen her, I don't think.{ATTENTE}",
     "locuteur_fr": "Patient",
-    "fr": "Une lycéenne? Hum... Je n'ai jamais{SAUT}vu ça, je crois pas.{ATTENTE}"
+    "fr": "Une lycéenne? Hum... Je ne l'ai{SAUT}jamais vue, je crois.{ATTENTE}"
   },
   {
     "id": "E2.BIN:067:0005",
@@ -583,14 +583,14 @@
     "locuteur": "Nanjo",
     "en": "Why is Maki's mother working at THAT{SAUT}company, of all places!?{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Pourquoi la mère de Maki bosse-t-elle{SAUT}pour CETTE société, entre toutes!?{ATTENTE}"
+    "fr": "Pourquoi la mère de Maki bosse{SAUT}pour CETTE société, entre toutes!?{ATTENTE}"
   },
   {
     "id": "E2.BIN:068:0001",
     "locuteur": "Mark",
     "en": "Oh, crap! Y'think I should've brought{SAUT}flowers or something?{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "Merde! Tu te dis fallait apporter{SAUT}des fleurs ou un truc?{ATTENTE}"
+    "fr": "Merde! Tu crois qu'il fallait apporter{SAUT}des fleurs ou un truc?{ATTENTE}"
   },
   {
     "id": "E2.BIN:068:0002",
@@ -611,7 +611,7 @@
     "locuteur": "Nurse",
     "en": "Are you Maki's friends? I'm glad you came.{ATTENTE}",
     "locuteur_fr": "Infirmière",
-    "fr": "Vous amis de Maki? Ravi de vous voir.{ATTENTE}"
+    "fr": "Des amis de Maki? Ravie de vous voir.{ATTENTE}"
   },
   {
     "id": "E2.BIN:068:0005",
@@ -646,7 +646,7 @@
     "locuteur": "Nurse",
     "en": "I don't care how busy she is at SEBEC!{SAUT}She's a failure as a mother!{ATTENTE}",
     "locuteur_fr": "Infirmière",
-    "fr": "Peu importe son travail à la SEBEC!{SAUT}Comme mère, c'est un échec!{ATTENTE}"
+    "fr": "Peu importe son travail chez SEBEC!{SAUT}Comme mère, c'est un échec!{ATTENTE}"
   },
   {
     "id": "E2.BIN:068:0010",

@@ -4,7 +4,7 @@
     "locuteur": "Yukino",
     "en": "Hmph... game, set, and match!{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Hmph... balle, set et match!{ATTENTE}"
+    "fr": "Hmph... jeu, set et match!{ATTENTE}"
   },
   {
     "id": "E1.BIN:087:0001",
@@ -67,7 +67,7 @@
     "locuteur": "Nanjo",
     "en": "It won't change no matter how much you{SAUT}squall and twist that unsightly face.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Cela ne changera pas, quoi que vous{SAUT}braillez en tordant ce visage ingrat.{ATTENTE}"
+    "fr": "Cela ne changera pas, quoi que vous{SAUT}brailliez en tordant ce visage ingrat.{ATTENTE}"
   },
   {
     "id": "E1.BIN:087:0010",
@@ -305,7 +305,7 @@
     "locuteur": "Elly",
     "en": "Is this really why you abandoned the real{SAUT}world to be a minion of the Snow Queen?{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "C'est vraiment pour ça que vous avez{SAUT}quitté tout pour la Reine des Neiges?{ATTENTE}"
+    "fr": "C'est vraiment pour ça que vous avez{SAUT}tout quitté pour la Reine des Neiges?{ATTENTE}"
   },
   {
     "id": "E1.BIN:087:0044",
@@ -420,14 +420,14 @@
   {
     "id": "E1.BIN:087:0060",
     "en": "{FERME}> Obtained (*TEXTBOX_STYLE*)[0300](*TEXTBOX_PARAM,0500*)Ambrosia(*TEXTBOX_PARAM,0000*) x2.{ATTENTE}",
-    "fr": "{FERME}> (*TEXTBOX_STYLE*)[0300](*TEXTBOX_PARAM,0500*)Ambrosia(*TEXTBOX_PARAM,0000*) x2 obtenue.{ATTENTE}"
+    "fr": "{FERME}> (*TEXTBOX_STYLE*)[0300](*TEXTBOX_PARAM,0500*)Ambroisie(*TEXTBOX_PARAM,0000*) x2 obtenues.{ATTENTE}"
   },
   {
     "id": "E1.BIN:087:0062",
     "locuteur": "Yukino",
     "en": "Michiko Matsudaira... If I never see her{SAUT}again, it'll be too soon.{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Michiko Matsudaira... Si je la revois{SAUT}jamais, ce sera déjà trop tôt.{ATTENTE}"
+    "fr": "Michiko Matsudaira... Si je la revois{SAUT}plus jamais, ça m'ira très bien.{ATTENTE}"
   },
   {
     "id": "E1.BIN:087:0063",

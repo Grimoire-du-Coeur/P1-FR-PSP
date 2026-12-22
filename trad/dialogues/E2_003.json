@@ -4,7 +4,7 @@
     "locuteur": "Nanjo",
     "en": "The historical society seems to be past{SAUT}here. Are we going inside?{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "La société historique semble être après{SAUT}ici. On entre?{ATTENTE}"
+    "fr": "La société historique semble être juste{SAUT}après. On entre?{ATTENTE}"
   },
   {
     "id": "E2.BIN:037:0001",
@@ -393,7 +393,7 @@
     "locuteur": "Yukino",
     "en": "That girl's a friend of Yuka's. They're{SAUT}a lot alike... neither ever shuts up.{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Cette fille est une amie de Yuka. Elles{SAUT}se ressemblent... aucune ne se taît.{ATTENTE}"
+    "fr": "Cette fille est une amie de Yuka. Elles{SAUT}se ressemblent... aucune ne se tait.{ATTENTE}"
   },
   {
     "id": "E2.BIN:042:0003",
@@ -693,7 +693,7 @@
     "locuteur": "Doctor",
     "en": "My time is valuable. If you don't have{SAUT}any business here, then take a hike.{ATTENTE}",
     "locuteur_fr": "Docteur",
-    "fr": "Mon temps est précieux. Si t'as rien{SAUT}ici, alors dégage.{ATTENTE}",
+    "fr": "Mon temps est précieux. Si t'as rien{SAUT}à faire ici, alors dégage.{ATTENTE}",
     "_occurrences": 9
   }
 ]

@@ -348,7 +348,7 @@
     "locuteur": "Ms. Saeko",
     "en": "You should try being in my shoes, getting{SAUT}yelled at every day by the vice principal!{ATTENTE}",
     "locuteur_fr": "Mme Saeko",
-    "fr": "Mettez-vous à ma place, à me faire crier{SAUT}dessus chaque jour par le vice-proviseur!{ATTENTE}"
+    "fr": "Mettez-vous à ma place! Le proviseur{SAUT}adjoint me crie dessus chaque jour!{ATTENTE}"
   },
   {
     "id": "E1.BIN:205:0021",
@@ -481,7 +481,7 @@
     "locuteur": "Ayase",
     "en": "But when I see Yukino and the others try{SAUT}so hard, I feel like I can do way better.{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Mais quand je vois Yukino et les autres{SAUT}tout donner, je me dis que je fais mieux.{ATTENTE}"
+    "fr": "Mais quand je vois Yukino et les autres{SAUT}tout donner, je me dis que je peux mieux.{ATTENTE}"
   },
   {
     "id": "E1.BIN:205:0041",
@@ -579,7 +579,7 @@
     "locuteur": "Ms. Saeko",
     "en": "Hm? Hey there, little guy. Where did{SAUT}you come from?{ATTENTE}",
     "locuteur_fr": "Mme Saeko",
-    "fr": "Hm? Hey toi, petit. D'où{SAUT}viens-tu?{ATTENTE}"
+    "fr": "Hm? Hé toi, petit. D'où{SAUT}viens-tu?{ATTENTE}"
   },
   {
     "id": "E1.BIN:205:0055",

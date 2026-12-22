@@ -206,7 +206,7 @@
     "locuteur": "Mark",
     "en": "Our principal's a cool lady... but she{SAUT}can be a little too lovey-dovey.{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "Elle est sympa, notre proviseur... mais{SAUT}elle en fait des tonnes, parfois.{ATTENTE}"
+    "fr": "Elle est sympa, notre proviseure... mais{SAUT}elle en fait des tonnes, parfois.{ATTENTE}"
   },
   {
     "id": "E0.BIN:006:0003",
@@ -395,7 +395,7 @@
     "locuteur": "Mark",
     "en": "A guy who keeps goin' into the open{SAUT}classroom on the second floor...{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "Un type qui n'arrête pas d'entrer dans{SAUT}la salle vide du deuxième étage...{ATTENTE}"
+    "fr": "Un type qui n'arrête pas d'entrer dans{SAUT}la salle vide du premier étage...{ATTENTE}"
   },
   {
     "id": "E0.BIN:008:0002",
@@ -479,7 +479,7 @@
     "locuteur": "Male teacher",
     "en": "Hey, I hear someone keeps coming in and{SAUT}out of the open room on the second floor.{ATTENTE}",
     "locuteur_fr": "Professeur",
-    "fr": "Dites, on m'a dit que quelqu'un entre{SAUT}et sort de la salle vide du 2e étage.{ATTENTE}"
+    "fr": "Dites, on m'a dit que quelqu'un entre{SAUT}et sort de la salle vide du 1er étage.{ATTENTE}"
   },
   {
     "id": "E0.BIN:008:0014",

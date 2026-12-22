@@ -25,7 +25,7 @@
     "locuteur": "Elly",
     "en": "They don't seem to be hostile; at least,{SAUT}not for now.{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Ils ne semblent pas hostiles; du moins,{SAUT}pas pour l'instant.{ATTENTE}"
+    "fr": "Elles ne semblent pas hostiles; du moins,{SAUT}pas pour l'instant.{ATTENTE}"
   },
   {
     "id": "E1.BIN:009:0004",
@@ -96,7 +96,7 @@
     "locuteur": "Ayase",
     "en": "Wait a sec, Toro was using a Persona,{SAUT}right? Did he have that dream, too?{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Attends, Toro utilisait un Persona, non?{SAUT}Il a fait ce rêve aussi?{ATTENTE}"
+    "fr": "Attends, Toro utilisait une Persona, non?{SAUT}Il a fait ce rêve aussi?{ATTENTE}"
   },
   {
     "id": "E1.BIN:009:0014",

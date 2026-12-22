@@ -65,7 +65,7 @@
     "locuteur": "Yukino",
     "en": "She never gave up on me. Ever.{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Elle n'a jamais lâche. Jamais.{ATTENTE}"
+    "fr": "Elle n'a jamais lâché. Jamais.{ATTENTE}"
   },
   {
     "id": "E1.BIN:003:0010",
@@ -178,7 +178,7 @@
     "locuteur": "Yukino",
     "en": "Yeah, standing here won't do anyone{SAUT}any good.{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Ouais, rester plante ici ne sert{SAUT}à rien.{ATTENTE}"
+    "fr": "Ouais, rester planté ici ne sert{SAUT}à rien.{ATTENTE}"
   },
   {
     "id": "E1.BIN:003:0026",
@@ -206,7 +206,7 @@
     "locuteur": "Yukino",
     "en": "Ms. Saeko... We'll be back for you.{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Mme Saeko.. On revient te chercher.{ATTENTE}"
+    "fr": "Mme Saeko... On revient te chercher.{ATTENTE}"
   },
   {
     "id": "E1.BIN:004:0000",
@@ -220,7 +220,7 @@
     "locuteur": "Nanjo",
     "en": "No worries. The way that bandage was{SAUT}applied, it served no purpose anyway.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Rassurez-vous. Pose ainsi, ce bandage{SAUT}ne servait à rien de toute façon.{ATTENTE}"
+    "fr": "Rassurez-vous. Posé ainsi, ce bandage{SAUT}ne servait à rien de toute façon.{ATTENTE}"
   },
   {
     "id": "E1.BIN:004:0002",
@@ -282,7 +282,7 @@
     "locuteur": "Ayase",
     "en": "She's not! It's totally true! The Snow{SAUT}Queen's trapped us all in here.{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Non! C'est tout à fait vrai! La reine{SAUT}des Neiges nous a enfermés ici.{ATTENTE}"
+    "fr": "Non! C'est tout à fait vrai! La Reine{SAUT}des Neiges nous a enfermés ici.{ATTENTE}"
   },
   {
     "id": "E1.BIN:004:0011",
@@ -310,14 +310,14 @@
     "locuteur": "Nanjo",
     "en": "Yukino, not you too--{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Yukino, vous aussi-{ATTENTE}"
+    "fr": "Yukino, vous aussi--{ATTENTE}"
   },
   {
     "id": "E1.BIN:004:0015",
     "locuteur": "Nanjo",
     "en": "Wait... Has the phenomenon we saw at{SAUT}the hospital reoccurred here!?{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Attends... Le phénomène vu à{SAUT}l'hôpital se reproduit-il ici!?{ATTENTE}"
+    "fr": "Attendez... Le phénomène vu à{SAUT}l'hôpital se reproduit-il ici!?{ATTENTE}"
   },
   {
     "id": "E1.BIN:004:0016",
@@ -401,7 +401,7 @@
     "locuteur": "Nanjo",
     "en": "If we save Ms. Saeko from this so-called{SAUT}Snow Queen, the school will be restored.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Si on sauve mme Saeko de cette prétendue{SAUT}Reine des Neiges, le lycée reviendra.{ATTENTE}"
+    "fr": "Si on sauve Mme Saeko de cette prétendue{SAUT}Reine des Neiges, le lycée reviendra.{ATTENTE}"
   },
   {
     "id": "E1.BIN:004:0029",
@@ -483,7 +483,7 @@
     "locuteur": "Tsutomu",
     "en": "I'm 90% sure.{ATTENTE}",
     "locuteur_fr": "Tsutomu",
-    "fr": "J'en 90% sur.{ATTENTE}"
+    "fr": "J'en suis sûr à 90%.{ATTENTE}"
   },
   {
     "id": "E1.BIN:005:0005",
@@ -588,7 +588,7 @@
     "locuteur": "Yukino",
     "en": "Who cares whether he's your type!?{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Peu importe qu'il soit ton genre!?{ATTENTE}"
+    "fr": "On s'en fiche, que ce soit ton genre!{ATTENTE}"
   },
   {
     "id": "E1.BIN:005:0020",
@@ -673,7 +673,7 @@
     "locuteur": "Yukino",
     "en": "You're sure you want Eriko to help?{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Tu veux vraiment l'aide d' Eriko?{ATTENTE}",
+    "fr": "Tu veux vraiment l'aide d'Eriko?{ATTENTE}",
     "_occurrences": 2
   },
   {

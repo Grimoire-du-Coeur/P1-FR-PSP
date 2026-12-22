@@ -46,7 +46,7 @@
     "locuteur": "Mark",
     "en": "I know I do.{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "Je sais oui.{ATTENTE}"
+    "fr": "Moi, oui, je le sais.{ATTENTE}"
   },
   {
     "id": "E0.BIN:162:0007",
@@ -116,7 +116,7 @@
     "locuteur": "Maki",
     "en": "You know I'm the worst girl alive!{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "Tu sais je suis la pire fille!{ATTENTE}"
+    "fr": "Tu sais que je suis la pire fille!{ATTENTE}"
   },
   {
     "id": "E0.BIN:162:0018",
@@ -202,7 +202,7 @@
     "locuteur": "Nanjo",
     "en": "I don't leave things undone.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Je laisse rien d'inachevé.{ATTENTE}"
+    "fr": "Je ne laisse rien d'inachevé.{ATTENTE}"
   },
   {
     "id": "E0.BIN:162:0032",
@@ -321,7 +321,7 @@
     "locuteur": "Mark",
     "en": "You're so stuck-up, this is the first{SAUT}time anyone's ever thanked you!{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "T'es si coince que c'est la première{SAUT}fois qu'on te remercie!{ATTENTE}"
+    "fr": "T'es si coincé que c'est la première{SAUT}fois qu'on te remercie!{ATTENTE}"
   },
   {
     "id": "E0.BIN:162:0049",
@@ -524,14 +524,14 @@
     "locuteur": "Mark",
     "en": "...I'm putting Maki in your hands, man.{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "...Je te confié Maki, mon vieux.{ATTENTE}"
+    "fr": "...Je te confie Maki, mon vieux.{ATTENTE}"
   },
   {
     "id": "E0.BIN:177:0011",
     "locuteur": "Nanjo",
     "en": "We'll be waiting here. Don't take any{SAUT}silly risks.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "On attend ici. Ne prends pas de{SAUT}risqués idiots.{ATTENTE}"
+    "fr": "On attend ici. Ne prenez pas de{SAUT}risques idiots.{ATTENTE}"
   },
   {
     "id": "E0.BIN:177:0012",
@@ -595,7 +595,7 @@
     "locuteur": "Mark",
     "en": "Dammit! How come YOU get to go?{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "Zut! Pourquoi yOtoi tu y vas?{ATTENTE}"
+    "fr": "Zut! Pourquoi c'est TOI qui y vas?{ATTENTE}"
   },
   {
     "id": "E0.BIN:177:0021",

@@ -4,7 +4,7 @@
     "locuteur": "Yukino",
     "en": "It's the end of the line for you, Yuriko!{SAUT}Be a good girl and accept it.{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "C'en est fini de toi, Yuriko! Soit{SAUT}gentille, accepte ton sort.{ATTENTE}"
+    "fr": "C'en est fini de toi, Yuriko! Sois{SAUT}gentille, accepte ton sort.{ATTENTE}"
   },
   {
     "id": "E1.BIN:129:0001",
@@ -214,7 +214,7 @@
     "locuteur": "Ayase",
     "en": "And c'mon, Yukino, don't be so hard on{SAUT}her! Give her a chance.{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Et toi, Yukino, ne soit pas si dure avec{SAUT}elle! Laisse-lui une chance.{ATTENTE}"
+    "fr": "Et toi, Yukino, ne sois pas si dure avec{SAUT}elle! Laisse-lui une chance.{ATTENTE}"
   },
   {
     "id": "E1.BIN:129:0031",
@@ -382,7 +382,7 @@
     "locuteur": "Yuriko",
     "en": "I felt empty, being on my own for so{SAUT}long...! I wanted to just end it all!{ATTENTE}",
     "locuteur_fr": "Yuriko",
-    "fr": "Cette solitude sans fin me{SAUT}consummait...! Je voulais en finir!{ATTENTE}"
+    "fr": "Cette solitude sans fin me{SAUT}consumait...! Je voulais en finir!{ATTENTE}"
   },
   {
     "id": "E1.BIN:129:0055",
@@ -410,7 +410,7 @@
     "locuteur": "Yuriko",
     "en": "I wouldn't have to be alone anymore!{PAUSE}[1E00]{SAUT}That's why I... I...!{ATTENTE}",
     "locuteur_fr": "Yuriko",
-    "fr": "Je ne serais plus seule!{PAUSE}[1E00]{SAUT}Voilà pourquoi Je... Je...!{ATTENTE}"
+    "fr": "Je ne serais plus seule!{PAUSE}[1E00]{SAUT}Voilà pourquoi je... Je...!{ATTENTE}"
   },
   {
     "id": "E1.BIN:129:0059",
@@ -452,7 +452,7 @@
     "locuteur": "Nanjo",
     "en": "Thus was born your eccentric demeanor,{SAUT}providing Thanatos with power.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "D'ici est née votre attitute excentrique,{SAUT}accordant à Thanatos du pouvoir.{ATTENTE}"
+    "fr": "D'ici est née votre attitude excentrique,{SAUT}accordant à Thanatos du pouvoir.{ATTENTE}"
   },
   {
     "id": "E1.BIN:129:0065",
@@ -473,7 +473,7 @@
     "locuteur": "Elly",
     "en": "It came from your unfathomable sadness...{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Il venait de ta tristesse impénétrable...{ATTENTE}"
+    "fr": "Elle venait de ta tristesse insondable...{ATTENTE}"
   },
   {
     "id": "E1.BIN:129:0068",
@@ -487,14 +487,14 @@
     "locuteur": "Elly",
     "en": "That gave rise to despair far stronger{SAUT}than any of your prior feelings.{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Elles ont mené à un désespoir bien plus{SAUT}grand que tes anciennes émotions.{ATTENTE}"
+    "fr": "Ils ont mené à un désespoir bien plus{SAUT}grand que tes anciennes émotions.{ATTENTE}"
   },
   {
     "id": "E1.BIN:129:0070",
     "locuteur": "Elly",
     "en": "Combined with your sadness, that was the{SAUT}root of both your peculiar attitude...{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Et avec ta tristesse, ce fût le point de{SAUT}départ de cette attitude singulière...{ATTENTE}"
+    "fr": "Et avec ta tristesse, ce fut le point de{SAUT}départ de cette attitude singulière...{ATTENTE}"
   },
   {
     "id": "E1.BIN:129:0071",
@@ -508,7 +508,7 @@
     "locuteur": "Elly",
     "en": "I see now, Yuriko, that you too were{SAUT}a victim of the Snow Queen.{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Je comprends mieux. Toi aussi, tu es{SAUT}une victime de la Reine des Neiges{ATTENTE}"
+    "fr": "Je comprends mieux. Toi aussi, tu es{SAUT}une victime de la Reine des Neiges.{ATTENTE}"
   },
   {
     "id": "E1.BIN:129:0073",
@@ -555,12 +555,12 @@
   {
     "id": "E1.BIN:129:0080",
     "en": "{FERME}  > Obtained (*TEXTBOX_STYLE*)[0300](*TEXTBOX_PARAM,0500*)Ambrosia(*TEXTBOX_PARAM,0000*) x3.{ATTENTE}",
-    "fr": "{FERME}  > Obtenu (*TEXTBOX_STYLE*)[0300](*TEXTBOX_PARAM,0500*)Ambrosia(*TEXTBOX_PARAM,0000*) x3.{ATTENTE}"
+    "fr": "{FERME}  > Obtenu (*TEXTBOX_STYLE*)[0300](*TEXTBOX_PARAM,0500*)Ambroisie(*TEXTBOX_PARAM,0000*) x3.{ATTENTE}"
   },
   {
     "id": "E1.BIN:129:0081",
     "en": "{FERME} > Obtained (*TEXTBOX_STYLE*)[0300](*TEXTBOX_PARAM,0500*)Ambrosia(*TEXTBOX_PARAM,0000*) x2.{ATTENTE}",
-    "fr": "{FERME} > Obtenu (*TEXTBOX_STYLE*)[0300](*TEXTBOX_PARAM,0500*)Ambrosia(*TEXTBOX_PARAM,0000*) x2.{ATTENTE}"
+    "fr": "{FERME} > Obtenu (*TEXTBOX_STYLE*)[0300](*TEXTBOX_PARAM,0500*)Ambroisie(*TEXTBOX_PARAM,0000*) x2.{ATTENTE}"
   },
   {
     "id": "E1.BIN:129:0083",

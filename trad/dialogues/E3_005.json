@@ -88,7 +88,7 @@
     "locuteur": "Nanjo",
     "en": "Wait... That makes it feel even colder.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Attends... Ça rend le froid pire.{ATTENTE}"
+    "fr": "Attendez... Ça rend le froid pire.{ATTENTE}"
   },
   {
     "id": "E3.BIN:036:0018",
@@ -102,7 +102,7 @@
     "locuteur": "Brown",
     "en": "Night Queen or no, I'm not letting{SAUT}whoever did this off the hook!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Reine de la nuit ou pas, je laisse pas{SAUT}le coupable filer!{ATTENTE}"
+    "fr": "Reine de la Nuit ou pas, je laisse pas{SAUT}le coupable filer!{ATTENTE}"
   },
   {
     "id": "E3.BIN:036:0021",
@@ -137,7 +137,7 @@
     "locuteur": "Brown",
     "en": "H-Hey! Look... There's something on{SAUT}the floor.{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "H-Hey! Regarde... Un truc par{SAUT}terre.{ATTENTE}"
+    "fr": "H-Hé! Regarde... Un truc par{SAUT}terre.{ATTENTE}"
   },
   {
     "id": "E3.BIN:036:0026",
@@ -242,7 +242,7 @@
     "locuteur": "Ayase",
     "en": "Hey, look! His eyelashes are frozen.{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Hey, regarde! Ses cils sont gelés.{ATTENTE}"
+    "fr": "Hé, regarde! Ses cils sont gelés.{ATTENTE}"
   },
   {
     "id": "E3.BIN:037:0002",
@@ -350,14 +350,14 @@
     "locuteur": "Reiho",
     "en": "Hee-ho! This is the 4th floor.{ATTENTE}",
     "locuteur_fr": "Reiho",
-    "fr": "Hi-ho! Voici le 4e étage.{ATTENTE}"
+    "fr": "Hi-ho! Voici le 3e étage.{ATTENTE}"
   },
   {
     "id": "E3.BIN:038:0001",
     "locuteur": "Raiho",
     "en": "Hee-ho! Hey, you guys!{ATTENTE}",
     "locuteur_fr": "Raiho",
-    "fr": "Hi-ho! Hey, vous là!{ATTENTE}"
+    "fr": "Hi-ho! Hé, vous là!{ATTENTE}"
   },
   {
     "id": "E3.BIN:038:0002",
@@ -569,7 +569,7 @@
     "locuteur": "Reiho",
     "en": "Hee-ho! This is the 5th floor.{ATTENTE}",
     "locuteur_fr": "Reiho",
-    "fr": "Hi-ho! Voici le 5e étage.{ATTENTE}"
+    "fr": "Hi-ho! Voici le 4e étage.{ATTENTE}"
   },
   {
     "id": "E3.BIN:041:0002",

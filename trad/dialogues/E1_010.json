@@ -4,7 +4,7 @@
     "locuteur": "Yukino",
     "en": "Huh... That's what made you shut yourself{SAUT}up in the Dream World.{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Hein... C'est ça qui t'a enfermée{SAUT}dans le monde des rêves.{ATTENTE}"
+    "fr": "Hein... C'est ça qui t'a enfermée{SAUT}dans le Monde des Rêves.{ATTENTE}"
   },
   {
     "id": "E1.BIN:055:0001",
@@ -25,14 +25,14 @@
     "locuteur": "Kumi",
     "en": "The Snow Queen... that mask immediately{SAUT}understood my pain and anguish...!{ATTENTE}",
     "locuteur_fr": "Kumi",
-    "fr": "La reine des neiges... ce masque a vite{SAUT}compris ma peine, mon angoisse...!{ATTENTE}"
+    "fr": "La Reine des Neiges... ce masque a vite{SAUT}compris ma peine, mon angoisse...!{ATTENTE}"
   },
   {
     "id": "E1.BIN:055:0004",
     "locuteur": "Kumi",
     "en": "Y-You're just like my father and the{SAUT}others in the drama club!{ATTENTE}",
     "locuteur_fr": "Kumi",
-    "fr": "Y-Tu es comme mon père et les{SAUT}autres du club de théâtre!{ATTENTE}"
+    "fr": "T-Tu es comme mon père et les{SAUT}autres du club de théâtre!{ATTENTE}"
   },
   {
     "id": "E1.BIN:055:0005",
@@ -116,7 +116,7 @@
     "locuteur": "Kumi",
     "en": "But... but...! What could I do?{ATTENTE}",
     "locuteur_fr": "Kumi",
-    "fr": "Mais...! Que faire moi?{ATTENTE}"
+    "fr": "Mais... mais...! Je pouvais faire quoi?{ATTENTE}"
   },
   {
     "id": "E1.BIN:055:0017",
@@ -221,7 +221,7 @@
     "locuteur": "Kumi",
     "en": "Wh-Who do you think you are!?{ATTENTE}",
     "locuteur_fr": "Kumi",
-    "fr": "Qu-Pour qui tu te prends!?{ATTENTE}"
+    "fr": "P-Pour qui tu te prends!?{ATTENTE}"
   },
   {
     "id": "E1.BIN:055:0032",
@@ -270,7 +270,7 @@
     "locuteur": "Hypnos",
     "en": "Then we can return to the bliss of{SAUT}dreams, just the two of us.{ATTENTE}",
     "locuteur_fr": "Hypnos",
-    "fr": "Puis on retrouvera la félicite des{SAUT}rêves, tous les deux.{ATTENTE}"
+    "fr": "Puis on retrouvera la félicité des{SAUT}rêves, tous les deux.{ATTENTE}"
   },
   {
     "id": "E1.BIN:055:0039",
@@ -312,7 +312,7 @@
     "locuteur": "Yukino",
     "en": "Shake off those cobwebs and wait for{SAUT}us, 'cause we're on our way!{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Secoue-toi et attends{SAUT}nous, car on arrive!{ATTENTE}"
+    "fr": "Secoue-toi et attends-nous,{SAUT}car on arrive!{ATTENTE}"
   },
   {
     "id": "E1.BIN:055:0045",
@@ -333,7 +333,7 @@
     "locuteur": "Ayase",
     "en": "Ooooooh! She SO gets on my nerves!{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Ooooooh! Elle SO m'énerve!{ATTENTE}"
+    "fr": "Ooooooh! Elle m'énerve TROP!{ATTENTE}"
   },
   {
     "id": "E1.BIN:055:0048",
@@ -422,7 +422,7 @@
     "locuteur": "Kumi",
     "en": "Rrgh... You...! I'll remember this!{ATTENTE}",
     "locuteur_fr": "Kumi",
-    "fr": "Rgh.. Toi...! Je m'en souviendrai!{ATTENTE}"
+    "fr": "Rgh... Toi...! Je m'en souviendrai!{ATTENTE}"
   },
   {
     "id": "E1.BIN:055:0061",

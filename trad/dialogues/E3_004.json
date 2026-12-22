@@ -162,7 +162,7 @@
     "locuteur": "Male student",
     "en": "Anyway, I'm just glad our food is safe.{ATTENTE}",
     "locuteur_fr": "Élève",
-    "fr": "Bref, content que la bouffe soit sauvé.{ATTENTE}"
+    "fr": "Bref, content que la bouffe soit sauvée.{ATTENTE}"
   },
   {
     "id": "E3.BIN:012:0025",
@@ -323,7 +323,7 @@
     "locuteur": "Brown",
     "en": "That's why I hurried to hide everything{SAUT}except the dairy stuff.{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Du coup j'ai vite tout cache, sauf{SAUT}les produits laitiers.{ATTENTE}"
+    "fr": "Du coup j'ai vite tout caché, sauf{SAUT}les produits laitiers.{ATTENTE}"
   },
   {
     "id": "E3.BIN:012:0048",
@@ -372,7 +372,7 @@
     "locuteur": "Brown",
     "en": "Persona, huh...? Well, depending how you{SAUT}use it, anything might be possible.{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Persona, hein...? Bon, selon comment tu{SAUT}l'utilisés, tout est possible.{ATTENTE}"
+    "fr": "Persona, hein...? Bon, selon comment tu{SAUT}l'utilises, tout est possible.{ATTENTE}"
   },
   {
     "id": "E3.BIN:012:0055",
@@ -386,7 +386,7 @@
     "locuteur": "Brown",
     "en": "Then again, I have no flaws, so there's{SAUT}nothing for me to worry about.{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Mais bon, je suis parfait, alors y'à{SAUT}rien dont je dois m'inquiéter.{ATTENTE}"
+    "fr": "Mais bon, je suis parfait, alors y'a{SAUT}rien dont je dois m'inquiéter.{ATTENTE}"
   },
   {
     "id": "E3.BIN:012:0057",
@@ -400,7 +400,7 @@
     "locuteur": "Elly",
     "en": "We went through hell, no thanks to{SAUT}Ayase. Honestly, that girl...{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "On a vécu l'enfer, à cause de{SAUT}Ayase. Honnêtement, cette fille...{ATTENTE}"
+    "fr": "On a vécu l'enfer, à cause{SAUT}d'Ayase. Honnêtement, cette fille...{ATTENTE}"
   },
   {
     "id": "E3.BIN:012:0059",
@@ -414,7 +414,7 @@
     "locuteur": "Elly",
     "en": "Let's hurry to the next floor.{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Vite allons à l'étage suivant.{ATTENTE}"
+    "fr": "Vite, allons à l'étage suivant.{ATTENTE}"
   },
   {
     "id": "E3.BIN:032:0000",
@@ -481,7 +481,7 @@
     "locuteur": "Reiho",
     "en": "Hey! A sandbag can't move like that!{ATTENTE}",
     "locuteur_fr": "Reiho",
-    "fr": "Hey! Un sac de sable bouge pas!{ATTENTE}"
+    "fr": "Hé! Un sac de sable bouge pas!{ATTENTE}"
   },
   {
     "id": "E3.BIN:033:0003",

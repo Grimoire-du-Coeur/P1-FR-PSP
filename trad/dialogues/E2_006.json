@@ -11,7 +11,7 @@
     "locuteur": "Mark",
     "en": "With this power, we should be able to{SAUT}find out why this is happenin'!{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "Avec ce pouvoir, on devrait pouvoir{SAUT}comprendre pourquoi ça arriv'!{ATTENTE}"
+    "fr": "Avec ce pouvoir, on devrait pouvoir{SAUT}comprendre pourquoi ça arrive!{ATTENTE}"
   },
   {
     "id": "E2.BIN:080:0002",
@@ -25,28 +25,28 @@
     "locuteur": "Yukino",
     "en": "What is this bullshit!? Whoever's doing{SAUT}this is gonna pay!{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Quelle connerie!? Celui qui fait{SAUT}ça va payer!{ATTENTE}"
+    "fr": "C'est quoi ce délire!? Celui qui{SAUT}fait ça va le payer!{ATTENTE}"
   },
   {
     "id": "E2.BIN:080:0004",
     "locuteur": "Yukino",
     "en": "I'll get this place back to normal or{SAUT}die trying!{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Je vais tout remettre en ordre,{SAUT}quoi qu'arrive!{ATTENTE}"
+    "fr": "Je vais tout remettre en ordre,{SAUT}quoi qu'il arrive!{ATTENTE}"
   },
   {
     "id": "E2.BIN:080:0005",
     "locuteur": "Doctor",
     "en": "Dammit, why can't I get to the ICU!?{SAUT}There's a patient in there!{ATTENTE}",
     "locuteur_fr": "Docteur",
-    "fr": "Bon sang, pourquoi je n'arrive pas aux{SAUT}soins intensifs!? Il y a un patient!{ATTENTE}"
+    "fr": "Bon sang, pourquoi j'arrive pas aux{SAUT}soins intensifs!? Il y a un patient!{ATTENTE}"
   },
   {
     "id": "E2.BIN:080:0006",
     "locuteur": "Doctor",
     "en": "I have to treat the Sonomura girl...!{ATTENTE}",
     "locuteur_fr": "Docteur",
-    "fr": "Dois soigner la fille Sonomura...!{ATTENTE}"
+    "fr": "Je dois soigner la fille Sonomura...!{ATTENTE}"
   },
   {
     "id": "E2.BIN:080:0007",
@@ -60,7 +60,7 @@
     "locuteur": "Nurse",
     "en": "I'd treat your wounds at the examination{SAUT}room, but... I can't find it!{ATTENTE}",
     "locuteur_fr": "Infirmière",
-    "fr": "Je soignerais tes blessures à l'examen{SAUT}mais... Je le trouve pas!{ATTENTE}"
+    "fr": "Je te soignerais en salle{SAUT}d'examen, mais... je la trouve pas!{ATTENTE}"
   },
   {
     "id": "E2.BIN:080:0009",
@@ -144,7 +144,7 @@
     "locuteur": "Old man",
     "en": "Say, Akiko? Is lunch ready yet?{ATTENTE}",
     "locuteur_fr": "Vieil homme",
-    "fr": "Dis, Akiko? Le repas prêt?{ATTENTE}"
+    "fr": "Dis, Akiko? Le repas est prêt?{ATTENTE}"
   },
   {
     "id": "E2.BIN:082:0000",
@@ -186,7 +186,7 @@
     "locuteur": "Patient",
     "en": "How can I get it treated when I can't{SAUT}reach the dentistry ward!?{ATTENTE}",
     "locuteur_fr": "Patient",
-    "fr": "Comment je la soigne je peux pas{SAUT}atteindre le service dentaire!?{ATTENTE}"
+    "fr": "Comment la soigner si je peux pas{SAUT}atteindre le service dentaire!?{ATTENTE}"
   },
   {
     "id": "E2.BIN:082:0006",

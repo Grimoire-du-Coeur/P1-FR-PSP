@@ -207,7 +207,7 @@
     "locuteur": "Student council president",
     "en": "The Vice-Principal almost caught me,{SAUT}which would have been bad.{ATTENTE}",
     "locuteur_fr": "Président du conseil",
-    "fr": "Le vice-proviseur a failli m'attraper,{SAUT}et ça aurait été fâcheux.{ATTENTE}"
+    "fr": "Le proviseur adjoint a failli{SAUT}m'attraper, et ça aurait été fâcheux.{ATTENTE}"
   },
   {
     "id": "E3.BIN:002:0003",
@@ -396,7 +396,7 @@
     "locuteur": "Clerk",
     "en": "Welcoooome... I from Devil's Peak.{ATTENTE}",
     "locuteur_fr": "Vendeur",
-    "fr": "Bienv.. Moi venir du Pic du Diable.{ATTENTE}",
+    "fr": "Bienv... Moi venir du Pic du Diable.{ATTENTE}",
     "_occurrences": 4
   },
   {
@@ -434,7 +434,7 @@
     "locuteur": "Yukino",
     "en": "From Devil's Peak, huh? Then is that{SAUT}kid a demon too...?{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Du pic du diable, hein? Alors ce{SAUT}gamin est un démon...?{ATTENTE}",
+    "fr": "Du Pic du Diable, hein? Alors ce{SAUT}gamin est un démon...?{ATTENTE}",
     "_occurrences": 2
   },
   {

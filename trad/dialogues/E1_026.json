@@ -60,7 +60,7 @@
     "locuteur": "Snow Queen's voice",
     "en": "Ahaha... There's no use in thrusting that{SAUT}gap-riddled mirror at me.{ATTENTE}",
     "locuteur_fr": "Voix de la Reine",
-    "fr": "Ahaha... Inutile de brandir contre moi{SAUT}ce miroir crible de brèches.{ATTENTE}"
+    "fr": "Ahaha... Inutile de brandir contre moi{SAUT}ce miroir criblé de brèches.{ATTENTE}"
   },
   {
     "id": "E1.BIN:145:0009",
@@ -201,7 +201,7 @@
     "locuteur": "Yukino",
     "en": "The Night Queen, huh...?{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "La reine de la nuit...?{ATTENTE}"
+    "fr": "La Reine de la Nuit...?{ATTENTE}"
   },
   {
     "id": "E1.BIN:145:0029",
@@ -292,7 +292,7 @@
     "locuteur": "Elly",
     "en": "In order to sever the mask's curse, we{SAUT}absolutely must defeat the Night Queen.{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Pour briser la malédiction du masque,{SAUT}il faut vaincre la reine de la nuit.{ATTENTE}"
+    "fr": "Pour briser la malédiction du masque,{SAUT}il faut vaincre la Reine de la Nuit.{ATTENTE}"
   },
   {
     "id": "E1.BIN:147:0000",
@@ -341,7 +341,7 @@
     "locuteur": "Ms. Saeko",
     "en": "She's one of the students who fell under{SAUT}the Snow Queen's thrall.{ATTENTE}",
     "locuteur_fr": "Mme Saeko",
-    "fr": "C'est une élève tombée sous{SAUT}l'emprise de la reine des neiges.{ATTENTE}"
+    "fr": "C'est une élève tombée sous{SAUT}l'emprise de la Reine des Neiges.{ATTENTE}"
   },
   {
     "id": "E1.BIN:147:0008",
@@ -355,7 +355,7 @@
     "locuteur": "Yukino",
     "en": "Th-Then... the Snow Queen possessing{SAUT}you was your friend...?{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "A-Alors... la reine des neiges en vous{SAUT}était votre amie...?{ATTENTE}"
+    "fr": "A-Alors... la Reine des Neiges en vous{SAUT}était votre amie...?{ATTENTE}"
   },
   {
     "id": "E1.BIN:147:0010",
@@ -383,7 +383,7 @@
     "locuteur": "Nanjo",
     "en": "But why would your best friend try to{SAUT}use you as a sacrifice...?{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Mais pourquoi votre meilleure amie{SAUT}vous offrir en sacrifice...?{ATTENTE}"
+    "fr": "Mais pourquoi votre meilleure amie{SAUT}vous aurait-elle sacrifiée...?{ATTENTE}"
   },
   {
     "id": "E1.BIN:147:0014",

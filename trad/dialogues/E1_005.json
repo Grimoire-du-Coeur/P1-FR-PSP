@@ -12,7 +12,7 @@
     "locuteur": "Mysterious butterfly",
     "en": "The Snow Queen's power seems to be weaker{SAUT}after you saved Toro from his Persona.{ATTENTE}",
     "locuteur_fr": "Papillon mystérieux",
-    "fr": "Le pouvoir de la Reine des Neiges faiblit{SAUT}depuis que tu as sauvé Toro du Persona.{ATTENTE}",
+    "fr": "Le pouvoir de la Reine des Neiges faiblit{SAUT}depuis que Toro est libéré de sa Persona.{ATTENTE}",
     "_occurrences": 3
   },
   {
@@ -444,7 +444,7 @@
     "locuteur": "Yukino",
     "en": "Ugh! If I never see Michiko again, it'll{SAUT}be too soon.{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Ugh! Si je revois jamais Michiko, ce{SAUT}sera déjà trop tôt.{ATTENTE}"
+    "fr": "Ugh! Si je revois plus jamais{SAUT}Michiko, ça m'ira très bien.{ATTENTE}"
   },
   {
     "id": "E1.BIN:012:0035",

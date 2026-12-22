@@ -166,7 +166,7 @@
     "locuteur": "Ayase",
     "en": "What are you saying!?{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Tu dis quoi la!?{ATTENTE}"
+    "fr": "Tu dis quoi là!?{ATTENTE}"
   },
   {
     "id": "E1.BIN:001:0024",
@@ -215,7 +215,7 @@
     "locuteur": "Mask",
     "en": "\"Taken her over\"? That's not very nice.{ATTENTE}",
     "locuteur_fr": "Masque",
-    "fr": "\"Possede\"? Ce n'est pas très gentil.{ATTENTE}"
+    "fr": "\"Possédé\"? Ce n'est pas très gentil.{ATTENTE}"
   },
   {
     "id": "E1.BIN:001:0031",
@@ -257,7 +257,7 @@
     "locuteur": "Yukino",
     "en": "Can it! What do you want with Ms. Saeko!?{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Ferme-là! Tu veux quoi à Mme Saeko!?{ATTENTE}"
+    "fr": "Ferme-la! Tu veux quoi à Mme Saeko!?{ATTENTE}"
   },
   {
     "id": "E1.BIN:001:0037",
@@ -320,7 +320,7 @@
     "locuteur": "Snow Queen",
     "en": "Well, aren't you brave? Fine... you can{SAUT}have her.{ATTENTE}",
     "locuteur_fr": "Reine des Neiges",
-    "fr": "Quel courage? Bien... tu{SAUT}peux la reprendre.{ATTENTE}"
+    "fr": "Quel courage! Bien... tu{SAUT}peux la reprendre.{ATTENTE}"
   },
   {
     "id": "E1.BIN:001:0046",
@@ -383,7 +383,7 @@
     "locuteur": "Snow Queen",
     "en": "I can't wait to bask in your beautiful{SAUT}despair...{ATTENTE}",
     "locuteur_fr": "Reine des Neiges",
-    "fr": "J'ai hâté de savourer ce beau{SAUT}désespoir...{ATTENTE}"
+    "fr": "J'ai hâte de savourer ce beau{SAUT}désespoir...{ATTENTE}"
   },
   {
     "id": "E1.BIN:001:0055",

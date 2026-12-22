@@ -235,7 +235,7 @@
     "locuteur": "Maki",
     "en": "(*APELLIDO_HEROE*), let's try our luck at{SAUT}the (*TEXTBOX_PARAM,0700*)Alaya Shrine(*TEXTBOX_PARAM,0000*).{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "(*APELLIDO_HEROE*), tentons notre chance à{SAUT}l'(*TEXTBOX_PARAM,0700*)Temple Alaya(*TEXTBOX_PARAM,0000*).{ATTENTE}"
+    "fr": "(*APELLIDO_HEROE*), tentons notre chance au{SAUT}(*TEXTBOX_PARAM,0700*)Temple Alaya(*TEXTBOX_PARAM,0000*).{ATTENTE}"
   },
   {
     "id": "E0.BIN:070:0036",

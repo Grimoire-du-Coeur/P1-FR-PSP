@@ -102,7 +102,7 @@
     "locuteur": "Yosuke",
     "en": "I'm sorry I was the cause of so much{SAUT}trouble for everyone.{ATTENTE}",
     "locuteur_fr": "Yosuke",
-    "fr": "Pardon d'avoir cause tant d'ennuis{SAUT}à tout le monde.{ATTENTE}"
+    "fr": "Pardon d'avoir causé tant d'ennuis{SAUT}à tout le monde.{ATTENTE}"
   },
   {
     "id": "E0.BIN:101:0015",
@@ -455,7 +455,7 @@
     "locuteur": "Yosuke",
     "en": "Yeah, I did like Maki... But that was{SAUT}in the past. I like you now, Chisato!{ATTENTE}",
     "locuteur_fr": "Yosuke",
-    "fr": "Oui, j'aimais Maki... Mais c'est du{SAUT}passé. La c'est toi, Chisato!{ATTENTE}"
+    "fr": "Oui, j'aimais Maki... Mais c'est du{SAUT}passé. Là, c'est toi, Chisato!{ATTENTE}"
   },
   {
     "id": "E0.BIN:101:0067",
@@ -553,7 +553,7 @@
     "locuteur": "Chisato",
     "en": "I... always thought you still liked{SAUT}Maki, Yosuke.{ATTENTE}",
     "locuteur_fr": "Chisato",
-    "fr": "I... croyais que tu aimais encore{SAUT}Maki, Yosuke.{ATTENTE}"
+    "fr": "J-Je... croyais que tu aimais encore{SAUT}Maki, Yosuke.{ATTENTE}"
   },
   {
     "id": "E0.BIN:101:0081",
@@ -567,7 +567,7 @@
     "locuteur": "Mark",
     "en": "Ugh, I think I have a cramp.{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "Aie, je crois, une crampe.{ATTENTE}"
+    "fr": "Aïe, je crois que j'ai une crampe.{ATTENTE}"
   },
   {
     "id": "E0.BIN:101:0083",
@@ -581,7 +581,7 @@
     "locuteur": "Nanjo",
     "en": "Hrm... It seems things moved quickly{SAUT}while I wasn't watching.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Hum... Ça a bien avance{SAUT}pendant que je regardais ailleurs.{ATTENTE}"
+    "fr": "Hum... Ça a bien avancé{SAUT}pendant que je regardais ailleurs.{ATTENTE}"
   },
   {
     "id": "E0.BIN:101:0085",
@@ -602,7 +602,7 @@
     "locuteur": "Brown",
     "en": "Whoa, and Chisato's moles are gone!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Oh, et Chisato à plus ses grains!{ATTENTE}"
+    "fr": "Oh, et Chisato a plus ses grains!{ATTENTE}"
   },
   {
     "id": "E0.BIN:101:0088",

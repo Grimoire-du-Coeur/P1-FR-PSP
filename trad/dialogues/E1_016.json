@@ -242,14 +242,14 @@
     "locuteur": "Nanjo",
     "en": "She's exploiting their weaknesses in{SAUT}the most efficient manner.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Elle exploite leurs faiblesses de{SAUT}mannière optimale.{ATTENTE}"
+    "fr": "Elle exploite leurs faiblesses de{SAUT}manière optimale.{ATTENTE}"
   },
   {
     "id": "E1.BIN:081:0035",
     "locuteur": "Nanjo",
     "en": "As near as I can tell, though, there's{SAUT}no purpose to it.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Cependant, de ce que je vois, elles{SAUT}n'ont aucun but précis{ATTENTE}"
+    "fr": "Cependant, de ce que je vois, elles{SAUT}n'ont aucun but précis.{ATTENTE}"
   },
   {
     "id": "E1.BIN:081:0036",
@@ -418,7 +418,7 @@
     "locuteur": "Brown",
     "en": "Cut this out and get those chains off{SAUT}them right now!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Arrête ça et libère-les sur le{SAUT}champs!{ATTENTE}"
+    "fr": "Arrête ça et libère-les{SAUT}sur-le-champ!{ATTENTE}"
   },
   {
     "id": "E1.BIN:081:0060",
@@ -432,7 +432,7 @@
     "locuteur": "Michiko",
     "en": "What a beautiful friendship, yes?{ATTENTE}",
     "locuteur_fr": "Michiko",
-    "fr": "QUelle belle amitié, pas vrai?{ATTENTE}"
+    "fr": "Quelle belle amitié, pas vrai?{ATTENTE}"
   },
   {
     "id": "E1.BIN:081:0062",
@@ -460,7 +460,7 @@
     "locuteur": "Michiko",
     "en": "I'll tell you where the key is so you can{SAUT}free these ugly fellows from their chains!{ATTENTE}",
     "locuteur_fr": "Michiko",
-    "fr": "Je vais vous dire où se trouve la clé pour{SAUT}libérer ces laiderons de leurs chaines!{ATTENTE}"
+    "fr": "Je vais vous dire où se trouve la clé pour{SAUT}libérer ces laiderons de leurs chaînes!{ATTENTE}"
   },
   {
     "id": "E1.BIN:081:0066",
@@ -567,7 +567,7 @@
     "locuteur": "Michiko",
     "en": "The choice is yours! I'll see you soon!{ATTENTE}",
     "locuteur_fr": "Michiko",
-    "fr": "Le choix est entre vos main! À bientôt!{ATTENTE}"
+    "fr": "Le choix est entre vos mains! À bientôt!{ATTENTE}"
   },
   {
     "id": "E1.BIN:081:0081",
@@ -686,7 +686,7 @@
     "locuteur": "Elly",
     "en": "Gah, I can't stand that Michiko!{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Cette Michiko, je peux pas me la voir!{ATTENTE}"
+    "fr": "Cette Michiko, je peux pas la voir!{ATTENTE}"
   },
   {
     "id": "E1.BIN:081:0098",

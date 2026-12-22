@@ -18,7 +18,7 @@
     "locuteur": "Yukino",
     "en": "You know how they say to let sleeping{SAUT}dogs lie? We should leave these be.{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Méfions-nous de l'eau qui dort, comme{SAUT}on dit. On devrai éviter d'y toucher.{ATTENTE}"
+    "fr": "Méfions-nous de l'eau qui dort, comme{SAUT}on dit. On devrait éviter d'y toucher.{ATTENTE}"
   },
   {
     "id": "E1.BIN:098:0003",
@@ -32,7 +32,7 @@
     "locuteur": "Yuriko",
     "en": "I put together a present just 'cause you{SAUT}guys were trying soooo hard.{ATTENTE}",
     "locuteur_fr": "Yuriko",
-    "fr": "Je vous ai préparé un cadeau pour vous{SAUT}être donnés tant de mal.{ATTENTE}"
+    "fr": "Je vous ai préparé un cadeau pour vous{SAUT}être donné tant de mal.{ATTENTE}"
   },
   {
     "id": "E1.BIN:098:0005",
@@ -102,7 +102,7 @@
     "locuteur": "Yuriko",
     "en": "I knew you'd get it! I think you and me{SAUT}could be best friends forever!{ATTENTE}",
     "locuteur_fr": "Yuriko",
-    "fr": "J'en étais sûre! On pourrait être tous{SAUT}être meilleurs amis pour la vie!{ATTENTE}"
+    "fr": "J'en étais sûre! On pourrait tous{SAUT}être meilleurs amis pour la vie!{ATTENTE}"
   },
   {
     "id": "E1.BIN:098:0015",
@@ -123,7 +123,7 @@
     "locuteur": "Elly",
     "en": "I'm sure you're up to no good with this{SAUT}so-called \"gift.\" It's a waste of time.{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Je suis sûre que ce \"cadeau.\" est de{SAUT}mauvaise augure. Quelle perte de temps.{ATTENTE}"
+    "fr": "Je suis sûre que ce \"cadeau\" est de{SAUT}mauvais augure. Quelle perte de temps.{ATTENTE}"
   },
   {
     "id": "E1.BIN:098:0018",
@@ -165,7 +165,7 @@
     "locuteur": "Yuriko",
     "en": "And of course, something bad will happen{SAUT}if you open the wrong one. Uh-oh!{ATTENTE}",
     "locuteur_fr": "Yuriko",
-    "fr": "Et bien-sûr, vous aurez une mauvaise{SAUT}surprise si vous vous trompez. Oh-oh!{ATTENTE}"
+    "fr": "Et bien sûr, vous aurez une mauvaise{SAUT}surprise si vous vous trompez. Oh-oh!{ATTENTE}"
   },
   {
     "id": "E1.BIN:098:0024",
@@ -221,7 +221,7 @@
     "locuteur": "Yukino",
     "en": "Yuriko's toying with our lives and loving{SAUT}every minute of it!{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Yuriko joue avec nos vie et elle adore{SAUT}ça!{ATTENTE}"
+    "fr": "Yuriko joue avec nos vies et elle adore{SAUT}ça!{ATTENTE}"
   },
   {
     "id": "E1.BIN:098:0032",
@@ -235,7 +235,7 @@
     "locuteur": "Ayase",
     "en": "I dunno why, but it seems like Yuriko is{SAUT}forcing herself to be like this.{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Je ne sais pas pourquoi, mais on dirait que{SAUT}Yuriko se force à jouer un rôle{ATTENTE}"
+    "fr": "Je ne sais pas pourquoi, mais on dirait{SAUT}que Yuriko se force à jouer un rôle.{ATTENTE}"
   },
   {
     "id": "E1.BIN:098:0034",
@@ -249,7 +249,7 @@
     "locuteur": "Ayase",
     "en": "Gahhh! That Yuriko is such a backstabber!{SAUT}I'm like, SO pissed right now!{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Ahhhh! Cette Yuriko n'est qu'une traître!{SAUT}Qu'est-ce que ça me SOÛLE!{ATTENTE}"
+    "fr": "Ahhhh! Cette Yuriko, quelle traîtresse!{SAUT}Qu'est-ce que ça me SOÛLE!{ATTENTE}"
   },
   {
     "id": "E1.BIN:098:0036",
@@ -277,7 +277,7 @@
     "locuteur": "Nanjo",
     "en": "Yuriko's traps fall decidedly into the{SAUT}latter category...{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Le piège de Yuriko fait parti de la{SAUT}seconde catégorie...{ATTENTE}"
+    "fr": "Le piège de Yuriko fait partie de la{SAUT}seconde catégorie...{ATTENTE}"
   },
   {
     "id": "E1.BIN:098:0040",
@@ -473,7 +473,7 @@
     "locuteur": "Yukino",
     "en": "Wh-What!? What's happening!? Oh, don't{SAUT}tell me...{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Q-Quoi!? QU'est-ce qu'il se passe!? Ce{SAUT}n'est pas...{ATTENTE}"
+    "fr": "Q-Quoi!? Qu'est-ce qu'il se passe!? Ce{SAUT}n'est pas...{ATTENTE}"
   },
   {
     "id": "E1.BIN:098:0071",
@@ -494,7 +494,7 @@
     "locuteur": "Yukino",
     "en": "You said you'd take full responsibility,{SAUT}didn't you!? When we opened the chest!?{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Tu as dit que ce serait de ta faute, pas{SAUT}vai!? Lorsqu'on a ouvert le coffre!?{ATTENTE}"
+    "fr": "Tu as dit que ce serait de ta faute, pas{SAUT}vrai!? Lorsqu'on a ouvert le coffre!?{ATTENTE}"
   },
   {
     "id": "E1.BIN:098:0074",
