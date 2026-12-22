@@ -393,14 +393,14 @@
     "locuteur": "Tsutomu",
     "en": "I wonder if Yarai-Ku is okay. Eeeheehee...{ATTENTE}",
     "locuteur_fr": "Tsutomu",
-    "fr": "Yarai-Ku va bien? Eeeheehee...{ATTENTE}"
+    "fr": "Yarai-Ku va bien? Hihihi...{ATTENTE}"
   },
   {
     "id": "E1.BIN:012:0026",
     "locuteur": "Tsutomu",
     "en": "By the way, I heard there was some{SAUT}commotion at the (*TEXTBOX_PARAM,0700*)cafeteria(*TEXTBOX_PARAM,0000*). Eeeheehee...{ATTENTE}",
     "locuteur_fr": "Tsutomu",
-    "fr": "Au fait, il y aurait eu du remue-ménage{SAUT}à la (*TEXTBOX_PARAM,0700*)cantine(*TEXTBOX_PARAM,0000*). Eeeheehee...{ATTENTE}"
+    "fr": "Au fait, il y aurait eu du remue-ménage{SAUT}à la (*TEXTBOX_PARAM,0700*)cantine(*TEXTBOX_PARAM,0000*). Hihihi...{ATTENTE}"
   },
   {
     "id": "E1.BIN:012:0027",
@@ -414,7 +414,7 @@
     "locuteur": "Tsutomu",
     "en": "You know the classroom that's all frozen?{SAUT}Eeeheehee... The isolated one.{ATTENTE}",
     "locuteur_fr": "Tsutomu",
-    "fr": "Tu connais la salle toute gelée?{SAUT}Eeeheehee... Celle qui est isolée.{ATTENTE}",
+    "fr": "Tu connais la salle toute gelée?{SAUT}Hihihi... Celle qui est isolée.{ATTENTE}",
     "_occurrences": 2
   },
   {
@@ -422,7 +422,7 @@
     "locuteur": "Tsutomu",
     "en": "They say the door opens now. Eeeheehee...{ATTENTE}",
     "locuteur_fr": "Tsutomu",
-    "fr": "La porte s'ouvre, dit-on. Eeeheehee...{ATTENTE}",
+    "fr": "La porte s'ouvre, dit-on. Hihihi...{ATTENTE}",
     "_occurrences": 2
   },
   {
@@ -430,7 +430,7 @@
     "locuteur": "Tsutomu",
     "en": "The lovely miss Eriko just left to check{SAUT}it out. Eeeheehee...{ATTENTE}",
     "locuteur_fr": "Tsutomu",
-    "fr": "La charmante Eriko vient de partir voir{SAUT}ça. Eeeheehee...{ATTENTE}"
+    "fr": "La charmante Eriko vient de partir voir{SAUT}ça. Hihihi...{ATTENTE}"
   },
   {
     "id": "E1.BIN:012:0033",
