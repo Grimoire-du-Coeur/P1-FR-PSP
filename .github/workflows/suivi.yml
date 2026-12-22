@@ -41,12 +41,12 @@ jobs:
       # personnel, lui, hérite de la dérogation accordée aux administrateurs.
       # Tant que le secret n'est pas défini, on retombe sur le jeton du robot
       # et tout marche : c'est le cas aujourd'hui.
-      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main
           token: ${{ secrets.SUIVI_TOKEN || github.token }}
 
-      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.12'
 
