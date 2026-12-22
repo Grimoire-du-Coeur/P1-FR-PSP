@@ -312,7 +312,7 @@
     "locuteur": "Drama club president",
     "en": "You have the title role in \"The Snow{SAUT}Queen,\" and you're not rehearsing?{ATTENTE}",
     "locuteur_fr": "Présidente",
-    "fr": "Tu as le rôle-titre dans \"La reine des{SAUT}Neiges,\" et tu ne répètes pas?{ATTENTE}"
+    "fr": "Tu as le rôle-titre dans \"La Reine des{SAUT}Neiges,\" et tu ne répètes pas?{ATTENTE}"
   },
   {
     "id": "E1.BIN:054:0002",
@@ -438,7 +438,7 @@
     "locuteur": "Kumi",
     "en": "I... I didn't mean to...{ATTENTE}",
     "locuteur_fr": "Kumi",
-    "fr": "I... Je voulais pas...{ATTENTE}"
+    "fr": "J-Je voulais pas...{ATTENTE}"
   },
   {
     "id": "E1.BIN:054:0020",

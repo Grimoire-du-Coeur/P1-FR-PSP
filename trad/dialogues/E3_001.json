@@ -32,7 +32,7 @@
     "locuteur": "Younger girl",
     "en": "Heh... We're done for.{ATTENTE}",
     "locuteur_fr": "Jeune fille",
-    "fr": "Héh... On est foutus.{ATTENTE}"
+    "fr": "Hé... On est foutus.{ATTENTE}"
   },
   {
     "id": "E3.BIN:001:0005",
@@ -60,7 +60,7 @@
     "locuteur": "Younger girl",
     "en": "Heh... A blue room and a blue piano.{ATTENTE}",
     "locuteur_fr": "Jeune fille",
-    "fr": "Héh... Une pièce bleue, un piano bleu.{ATTENTE}"
+    "fr": "Hé... Une pièce bleue, un piano bleu.{ATTENTE}"
   },
   {
     "id": "E3.BIN:001:0009",
@@ -74,14 +74,14 @@
     "locuteur": "Younger girl",
     "en": "It's the room just to our left. Heh...{ATTENTE}",
     "locuteur_fr": "Jeune fille",
-    "fr": "C'est la pièce juste à gauche. Héh...{ATTENTE}"
+    "fr": "C'est la pièce juste à gauche. Hé...{ATTENTE}"
   },
   {
     "id": "E3.BIN:001:0011",
     "locuteur": "Younger girl",
     "en": "Heh... There's a light floating in a{SAUT}dark room.{ATTENTE}",
     "locuteur_fr": "Jeune fille",
-    "fr": "Héh... Il y a une lumière qui flotte{SAUT}dans une pièce sombre.{ATTENTE}"
+    "fr": "Hé... Il y a une lumière qui flotte{SAUT}dans une pièce sombre.{ATTENTE}"
   },
   {
     "id": "E3.BIN:001:0012",
@@ -102,7 +102,7 @@
     "locuteur": "Younger girl",
     "en": "That's how you get there. Heh...{ATTENTE}",
     "locuteur_fr": "Jeune fille",
-    "fr": "C'est comme ça qu'on y va. Héh...{ATTENTE}"
+    "fr": "C'est comme ça qu'on y va. Hé...{ATTENTE}"
   },
   {
     "id": "E3.BIN:001:0015",
@@ -207,7 +207,7 @@
     "locuteur": "Student council president",
     "en": "The Vice-Principal almost caught me,{SAUT}which would have been bad.{ATTENTE}",
     "locuteur_fr": "Président du conseil",
-    "fr": "Le vice-proviseur a failli m'attraper,{SAUT}et ça aurait été fâcheux.{ATTENTE}"
+    "fr": "Le proviseur adjoint a failli{SAUT}m'attraper, et ça aurait été fâcheux.{ATTENTE}"
   },
   {
     "id": "E3.BIN:002:0003",
@@ -396,7 +396,7 @@
     "locuteur": "Clerk",
     "en": "Welcoooome... I from Devil's Peak.{ATTENTE}",
     "locuteur_fr": "Vendeur",
-    "fr": "Bienv.. Moi venir du Pic du Diable.{ATTENTE}",
+    "fr": "Bienv... Moi venir du Pic du Diable.{ATTENTE}",
     "_occurrences": 4
   },
   {
@@ -434,7 +434,7 @@
     "locuteur": "Yukino",
     "en": "From Devil's Peak, huh? Then is that{SAUT}kid a demon too...?{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Du pic du diable, hein? Alors ce{SAUT}gamin est un démon...?{ATTENTE}",
+    "fr": "Du Pic du Diable, hein? Alors ce{SAUT}gamin est un démon...?{ATTENTE}",
     "_occurrences": 2
   },
   {

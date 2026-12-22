@@ -286,14 +286,14 @@
     "locuteur": "Yukino",
     "en": "I get it! Tomomi saw what she had become{SAUT}in the mirror and came to her senses.{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Je comprends! Tomomi a vu ce qu'elle{SAUT}était devenue et a reprit ses esprits.{ATTENTE}"
+    "fr": "Je comprends! Tomomi a vu ce qu'elle{SAUT}était devenue et a repris ses esprits.{ATTENTE}"
   },
   {
     "id": "E1.BIN:150:0008",
     "locuteur": "Yukino",
     "en": "Then her Persona, the Night Queen, had{SAUT}nowhere to go and went berserk.{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Alors son Persona, la Reine de la Nuit,{SAUT}n'avait plus d'issue et a disjoncté.{ATTENTE}"
+    "fr": "Alors sa Persona, la Reine de la Nuit,{SAUT}n'avait plus d'issue et a disjoncté.{ATTENTE}"
   },
   {
     "id": "E1.BIN:150:0009",
@@ -384,7 +384,7 @@
     "locuteur": "Yukino",
     "en": "Sh-{PAUSE}[1E00]Shut up!{SAUT}Let's go, (*APELLIDO_HEROE*)!{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Ta-{PAUSE}[1E00]Tais-toi!{SAUT}On y va, (*APELLIDO_HEROE*)!{ATTENTE}"
+    "fr": "T-{PAUSE}[1E00]Tais-toi!{SAUT}On y va, (*APELLIDO_HEROE*)!{ATTENTE}"
   },
   {
     "id": "E1.BIN:150:0022",
@@ -541,7 +541,7 @@
     "locuteur": "Tomomi",
     "en": "It was kept near the box with the Snow{SAUT}Queen's mask, to keep the seal strong.{ATTENTE}",
     "locuteur_fr": "Tomomi",
-    "fr": "Elle était près du masque de la Reine{SAUT}des Neiges, pour renforcer le sceau.{ATTENTE}"
+    "fr": "Il était près du masque de la Reine{SAUT}des Neiges, pour renforcer le sceau.{ATTENTE}"
   },
   {
     "id": "E1.BIN:150:0045",
@@ -618,6 +618,6 @@
     "locuteur": "Agastya Tree",
     "en": "Will you inscribe your story on me??{ATTENTE}",
     "locuteur_fr": "Arbre Agastya",
-    "fr": "Gravez votre histoire en moi??{ATTENTE}"
+    "fr": "Gravez votre histoire en moi?{ATTENTE}"
   }
 ]

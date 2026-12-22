@@ -4,7 +4,7 @@
     "locuteur": "Brown",
     "en": "H-Hey, Toro! I'm sorry for hiding the{SAUT}food from you...{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "H-He, Toro! Pardon de t'avoir{SAUT}caché la nourriture...{ATTENTE}"
+    "fr": "H-Hé, Toro! Pardon de t'avoir{SAUT}caché la nourriture...{ATTENTE}"
   },
   {
     "id": "E1.BIN:006:0001",
@@ -128,7 +128,7 @@
     "locuteur": "Brown",
     "en": "D-Don't ask me!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "D-Aucune idée!{ATTENTE}"
+    "fr": "A-Aucune idée!{ATTENTE}"
   },
   {
     "id": "E1.BIN:006:0019",
@@ -163,7 +163,7 @@
     "locuteur": "Toro",
     "en": "Wanna know why? 'Cause the butterfly{SAUT}gave me a demon!{ATTENTE}",
     "locuteur_fr": "Toro",
-    "fr": "Vous voulez savoir? 'Le papillon{SAUT}m'a donné un démon!{ATTENTE}"
+    "fr": "Vous voulez savoir? Le papillon{SAUT}m'a donné un démon!{ATTENTE}"
   },
   {
     "id": "E1.BIN:006:0024",
@@ -422,7 +422,7 @@
     "locuteur": "Toro",
     "en": "Mr. Demon... Oh, Mr. Demon! Come out!{ATTENTE}",
     "locuteur_fr": "Toro",
-    "fr": "M. Démon... Oh, m. Démon! Sors!{ATTENTE}"
+    "fr": "M. Démon... Oh, M. Démon! Sors!{ATTENTE}"
   },
   {
     "id": "E1.BIN:006:0061",
@@ -457,7 +457,7 @@
     "locuteur": "Ayase",
     "en": "Stop dreaming about Mr. Demon and...{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Arrête de rêver de m. Démon et...{ATTENTE}"
+    "fr": "Arrête de rêver de M. Démon et...{ATTENTE}"
   },
   {
     "id": "E1.BIN:006:0066",
@@ -604,14 +604,14 @@
     "locuteur": "Ayase",
     "en": "I like, don't get what keeps you going.{SAUT}Everything about you sucks!{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Je pige genre, pas ce qui te fait tenir.{SAUT}Tout chez toi est nul!{ATTENTE}"
+    "fr": "Je pige pas, genre, ce qui te fait tenir.{SAUT}Tout chez toi est nul!{ATTENTE}"
   },
   {
     "id": "E1.BIN:007:0020",
     "locuteur": "Toro",
     "en": "H-How can you be so mean...?{ATTENTE}",
     "locuteur_fr": "Toro",
-    "fr": "C-Pourquoi t'es si méchante...?{ATTENTE}"
+    "fr": "P-Pourquoi t'es si méchante...?{ATTENTE}"
   },
   {
     "id": "E1.BIN:007:0021",

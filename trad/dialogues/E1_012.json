@@ -81,7 +81,7 @@
     "locuteur": "Principal Ooishi",
     "en": "...If not, then I have nothing more{SAUT}to say.{ATTENTE}",
     "locuteur_fr": "Proviseure Ooishi",
-    "fr": "...Si non, alors je n'ai rien de plus{SAUT}à dire.{ATTENTE}"
+    "fr": "...Sinon, alors je n'ai rien de plus{SAUT}à dire.{ATTENTE}"
   },
   {
     "id": "E1.BIN:066:0012",
@@ -493,7 +493,7 @@
     "locuteur": "Yukino",
     "en": "Heh... {PAUSE}[1E00]Don't worry, you can hold us{SAUT}to it!{PAUSE}[1E00] All of us!{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Héh... {PAUSE}[1E00]T'inquiétez pas, on y sera!{SAUT}{PAUSE}[1E00] Tous!{ATTENTE}"
+    "fr": "Hé... {PAUSE}[1E00]T'inquiétez pas, on y sera!{SAUT}{PAUSE}[1E00] Tous!{ATTENTE}"
   },
   {
     "id": "E1.BIN:066:0071",
@@ -514,7 +514,7 @@
     "locuteur": "Ayase",
     "en": "Heheh! The vice-principal is gonna love{SAUT}us now!{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Héhé! Le vice-proviseur va nous adorer{SAUT}maintenant!{ATTENTE}"
+    "fr": "Héhé! Le proviseur adjoint va{SAUT}nous adorer, maintenant!{ATTENTE}"
   },
   {
     "id": "E1.BIN:066:0074",
@@ -535,7 +535,7 @@
     "locuteur": "Brown",
     "en": "Cool! Now the vice-principal owes me one!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Cool! Le vice-proviseur me doit une!{ATTENTE}"
+    "fr": "Cool! Le proviseur adjoint m'en doit une!{ATTENTE}"
   },
   {
     "id": "E1.BIN:066:0077",

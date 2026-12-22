@@ -186,7 +186,7 @@
     "locuteur": "Nurse Natsumi",
     "en": "I don't know what to do... I'm in a real{SAUT}fix. {PAUSE}[2500]Right, Ms. Saeko?{ATTENTE}",
     "locuteur_fr": "Natsumi",
-    "fr": "Je sais pas quoi faire... Je suis bien{SAUT}embêtée. {PAUSE}[2500]Pas vrai, Mlle Saeko?{ATTENTE}"
+    "fr": "Je sais pas quoi faire... Je suis bien{SAUT}embêtée. {PAUSE}[2500]Pas vrai, Mme Saeko?{ATTENTE}"
   },
   {
     "id": "E2.BIN:178:0015",
@@ -214,7 +214,7 @@
     "locuteur": "Yuko",
     "en": "I'm afraid they're not accessible to the{SAUT}public. So they're not stolen, you see.{ATTENTE}",
     "locuteur_fr": "Yuko",
-    "fr": "Ils ne sont malheureusement pas{SAUT}accessibles au public. Donc pas volés.{ATTENTE}"
+    "fr": "Ils ne sont hélas pas accessibles au{SAUT}public. Cela évite les vols, voyez-vous.{ATTENTE}"
   },
   {
     "id": "E2.BIN:181:0002",

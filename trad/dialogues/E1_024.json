@@ -364,7 +364,7 @@
     "locuteur": "Nanjo",
     "en": "This is not the eternal beauty you{SAUT}wished for!{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Ce n'est pas la beauté éternelle que{SAUT}tu désirais!{ATTENTE}"
+    "fr": "Ce n'est pas la beauté éternelle que{SAUT}vous désiriez!{ATTENTE}"
   },
   {
     "id": "E1.BIN:128:0021",
@@ -399,7 +399,7 @@
     "locuteur": "Brown",
     "en": "Sorry, but I'm gonna have to pass on{SAUT}this \"eternal beauty\" gig!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Désolé, mais je vais devoir passer sur{SAUT}ton plan \"beauté éternelle\"!{ATTENTE}"
+    "fr": "Désolé, mais je vais devoir refuser{SAUT}ton plan \"beauté éternelle\"!{ATTENTE}"
   },
   {
     "id": "E1.BIN:128:0026",
@@ -518,7 +518,7 @@
     "locuteur": "Nanjo",
     "en": "Give it up, Yuriko.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Abandonne, Yuriko.{ATTENTE}"
+    "fr": "Abandonnez, Yuriko.{ATTENTE}"
   },
   {
     "id": "E1.BIN:128:0043",

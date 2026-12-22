@@ -159,7 +159,7 @@
     "locuteur": "Elly",
     "en": "Someone who wasn't frozen must have{SAUT}been here fairly recently.{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Quelqu'un de non gèle est venu ici{SAUT}il y a peu, forcément.{ATTENTE}"
+    "fr": "Quelqu'un de non gelé est venu ici{SAUT}il y a peu, forcément.{ATTENTE}"
   },
   {
     "id": "E1.BIN:193:0000",
@@ -323,7 +323,7 @@
     "locuteur": "Yukino",
     "en": "It was on the eighth floor, on a kind{SAUT}of stage. But I think she went upstairs.{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "C'était au huitième étage, sur une sorte{SAUT}de scène. Mais elle est montée.{ATTENTE}"
+    "fr": "C'était au septième étage, sur une sorte{SAUT}de scène. Mais elle est montée.{ATTENTE}"
   },
   {
     "id": "E1.BIN:193:0023",

@@ -120,7 +120,7 @@
     "locuteur": "Mark",
     "en": "What're we waiting for? Let's get patched{SAUT}up and go!{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "Qu'on attend quoi? Allons{SAUT}se soigner et on y va!{ATTENTE}",
+    "fr": "On attend quoi? Allons{SAUT}nous soigner et on y va!{ATTENTE}",
     "_occurrences": 2
   },
   {
@@ -135,7 +135,7 @@
     "locuteur": "Brown",
     "en": "When's the time come when I'm considered{SAUT}a local hero? No, a national hero!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Quand viendra le jour où je suis vu{SAUT}héros local? Non, national!{ATTENTE}",
+    "fr": "Quand viendra le jour où je serai{SAUT}un héros local? Non, national!{ATTENTE}",
     "_occurrences": 2
   },
   {
@@ -151,7 +151,7 @@
     "locuteur": "Reiji",
     "en": "I want to get this all over with as soon{SAUT}as I can.{ATTENTE}",
     "locuteur_fr": "Reiji",
-    "fr": "Je veux que ça finisse vite{SAUT}possible je peux.{ATTENTE}",
+    "fr": "Je veux que ça finisse{SAUT}le plus vite possible.{ATTENTE}",
     "_occurrences": 2
   },
   {
@@ -181,7 +181,7 @@
     "locuteur": "Doctor",
     "en": "Then again, that might put us out of{SAUT}business. Haha!{ATTENTE}",
     "locuteur_fr": "Docteur",
-    "fr": "Mais ça pourrait nous mettre au chômage{SAUT}aussi haha!{ATTENTE}"
+    "fr": "Mais ça pourrait nous mettre au chômage{SAUT}aussi, haha!{ATTENTE}"
   },
   {
     "id": "E2.BIN:216:0004",
@@ -230,7 +230,7 @@
     "locuteur": "Maki",
     "en": "I think I know that monster in the subway{SAUT}from some book... by Lovecraft, I think.{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "Je crois je connais ce monstre du métro{SAUT}d'un livre... de Lovecraft, je crois.{ATTENTE}"
+    "fr": "Je crois connaître ce monstre du métro{SAUT}d'un livre... de Lovecraft, je crois.{ATTENTE}"
   },
   {
     "id": "E2.BIN:217:0002",
@@ -545,7 +545,7 @@
     "locuteur": "Brown",
     "en": "I hate getting attacked with cold logic,{SAUT}but I wish people wouldn't get so angry.{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Je hais me faire attaquer à la froide{SAUT}logique, mais que les gens se calment.{ATTENTE}"
+    "fr": "Je hais me faire attaquer à la froide{SAUT}logique. Si seulement on se calmait...{ATTENTE}"
   },
   {
     "id": "E3.BIN:000:0026",

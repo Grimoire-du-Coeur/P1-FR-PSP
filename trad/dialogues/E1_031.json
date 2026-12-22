@@ -165,14 +165,14 @@
     "locuteur": "Brown",
     "en": "H-Hold on... does that mean...?{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "H-Attends... ça veut dire...?{ATTENTE}"
+    "fr": "A-Attends... ça veut dire...?{ATTENTE}"
   },
   {
     "id": "E1.BIN:210:0010",
     "locuteur": "Ayase",
     "en": "We're all that's left!? No one else{SAUT}made it...?{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "On est les seuls!? Personne d'autre{SAUT}survécu...?{ATTENTE}"
+    "fr": "On est les seuls!? Personne d'autre{SAUT}n'a survécu...?{ATTENTE}"
   },
   {
     "id": "E1.BIN:210:0011",
@@ -193,7 +193,7 @@
     "locuteur": "Ayase",
     "en": "No... No, no, no... NO!{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Non... Non, non... NO!{ATTENTE}"
+    "fr": "Non... Non, non... NON!{ATTENTE}"
   },
   {
     "id": "E1.BIN:210:0014",
@@ -464,7 +464,7 @@
     "locuteur": "Nanjo",
     "en": "It's true that not even I think Chisato{SAUT}has an especially attractive personality.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Il est vrai que même moi ne trouve pas{SAUT}Chisato d'un caractère attachant.{ATTENTE}"
+    "fr": "Il est vrai que même moi, je ne trouve{SAUT}pas à Chisato un caractère attachant.{ATTENTE}"
   },
   {
     "id": "E2.BIN:003:0001",

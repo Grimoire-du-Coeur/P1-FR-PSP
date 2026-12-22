@@ -487,7 +487,7 @@
     "locuteur": "Brown",
     "en": "Dude, I'm getting all restless! Just turn{SAUT}me loose already!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Mec, je tiens plus en place! Laissez{SAUT}moi y aller!{ATTENTE}"
+    "fr": "Mec, je tiens plus en place! Laissez-moi{SAUT}y aller!{ATTENTE}"
   },
   {
     "id": "E2.BIN:160:0008",
@@ -586,7 +586,7 @@
     "locuteur": "Scientist",
     "en": "Excuse me, did you see a woman on your{SAUT}way here? She had short hair and glasses.{ATTENTE}",
     "locuteur_fr": "Savant",
-    "fr": "Pardon, avez-vous croise une femme en{SAUT}venant? Cheveux courts et lunettes.{ATTENTE}"
+    "fr": "Pardon, avez-vous croisé une femme en{SAUT}venant? Cheveux courts et lunettes.{ATTENTE}"
   },
   {
     "id": "E2.BIN:163:0010",
@@ -627,7 +627,7 @@
     "locuteur": "Maki",
     "en": "It sounds like someone from St. Hermelin{SAUT}snuck in here before us!{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "On dirait que quelqu'un de St. Hermelin{SAUT}est entre ici avant nous!{ATTENTE}"
+    "fr": "On dirait que quelqu'un de St. Hermelin{SAUT}est entré ici avant nous!{ATTENTE}"
   },
   {
     "id": "E2.BIN:164:0001",

@@ -491,7 +491,7 @@
     "locuteur": "Yukino",
     "en": "Ballet, huh...? The Nutcracker is kinda{SAUT}neat, I always thought.{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Du ballet...? Le casse-Noisette{SAUT}est joli, enfin, je trouve.{ATTENTE}"
+    "fr": "Du ballet...? Casse-Noisette,{SAUT}c'est joli, enfin, je trouve.{ATTENTE}"
   },
   {
     "id": "E2.BIN:013:0004",
@@ -631,7 +631,7 @@
     "locuteur": "Male student",
     "en": "The sound system's all good to go in the{SAUT}new gym! The concert's gonna be bitchin'!{ATTENTE}",
     "locuteur_fr": "Élève",
-    "fr": "La sono est prêté dans le nouveau{SAUT}gymnase! Le concert va être d'enfer!{ATTENTE}"
+    "fr": "La sono est prête dans le nouveau{SAUT}gymnase! Le concert va être d'enfer!{ATTENTE}"
   },
   {
     "id": "E2.BIN:016:0004",

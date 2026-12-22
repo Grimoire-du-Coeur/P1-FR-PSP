@@ -100,7 +100,7 @@
     "locuteur": "Nanjo",
     "en": "But I now realize how taxing it can be{SAUT}when one suddenly loses it.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Mais je mesure maintenant l'épreuve que{SAUT}c'est de le perdre d'un coup.{ATTENTE}"
+    "fr": "Mais je mesure maintenant l'épreuve que{SAUT}c'est de les perdre d'un coup.{ATTENTE}"
   },
   {
     "id": "E3.BIN:105:0004",
@@ -198,7 +198,7 @@
     "locuteur": "Agastya Tree",
     "en": "Take care on your journey, young ones...。{ATTENTE}",
     "locuteur_fr": "Arbre Agastya",
-    "fr": "Prenez soin de vous, jeunes gens...。{ATTENTE}"
+    "fr": "Prenez soin de vous, jeunes gens...{ATTENTE}"
   },
   {
     "id": "E4.BIN:192:0000",

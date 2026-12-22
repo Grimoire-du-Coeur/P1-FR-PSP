@@ -88,7 +88,7 @@
     "locuteur": "Elly",
     "en": "I wonder if she's that confident in her{SAUT}own paintings.{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Est-elle si sûre de ses propres{SAUT}tableaux.{ATTENTE}"
+    "fr": "Est-elle si sûre de ses propres{SAUT}tableaux?{ATTENTE}"
   },
   {
     "id": "E2.BIN:199:0013",
@@ -102,7 +102,7 @@
     "locuteur": "Elly",
     "en": "...I take it back. That can't possibly{SAUT}be true...{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "...Je retire. Ça ne peut pas être{SAUT}vrai...{ATTENTE}"
+    "fr": "...Je n'ai rien dit. Ça ne peut pas être{SAUT}vrai...{ATTENTE}"
   },
   {
     "id": "E2.BIN:199:0015",
@@ -116,7 +116,7 @@
     "locuteur": "Brown",
     "en": "Oh, great Queen! I was so looking forward{SAUT}to meeting you!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "O grande reine! J'avais si hâte de vous{SAUT}rencontrer!{ATTENTE}"
+    "fr": "Ô grande reine! J'avais si hâte de vous{SAUT}rencontrer!{ATTENTE}"
   },
   {
     "id": "E2.BIN:199:0017",
@@ -158,7 +158,7 @@
     "locuteur": "Ayase",
     "en": "I wonder if this Queen's planning on{SAUT}starting her own boy band factory.{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Cette reine veut se monter une usine à{SAUT}boys bands, ou quoi.{ATTENTE}"
+    "fr": "Cette reine veut se monter une usine à{SAUT}boys bands, ou quoi?{ATTENTE}"
   },
   {
     "id": "E2.BIN:199:0023",
@@ -270,7 +270,7 @@
     "locuteur": "Elly",
     "en": "This mansion has such a deliciously{SAUT}macabre atmosphere to it...{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Ce manoir à une ambiance si{SAUT}délicieusement macabre...{ATTENTE}"
+    "fr": "Ce manoir a une ambiance si{SAUT}délicieusement macabre...{ATTENTE}"
   },
   {
     "id": "E2.BIN:200:0005",
@@ -298,7 +298,7 @@
     "locuteur": "Scientist",
     "en": "The dimensional passage on the third{SAUT}floor was unstable...{ATTENTE}",
     "locuteur_fr": "Savant",
-    "fr": "Le passage dimensionnel du troisième{SAUT}étage était instable...{ATTENTE}"
+    "fr": "Le passage dimensionnel du deuxième{SAUT}étage était instable...{ATTENTE}"
   },
   {
     "id": "E2.BIN:200:0009",

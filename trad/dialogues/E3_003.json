@@ -65,7 +65,7 @@
     "locuteur": "Nanjo",
     "en": "Watch yourself. They say that every rose{SAUT}has its thorn.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Fais attention. Chaque rose a, dit-on,{SAUT}ses épines.{ATTENTE}",
+    "fr": "Faites attention. Chaque rose a, dit-on,{SAUT}ses épines.{ATTENTE}",
     "_occurrences": 2
   },
   {
@@ -80,7 +80,7 @@
     "locuteur": "Nanjo",
     "en": "It's a (*TEXTBOX_PARAM,0500*)Phurba Dagger(*TEXTBOX_PARAM,0000*). I'm having some{SAUT}difficulty using it, so it's yours.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "C'est un (*TEXTBOX_PARAM,0500*)Dague phurba(*TEXTBOX_PARAM,0000*). J'ai du mal{SAUT}à m'en servir, il est donc à vous.{ATTENTE}"
+    "fr": "C'est une (*TEXTBOX_PARAM,0500*)Dague phurba(*TEXTBOX_PARAM,0000*). J'ai du mal{SAUT}à m'en servir, elle est donc à vous.{ATTENTE}"
   },
   {
     "id": "E3.BIN:010:0013",
@@ -150,7 +150,7 @@
     "locuteur": "Brown",
     "en": "I won one at the casino, but I had{SAUT}another one on me.{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "J'en ai gagné un au casino, mais j'en{SAUT}avais un autre.{ATTENTE}"
+    "fr": "J'en ai gagné une au casino, mais j'en{SAUT}avais une autre.{ATTENTE}"
   },
   {
     "id": "E3.BIN:010:0024",
@@ -183,7 +183,7 @@
     "locuteur": "Elly",
     "en": "I had a feeling you'd be here.{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Je te sentais ici.{ATTENTE}"
+    "fr": "J'étais sûre de te trouver ici.{ATTENTE}"
   },
   {
     "id": "E3.BIN:010:0030",
@@ -273,7 +273,7 @@
     "locuteur": "Ayase",
     "en": "Well said! And like, you would know, with{SAUT}all your experience getting rejected.{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Bien dit! Et tu t'y connais, vu{SAUT}toutes les vestes que tu as prisés.{ATTENTE}"
+    "fr": "Bien dit! Et tu t'y connais, vu{SAUT}toutes les vestes que tu as prises.{ATTENTE}"
   },
   {
     "id": "E3.BIN:011:0008",
@@ -344,7 +344,7 @@
     "locuteur": "Wounded girl",
     "en": "I'd go check it out if I hadn't hurt{SAUT}myself when I fell. Owww...{ATTENTE}",
     "locuteur_fr": "Fille blessée",
-    "fr": "J'irais voir si je m'étais pas{SAUT}blessée en tombant. Aie...{ATTENTE}"
+    "fr": "J'irais voir si je m'étais pas{SAUT}blessée en tombant. Aïe...{ATTENTE}"
   },
   {
     "id": "E3.BIN:011:0021",
@@ -358,7 +358,7 @@
     "locuteur": "Female student",
     "en": "Y'know the market they're holding next{SAUT}door that sells those kickass clothes?{ATTENTE}",
     "locuteur_fr": "Élève",
-    "fr": "Tu sais, le marche à côté{SAUT}qui vend ces fringues géniales?{ATTENTE}"
+    "fr": "Tu sais, le marché à côté{SAUT}qui vend ces fringues géniales?{ATTENTE}"
   },
   {
     "id": "E3.BIN:011:0023",
@@ -384,7 +384,7 @@
     "locuteur": "Nanjo",
     "en": "Masao, Maki, wait for us. Once we defeat{SAUT}the Snow Queen, we'll come for you!{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Masao, Maki, attendez. Une fois{SAUT}la reine des neiges vaincue, on vient!{ATTENTE}"
+    "fr": "Masao, Maki, attendez. Une fois{SAUT}la Reine des Neiges vaincue, on vient!{ATTENTE}"
   },
   {
     "id": "E3.BIN:011:0027",
@@ -419,21 +419,21 @@
     "locuteur": "Nanjo",
     "en": "The lot of you should go defeat the{SAUT}Snow Queen.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Vous devriez aller vaincre la{SAUT}Reine des neiges.{ATTENTE}"
+    "fr": "Vous devriez aller vaincre la{SAUT}Reine des Neiges.{ATTENTE}"
   },
   {
     "id": "E3.BIN:011:0039",
     "locuteur": "Yukino",
     "en": "I hate doctors... but if we get hurt, we{SAUT}should go see Nurse Natsumi.{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Je hais les médecins... mais blessées,{SAUT}on verra l'infirmière Natsumi.{ATTENTE}"
+    "fr": "Je hais les médecins... mais si on est{SAUT}blessés, on ira voir Mlle Natsumi.{ATTENTE}"
   },
   {
     "id": "E3.BIN:011:0040",
     "locuteur": "Yukino",
     "en": "Better that than force ourselves to keep{SAUT}going while we're injured.{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Mieux que de se forcer à continuer{SAUT}en étant blessées.{ATTENTE}"
+    "fr": "Mieux que de se forcer à continuer{SAUT}en étant blessés.{ATTENTE}"
   },
   {
     "id": "E3.BIN:011:0041",
@@ -461,14 +461,14 @@
     "locuteur": "Brown",
     "en": "I wonder if there are any love potions{SAUT}around here.{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Y aurait-il des philtres d'amour{SAUT}dans le coin.{ATTENTE}"
+    "fr": "Y aurait-il des philtres d'amour{SAUT}dans le coin?{ATTENTE}"
   },
   {
     "id": "E3.BIN:011:0045",
     "locuteur": "Brown",
     "en": "I wonder if there are any smart drugs{SAUT}around here.{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Y aurait-il des pilules de génie{SAUT}dans le coin.{ATTENTE}"
+    "fr": "Y aurait-il des pilules de génie{SAUT}dans le coin?{ATTENTE}"
   },
   {
     "id": "E3.BIN:011:0046",

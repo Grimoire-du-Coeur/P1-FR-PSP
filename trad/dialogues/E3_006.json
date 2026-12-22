@@ -319,14 +319,14 @@
     "locuteur": "Brown",
     "en": "Hey, don't you feel all sleepy for some{SAUT}reason? No, no, I mean it.{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Hé, t'as pas sommeil toi{SAUT}pour une raison? Non, non, je le pense.{ATTENTE}"
+    "fr": "Hé, t'as pas sommeil, toi, sans{SAUT}savoir pourquoi? Non, sérieusement.{ATTENTE}"
   },
   {
     "id": "E3.BIN:068:0004",
     "locuteur": "Elly",
     "en": "I wonder what kind of foe awaits us in{SAUT}this tower.{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Quel ennemi nous attend{SAUT}dans cette tour.{ATTENTE}"
+    "fr": "Quel ennemi nous attend{SAUT}dans cette tour?{ATTENTE}"
   },
   {
     "id": "E3.BIN:069:0000",
@@ -368,7 +368,7 @@
     "locuteur": "Kumi's father",
     "en": "You get those low scores because you don't{SAUT}study. You just fool around all the time.{ATTENTE}",
     "locuteur_fr": "Père de Kumi",
-    "fr": "Ces mauvaises notes car tu n'étudies{SAUT}pas. Tu t'amuses tout le temps.{ATTENTE}"
+    "fr": "Tu as ces notes parce que tu n'étudies{SAUT}pas. Tu t'amuses tout le temps.{ATTENTE}"
   },
   {
     "id": "E3.BIN:069:0006",
@@ -382,7 +382,7 @@
     "locuteur": "Kumi's father",
     "en": "I gave up drinking and smoking, as much{SAUT}as I loved them...{ATTENTE}",
     "locuteur_fr": "Père de Kumi",
-    "fr": "J'ai arrêté boire et fumer, autant{SAUT}que je les aimais...{ATTENTE}"
+    "fr": "J'ai arrêté de boire et fumer, autant{SAUT}que je les aimais...{ATTENTE}"
   },
   {
     "id": "E3.BIN:069:0008",
@@ -424,7 +424,7 @@
     "locuteur": "Kumi's father",
     "en": "But you still don't even think about what{SAUT}I'm going through...{ATTENTE}",
     "locuteur_fr": "Père de Kumi",
-    "fr": "Mais tu penses même pas à ce que{SAUT}Je traverse...{ATTENTE}"
+    "fr": "Mais tu penses même pas à ce que{SAUT}je traverse...{ATTENTE}"
   },
   {
     "id": "E3.BIN:069:0014",
@@ -573,7 +573,7 @@
     "locuteur": "Agastya Tree",
     "en": "But I cannot inscribe your story{SAUT}onto myself.{ATTENTE}",
     "locuteur_fr": "Arbre Agastya",
-    "fr": "Mais je ne peux graver ton histoire{SAUT}sur moi.{ATTENTE}",
+    "fr": "Mais je ne peux graver votre histoire{SAUT}sur moi.{ATTENTE}",
     "_occurrences": 3
   },
   {
@@ -589,7 +589,7 @@
     "locuteur": "Agastya Tree",
     "en": "Will you put a temporary halt to{SAUT}your journey?{ATTENTE}",
     "locuteur_fr": "Arbre Agastya",
-    "fr": "Veux-tu suspendre temporairement{SAUT}ton voyage?{ATTENTE}",
+    "fr": "Voulez-vous suspendre un temps{SAUT}votre voyage?{ATTENTE}",
     "_occurrences": 3
   },
   {

@@ -340,7 +340,7 @@
     "locuteur": "Igor",
     "en": "Each has its own form and substance,{SAUT}to be used according to the situation.{ATTENTE}",
     "locuteur_fr": "Igor",
-    "fr": "Chacun a sa forme et sa substance,{SAUT}et son heure d'être employé.{ATTENTE}",
+    "fr": "Chacune a sa forme et sa substance,{SAUT}et son heure d'être employée.{ATTENTE}",
     "_occurrences": 47
   },
   {
@@ -364,7 +364,7 @@
     "locuteur": "Igor",
     "en": "Of the three, only one can be actively{SAUT}invoked during battle.{ATTENTE}",
     "locuteur_fr": "Igor",
-    "fr": "Des trois, un seul peut être invoqué{SAUT}pendant le combat.{ATTENTE}",
+    "fr": "Des trois, une seule peut être invoquée{SAUT}pendant le combat.{ATTENTE}",
     "_occurrences": 47
   },
   {
@@ -388,7 +388,7 @@
     "locuteur": "Igor",
     "en": "Ready to be assumed at any time{SAUT}during battle.{ATTENTE}",
     "locuteur_fr": "Igor",
-    "fr": "Prêts à être endossés à tout{SAUT}moment du combat.{ATTENTE}",
+    "fr": "Prêtes à être endossées à tout{SAUT}moment du combat.{ATTENTE}",
     "_occurrences": 46
   },
   {
@@ -460,7 +460,7 @@
     "locuteur": "Igor",
     "en": "I suggest you examine your status{SAUT}carefully after assuming one.{ATTENTE}",
     "locuteur_fr": "Igor",
-    "fr": "Examinez bien votre statut après{SAUT}en avoir endossé un.{ATTENTE}",
+    "fr": "Examinez bien votre statut après{SAUT}en avoir endossé une.{ATTENTE}",
     "_occurrences": 46
   },
   {
@@ -500,7 +500,7 @@
     "locuteur": "Igor",
     "en": "Even if your Persona learns a powerful{SAUT}skill, the SP required remains constant.{ATTENTE}",
     "locuteur_fr": "Igor",
-    "fr": "Même si votre Persona apprend un don{SAUT}puissant, le coût en PC ne change pas.{ATTENTE}",
+    "fr": "Même si votre Persona apprend un don{SAUT}puissant, le coût en SP ne change pas.{ATTENTE}",
     "_occurrences": 47
   },
   {

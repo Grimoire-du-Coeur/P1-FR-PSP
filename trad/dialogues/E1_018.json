@@ -95,7 +95,7 @@
     "locuteur": "Michiko",
     "en": "You figured out how this tower works!?{ATTENTE}",
     "locuteur_fr": "Michiko",
-    "fr": "Vous avez percé le secret cette tour!?{ATTENTE}"
+    "fr": "Vous avez percé le secret de cette tour!?{ATTENTE}"
   },
   {
     "id": "E1.BIN:086:0014",
@@ -284,7 +284,7 @@
     "locuteur": "Ayase",
     "en": "But seeing a jerk like you act like{SAUT}some stuck-up celeb...{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Mais voir une idiote comme toi{SAUT}se la pèter comme une star...{ATTENTE}"
+    "fr": "Mais voir une idiote comme toi{SAUT}se la péter comme une star...{ATTENTE}"
   },
   {
     "id": "E1.BIN:086:0041",
@@ -333,7 +333,7 @@
     "locuteur": "Michiko",
     "en": "My magnificent plans were simply too{SAUT}sophisticated for you mangy curs!{ATTENTE}",
     "locuteur_fr": "Michiko",
-    "fr": "Mes plans grandioses était juste trop{SAUT}complexes pour vous, bande d'enflures!{ATTENTE}"
+    "fr": "Mes plans grandioses étaient juste trop{SAUT}complexes pour vous, bande d'enflures!{ATTENTE}"
   },
   {
     "id": "E1.BIN:086:0048",

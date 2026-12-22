@@ -208,7 +208,7 @@
     "locuteur": "Nanjo",
     "en": "...If you want to recover HP then use...{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "...Pour récupérer des PV, prenez...{ATTENTE}"
+    "fr": "...Pour récupérer des HP, prenez...{ATTENTE}"
   },
   {
     "id": "E2.BIN:194:0004",
@@ -493,7 +493,7 @@
     "locuteur": "Mark",
     "en": "I wonder if Maki's given up on Yosuke.{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "Je me demande si Maki oublié Yosuke.{ATTENTE}"
+    "fr": "Je me demande si Maki a oublié Yosuke.{ATTENTE}"
   },
   {
     "id": "E2.BIN:198:0010",

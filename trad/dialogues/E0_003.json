@@ -269,7 +269,7 @@
   {
     "id": "E0.BIN:012:0018",
     "en": "{FERME}   (*TEXTBOX_PARAM,0200*)> Reiji Kido (Nickname: Reiji){SAUT}A quiet loner who transferred to{SAUT}St. Hermelin High six months ago.(*TEXTBOX_PARAM,0000*){ATTENTE}",
-    "fr": "{FERME}   (*TEXTBOX_PARAM,0200*)> Reiji Kido (Surnom: Reiji){SAUT}Un solitaire taciturne, arrive au{SAUT}lycée St. Hermelin il y a six mois.(*TEXTBOX_PARAM,0000*){ATTENTE}",
+    "fr": "{FERME}   (*TEXTBOX_PARAM,0200*)> Reiji Kido (Surnom: Reiji){SAUT}Un solitaire taciturne, arrivé au{SAUT}lycée St. Hermelin il y a six mois.(*TEXTBOX_PARAM,0000*){ATTENTE}",
     "_occurrences": 3
   },
   {

@@ -88,7 +88,7 @@
     "locuteur": "Kandori",
     "en": "You, boy... I haven't heard your answer{SAUT}yet. What are you living for?{ATTENTE}",
     "locuteur_fr": "Kandori",
-    "fr": "Toi, gamin... J'ai pas eu ta réponse{SAUT}encore. Pour quoi vis-tu?{ATTENTE}"
+    "fr": "Toi, gamin... Je n'ai pas encore{SAUT}eu ta réponse. Pour quoi vis-tu?{ATTENTE}"
   },
   {
     "id": "E0.BIN:183:0001",
@@ -362,7 +362,7 @@
     "locuteur": "(*APODO_HEROE*)",
     "en": "It's the key to awakening the strongest{SAUT}Persona sealed deep in your soul.{ATTENTE}",
     "locuteur_fr": "(*APODO_HEROE*)",
-    "fr": "C'est la clé pour éveiller le Persona le{SAUT}plus fort scellé au fond de ton âme.{ATTENTE}"
+    "fr": "C'est la clé pour éveiller la Persona la{SAUT}plus forte scellée au fond de ton âme.{ATTENTE}"
   },
   {
     "id": "E0.BIN:199:0017",
@@ -407,7 +407,7 @@
     "locuteur": "(*APODO_HEROE*)",
     "en": "They're keys to awakening the strongest{SAUT}Personas sealed deep in one's soul.{ATTENTE}",
     "locuteur_fr": "(*APODO_HEROE*)",
-    "fr": "Ce sont les clés pour éveiller les{SAUT}Personae les plus forts scellés en soi.{ATTENTE}",
+    "fr": "Ce sont les clés pour éveiller les{SAUT}Personae les plus fortes scellées en soi.{ATTENTE}",
     "_occurrences": 2
   },
   {
@@ -551,7 +551,7 @@
     "locuteur": "Maki",
     "en": "I was a consciousness that should never{SAUT}have been born...{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "J'étais une conscience qui n'aurait{SAUT}jamais du naître...{ATTENTE}"
+    "fr": "J'étais une conscience qui n'aurait{SAUT}jamais dû naître...{ATTENTE}"
   },
   {
     "id": "E0.BIN:201:0007",
@@ -573,7 +573,7 @@
     "locuteur": "Maki",
     "en": "Did you ever try to change? How?{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "As-tu tente de changer? Comment?{ATTENTE}",
+    "fr": "As-tu tenté de changer? Comment?{ATTENTE}",
     "_occurrences": 4
   },
   {

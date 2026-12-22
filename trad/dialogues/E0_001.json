@@ -470,7 +470,7 @@
     "locuteur": "Worried teacher",
     "en": "(*APELLIDO_HEROE*)! Are you all right!?{ATTENTE}",
     "locuteur_fr": "Prof inquiète",
-    "fr": "(*APELLIDO_HEROE*)! Vous allez bien?!{ATTENTE}"
+    "fr": "(*APELLIDO_HEROE*)! Vous allez bien!?{ATTENTE}"
   },
   {
     "id": "E0.BIN:003:0004",

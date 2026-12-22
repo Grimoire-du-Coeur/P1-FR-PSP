@@ -126,7 +126,7 @@
     "locuteur": "Nanjo",
     "en": "A god of death... That's one Persona{SAUT}I'd as soon not assume.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Un dieu de la mort... Voilà un Persona{SAUT}que je préférerais ne pas endosser.{ATTENTE}"
+    "fr": "Un dieu de la mort... Voilà une Persona{SAUT}que je préférerais ne pas endosser.{ATTENTE}"
   },
   {
     "id": "E1.BIN:013:0031",
@@ -175,7 +175,7 @@
     "locuteur": "Yukino",
     "en": "Tadashi and Tamaki!? And Nurse Natsumi!{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Tadashi et Tamaki!? Et inf. Natsumi!{ATTENTE}"
+    "fr": "Tadashi et Tamaki!? Et Mlle Natsumi!{ATTENTE}"
   },
   {
     "id": "E1.BIN:033:0002",
@@ -203,28 +203,28 @@
     "locuteur": "Brown",
     "en": "Tadashi... Tamaki... Nurse Natsumi...{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Tadashi... Tamaki... Inf. Natsumi...{ATTENTE}"
+    "fr": "Tadashi... Tamaki... Mlle Natsumi...{ATTENTE}"
   },
   {
     "id": "E1.BIN:033:0006",
     "locuteur": "Brown",
     "en": "How could this happen...!?{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Comment est-ce arrive...!?{ATTENTE}"
+    "fr": "Comment est-ce arrivé...!?{ATTENTE}"
   },
   {
     "id": "E1.BIN:033:0007",
     "locuteur": "Brown",
     "en": "Damn that Snow Queen!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Rah reine des neiges!{ATTENTE}"
+    "fr": "Rah Reine des Neiges!{ATTENTE}"
   },
   {
     "id": "E1.BIN:033:0008",
     "locuteur": "Brown",
     "en": "I'll avenge their deaths if it's the{SAUT}last thing I do!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Je vengerai leur mort, dut-ce être{SAUT}mon ultime acte!{ATTENTE}"
+    "fr": "Je vengerai leur mort, dût-ce être{SAUT}mon ultime acte!{ATTENTE}"
   },
   {
     "id": "E1.BIN:033:0009",
@@ -259,7 +259,7 @@
     "locuteur": "Nanjo",
     "en": "Hold it, Yukino.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Attends, Yukino.{ATTENTE}"
+    "fr": "Attendez, Yukino.{ATTENTE}"
   },
   {
     "id": "E1.BIN:033:0014",
@@ -301,7 +301,7 @@
     "locuteur": "Elly",
     "en": "These three may have been forced into{SAUT}sleep by the Snow Queen!{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Ces trois ont pu être endormis{SAUT}par la reine des neiges!{ATTENTE}"
+    "fr": "Ces trois ont pu être endormis{SAUT}par la Reine des Neiges!{ATTENTE}"
   },
   {
     "id": "E1.BIN:033:0020",
@@ -322,7 +322,7 @@
     "locuteur": "Ayase",
     "en": "I dunno if the Snow Queen really has{SAUT}anything to do with this.{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Sais pas si la reine des neiges y est{SAUT}pour quelque chose.{ATTENTE}"
+    "fr": "Sais pas si la Reine des Neiges y est{SAUT}pour quelque chose.{ATTENTE}"
   },
   {
     "id": "E1.BIN:033:0023",
@@ -343,7 +343,7 @@
     "locuteur": "Yukino",
     "en": "Even if they are just sleeping, we can't{SAUT}leave them here surrounded by monsters.{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Même s'ils dorment, on peut pas les{SAUT}laisser ici, cernes par les monstres.{ATTENTE}"
+    "fr": "Même s'ils dorment, on peut pas les{SAUT}laisser ici, cernés par les monstres.{ATTENTE}"
   },
   {
     "id": "E1.BIN:033:0026",
@@ -385,7 +385,7 @@
     "locuteur": "Nanjo",
     "en": "If they're not in mortal peril, it should{SAUT}be fine to leave them. We don't have time.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "S'ils ne risquent pas la mort, on peut{SAUT}les laisser. Le temps pressé.{ATTENTE}"
+    "fr": "S'ils ne risquent pas la mort, on peut{SAUT}les laisser. Le temps presse.{ATTENTE}"
   },
   {
     "id": "E1.BIN:033:0032",
@@ -455,7 +455,7 @@
     "locuteur": "Elly",
     "en": "If Hypnos is, in fact, tied to their{SAUT}strange slumber...{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Si Hypnos est bien lie à leur{SAUT}étrange sommeil...{ATTENTE}"
+    "fr": "Si Hypnos est bien lié à leur{SAUT}étrange sommeil...{ATTENTE}"
   },
   {
     "id": "E1.BIN:033:0042",

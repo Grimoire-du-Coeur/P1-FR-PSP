@@ -53,7 +53,7 @@
     "locuteur": "Ayase",
     "en": "Just like that, huh? How do you suggest{SAUT}we get back, call a cab!?{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Comme ça, hein? Tu proposes quoi pour{SAUT}rentrer, d'appeler un taxi!?{ATTENTE}"
+    "fr": "Comme ça, hein? Tu proposes quoi pour{SAUT}rentrer? Appeler un taxi!?{ATTENTE}"
   },
   {
     "id": "E0.BIN:135:0008",
@@ -295,7 +295,7 @@
     "locuteur": "Nanjo",
     "en": "Heh... \"In the lexicon of youth, there is{SAUT}no such word as 'fail.'\"{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Héh... \"Dans le lexique de la jeunesse,{SAUT}le mot 'échec' n'existe pas.\"{ATTENTE}"
+    "fr": "Hé... \"Dans le lexique de la jeunesse,{SAUT}le mot 'échec' n'existe pas.\"{ATTENTE}"
   },
   {
     "id": "E0.BIN:135:0046",

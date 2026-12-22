@@ -39,7 +39,7 @@
     "locuteur": "Nanjo",
     "en": "We won't hesitate to do away with{SAUT}you, beast!{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Nous n'hésiterons pas à t'achever,{SAUT}bête!{ATTENTE}"
+    "fr": "Nous n'hésiterons pas à vous achever,{SAUT}bête!{ATTENTE}"
   },
   {
     "id": "E1.BIN:099:0006",
@@ -130,7 +130,7 @@
     "locuteur": "Nanjo",
     "en": "It implies the lost Persona.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Cela désigne le Persona perdu.{ATTENTE}"
+    "fr": "Cela désigne la Persona perdue.{ATTENTE}"
   },
   {
     "id": "E1.BIN:099:0019",
@@ -151,7 +151,7 @@
     "locuteur": "Nanjo",
     "en": "It's self-evident that our \"other self,\"{SAUT}the Persona, is here!{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Il est évident que notre \"autre soi\",{SAUT}le Persona, est ici!{ATTENTE}"
+    "fr": "Il est évident que notre \"autre soi\",{SAUT}la Persona, est ici!{ATTENTE}"
   },
   {
     "id": "E1.BIN:099:0022",
@@ -172,7 +172,7 @@
     "locuteur": "Elly",
     "en": "Ahaha... The key to the mystery of{SAUT}our lost Persona power may be here.{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Ahaha... La clé du mystère de nos{SAUT}Personae perdus est peut-être ici.{ATTENTE}"
+    "fr": "Ahaha... La clé du mystère de nos{SAUT}Personae perdues est peut-être ici.{ATTENTE}"
   },
   {
     "id": "E1.BIN:099:0025",
@@ -186,7 +186,7 @@
     "locuteur": "Elly",
     "en": "What she meant was that she'd taken{SAUT}away the Persona.{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Elle voulait dire qu'elle avait{SAUT}emporté le Persona.{ATTENTE}"
+    "fr": "Elle voulait dire qu'elle avait{SAUT}emporté la Persona.{ATTENTE}"
   },
   {
     "id": "E1.BIN:099:0027",
@@ -372,7 +372,7 @@
     "locuteur": "Yukino",
     "en": "Seeing my own Persona like this drives{SAUT}home how mysterious a Persona really is.{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Voir mon propre Persona comme ça me fait{SAUT}mesurer à quel point c'est mystérieux.{ATTENTE}"
+    "fr": "Voir ma propre Persona comme ça me fait{SAUT}mesurer à quel point c'est mystérieux.{ATTENTE}"
   },
   {
     "id": "E1.BIN:112:0001",
@@ -454,17 +454,17 @@
   {
     "id": "E1.BIN:112:0012",
     "en": "{FERME}> Your Persona is here.{ATTENTE}",
-    "fr": "{FERME}> Ton Persona est ici.{ATTENTE}"
+    "fr": "{FERME}> Ta Persona est ici.{ATTENTE}"
   },
   {
     "id": "E1.BIN:112:0013",
     "en": "{FERME}   > Reclaim your Persona?{ATTENTE}",
-    "fr": "{FERME}   > Reprendre ton Persona?{ATTENTE}"
+    "fr": "{FERME}   > Reprendre ta Persona?{ATTENTE}"
   },
   {
     "id": "E1.BIN:112:0014",
     "en": "(*UNK_0E,0000*){FERME} > You feel the power of Persona return{SAUT}to you...{ATTENTE}",
-    "fr": "(*UNK_0E,0000*){FERME} > Tu sens le pouvoir du Persona{SAUT}revenir en toi...{ATTENTE}"
+    "fr": "(*UNK_0E,0000*){FERME} > Tu sens le pouvoir de ta Persona{SAUT}revenir en toi...{ATTENTE}"
   },
   {
     "id": "E1.BIN:112:0015",
@@ -475,12 +475,12 @@
   {
     "id": "E1.BIN:112:0016",
     "en": "{FERME} > Yukino's Persona is here.{ATTENTE}",
-    "fr": "{FERME} > Le Persona de Yukino est ici.{ATTENTE}"
+    "fr": "{FERME} > La Persona de Yukino est ici.{ATTENTE}"
   },
   {
     "id": "E1.BIN:112:0017",
     "en": "{FERME}   > Reclaim Yukino's Persona?{ATTENTE}",
-    "fr": "{FERME}   > Reprendre le Persona de Yukino?{ATTENTE}"
+    "fr": "{FERME}   > Reprendre la Persona de Yukino?{ATTENTE}"
   },
   {
     "id": "E1.BIN:112:0018",
@@ -490,12 +490,12 @@
   {
     "id": "E1.BIN:112:0020",
     "en": "{FERME} > Ayase's Persona is here.{ATTENTE}",
-    "fr": "{FERME} > Le Persona d'Ayase est ici.{ATTENTE}"
+    "fr": "{FERME} > La Persona d'Ayase est ici.{ATTENTE}"
   },
   {
     "id": "E1.BIN:112:0021",
     "en": "{FERME}> Reclaim Ayase's Persona?{ATTENTE}",
-    "fr": "{FERME}> Reprendre le Persona d'Ayase?{ATTENTE}"
+    "fr": "{FERME}> Reprendre la Persona d'Ayase?{ATTENTE}"
   },
   {
     "id": "E1.BIN:112:0022",
@@ -505,12 +505,12 @@
   {
     "id": "E1.BIN:112:0024",
     "en": "{FERME} > Nanjo's Persona is here.{ATTENTE}",
-    "fr": "{FERME} > Le Persona de Nanjo est ici.{ATTENTE}"
+    "fr": "{FERME} > La Persona de Nanjo est ici.{ATTENTE}"
   },
   {
     "id": "E1.BIN:112:0025",
     "en": "{FERME}> Reclaim Nanjo's Persona?{ATTENTE}",
-    "fr": "{FERME}> Reprendre le Persona de Nanjo?{ATTENTE}"
+    "fr": "{FERME}> Reprendre la Persona de Nanjo?{ATTENTE}"
   },
   {
     "id": "E1.BIN:112:0026",
@@ -520,12 +520,12 @@
   {
     "id": "E1.BIN:112:0028",
     "en": "{FERME} > Brown's Persona is here.{ATTENTE}",
-    "fr": "{FERME} > Le Persona de Brown est ici.{ATTENTE}"
+    "fr": "{FERME} > La Persona de Brown est ici.{ATTENTE}"
   },
   {
     "id": "E1.BIN:112:0029",
     "en": "{FERME}> Reclaim Brown's Persona?{ATTENTE}",
-    "fr": "{FERME}> Reprendre le Persona de Brown?{ATTENTE}"
+    "fr": "{FERME}> Reprendre la Persona de Brown?{ATTENTE}"
   },
   {
     "id": "E1.BIN:112:0030",
@@ -535,12 +535,12 @@
   {
     "id": "E1.BIN:112:0032",
     "en": "{FERME} > Elly's Persona is here.{ATTENTE}",
-    "fr": "{FERME} > Le Persona d'Elly est ici.{ATTENTE}"
+    "fr": "{FERME} > La Persona d'Elly est ici.{ATTENTE}"
   },
   {
     "id": "E1.BIN:112:0033",
     "en": "{FERME} > Reclaim Elly's Persona?{ATTENTE}",
-    "fr": "{FERME} > Reprendre le Persona d'Elly?{ATTENTE}"
+    "fr": "{FERME} > Reprendre la Persona d'Elly?{ATTENTE}"
   },
   {
     "id": "E1.BIN:112:0034",
@@ -556,7 +556,7 @@
   {
     "id": "E1.BIN:112:0036",
     "en": "{FERME} > You decide to leave the Persona{SAUT}where it is.{ATTENTE}",
-    "fr": "{FERME} > Tu décides de laisser le Persona{SAUT}où il est.{ATTENTE}"
+    "fr": "{FERME} > Tu décides de laisser la Persona{SAUT}où elle est.{ATTENTE}"
   },
   {
     "id": "E1.BIN:112:0037",
@@ -571,7 +571,7 @@
     "locuteur": "Girl with a camera",
     "en": "I'm Mariko Yabe from Yamakumo High's{SAUT}Paranormal Watchers Club!{ATTENTE}",
     "locuteur_fr": "Fille photo",
-    "fr": "Je suis Mariko Yabe du lycée Yamakumo{SAUT}Club de surveillance du Paranormal!{ATTENTE}",
+    "fr": "Je suis Mariko Yabe, lycée Yamakumo,{SAUT}Club de surveillance du Paranormal!{ATTENTE}",
     "_occurrences": 6
   },
   {
@@ -635,7 +635,7 @@
     "locuteur": "Mariko",
     "en": "Here goes nothin'!{ATTENTE}",
     "locuteur_fr": "Mariko",
-    "fr": "C'est parti'!{ATTENTE}",
+    "fr": "C'est parti!{ATTENTE}",
     "_occurrences": 6
   }
 ]

@@ -11,7 +11,7 @@
     "locuteur": "Reiho",
     "en": "She-ho was saying crazy stuff, like{SAUT}\"I'll hee-stroy this schoo!\", ho.{ATTENTE}",
     "locuteur_fr": "Reiho",
-    "fr": "Elle-ho disait un truc fou, genre{SAUT}\"Je vais hi-truire l'ecol!\", ho.{ATTENTE}",
+    "fr": "Elle-ho disait un truc fou, genre{SAUT}\"Je vais hi-truire l'école!\", ho.{ATTENTE}",
     "_occurrences": 2
   },
   {
@@ -139,7 +139,7 @@
     "locuteur": "Raiho",
     "en": "Think about hee-how much Ambrosia you{SAUT}have left before you decide who gets one.{ATTENTE}",
     "locuteur_fr": "Raiho",
-    "fr": "Pense à la hi-quantité d' Ambroisie qu'il{SAUT}te reste avant de choisir qui en a un.{ATTENTE}"
+    "fr": "Pense à la hi-quantité d'Ambroisie qu'il{SAUT}te reste avant de choisir qui en a un.{ATTENTE}"
   },
   {
     "id": "E1.BIN:160:0025",
@@ -174,14 +174,14 @@
     "locuteur": "Reiho",
     "en": "You're sure you hee-won't regret it?{ATTENTE}",
     "locuteur_fr": "Reiho",
-    "fr": "Sur que tu hi-regretteras pas?{ATTENTE}"
+    "fr": "Sûr que tu hi-regretteras pas?{ATTENTE}"
   },
   {
     "id": "E1.BIN:160:0031",
     "locuteur": "Raiho",
     "en": "Hee-ho! Then it's a deal!{ATTENTE}",
     "locuteur_fr": "Raiho",
-    "fr": "Hi-ho! Marche conclu!{ATTENTE}"
+    "fr": "Hi-ho! Marché conclu!{ATTENTE}"
   },
   {
     "id": "E1.BIN:160:0032",
@@ -200,7 +200,7 @@
     "locuteur": "Raiho",
     "en": "Hee-hokay! Go ahead and talk to{SAUT}your friends!{ATTENTE}",
     "locuteur_fr": "Raiho",
-    "fr": "Hi-daccord! Vas-y, parle à{SAUT}tes amis!{ATTENTE}"
+    "fr": "Hi-d'accord! Vas-y, parle à{SAUT}tes amis!{ATTENTE}"
   },
   {
     "id": "E1.BIN:160:0035",
@@ -228,7 +228,7 @@
     "locuteur": "Yukino",
     "en": "We don't have many Ambrosia. You should{SAUT}think hard about who gets a totem.{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "On n'a pas beaucoup d' Ambroisie.{SAUT}Réfléchis bien à qui recevra un totem.{ATTENTE}"
+    "fr": "On n'a pas beaucoup d'Ambroisie.{SAUT}Réfléchis bien à qui recevra un totem.{ATTENTE}"
   },
   {
     "id": "E1.BIN:160:0039",
@@ -405,7 +405,7 @@
     "locuteur": "Nanjo",
     "en": "These are... Yamaoka's! Why are{SAUT}they here...?{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "C'est... À Yamaoka! Pourquoi{SAUT}sont-ils ici...?{ATTENTE}"
+    "fr": "Elles sont... à Yamaoka! Pourquoi{SAUT}sont-elles ici...?{ATTENTE}"
   },
   {
     "id": "E1.BIN:160:0066",
@@ -523,7 +523,7 @@
     "locuteur": "Brown",
     "en": "R-Really? You don't mind?{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "R-Vrai? Ça te gêne pas?{ATTENTE}"
+    "fr": "V-Vraiment? Ça te gêne pas?{ATTENTE}"
   },
   {
     "id": "E1.BIN:160:0084",

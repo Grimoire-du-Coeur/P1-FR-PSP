@@ -11,7 +11,7 @@
     "locuteur": "Mark",
     "en": "'Bout time! I was getting tired of{SAUT}sitting around.{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "'Enfin! Je commençais à en avoir{SAUT}marre d'attendre.{ATTENTE}"
+    "fr": "Enfin! Je commençais à en avoir{SAUT}marre d'attendre.{ATTENTE}"
   },
   {
     "id": "E0.BIN:202:0002",
@@ -74,7 +74,7 @@
     "locuteur": "Elly",
     "en": "Oh, (*APELLIDO_HEROE*)! It's good to have you{SAUT}back... Are you hurt anywhere?{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Oh, (*APELLIDO_HEROE*)! Content de te{SAUT}revoir... Tu n'es pas blessé?{ATTENTE}"
+    "fr": "Oh, (*APELLIDO_HEROE*)! Contente de te{SAUT}revoir... Tu n'es pas blessé?{ATTENTE}"
   },
   {
     "id": "E0.BIN:202:0011",
@@ -438,7 +438,7 @@
     "locuteur": "Brown",
     "en": "Anyone who stands in my way will get a{SAUT}faceful of my Persona power!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Quiconque se mettra en travers prendra{SAUT}mon Persona en pleine figure!{ATTENTE}"
+    "fr": "Quiconque se mettra en travers prendra{SAUT}ma Persona en pleine figure!{ATTENTE}"
   },
   {
     "id": "E0.BIN:208:0047",
@@ -453,7 +453,7 @@
     "locuteur": "Ayase",
     "en": "Last time I rode it five times in a row--{SAUT}this time I'm gonna shoot for ten!{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "La dernière fois j'ai fait cinq tours--{SAUT}cette fois je vise les dix!{ATTENTE}",
+    "fr": "La dernière fois j'ai fait cinq tours,{SAUT}cette fois je vise les dix!{ATTENTE}",
     "_occurrences": 2
   },
   {
@@ -520,7 +520,7 @@
     "locuteur": "Igor",
     "en": "Ready to be summoned forth at any time{SAUT}during battle.{ATTENTE}",
     "locuteur_fr": "Igor",
-    "fr": "Prêt à être invoqué à tout moment{SAUT}pendant le combat.{ATTENTE}"
+    "fr": "Prête à être invoquée à tout moment{SAUT}pendant le combat.{ATTENTE}"
   },
   {
     "id": "E0.BIN:211:0057",

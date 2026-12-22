@@ -18,7 +18,7 @@
     "locuteur": "Tamaki",
     "en": "We fought a lot, but that was because{SAUT}I worried about you, Tadashi.{ATTENTE}",
     "locuteur_fr": "Tamaki",
-    "fr": "On se disputait souvent, mais{SAUT}c'était car je m'inquiétais, Tadashi.{ATTENTE}"
+    "fr": "On se disputait souvent, mais{SAUT}c'est que je m'inquiétais, Tadashi.{ATTENTE}"
   },
   {
     "id": "E1.BIN:065:0003",
@@ -39,7 +39,7 @@
     "locuteur": "Yukino",
     "en": "Oh, here it comes... I dunno how they{SAUT}can keep at it.{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Oh, ça recommence... Comment font-ils{SAUT}pour continuer.{ATTENTE}"
+    "fr": "Oh, ça recommence... Comment font-ils{SAUT}pour continuer?{ATTENTE}"
   },
   {
     "id": "E1.BIN:065:0006",
@@ -228,7 +228,7 @@
     "locuteur": "Tadashi",
     "en": "Y-You never told me you had that!{ATTENTE}",
     "locuteur_fr": "Tadashi",
-    "fr": "Y-Tu m'as caché que tu avais ça!{ATTENTE}"
+    "fr": "T-Tu m'as caché que tu avais ça!{ATTENTE}"
   },
   {
     "id": "E1.BIN:065:0033",
@@ -280,7 +280,7 @@
     "locuteur": "Tamaki",
     "en": "Well, it looks like I was right. But I'm{SAUT}sure you'll do fine.{ATTENTE}",
     "locuteur_fr": "Tamaki",
-    "fr": "Bon, on dirait j'avais raison.{SAUT}Mais je suis sûre que ça ira.{ATTENTE}"
+    "fr": "Bon, on dirait que j'avais raison.{SAUT}Mais je suis sûre que ça ira.{ATTENTE}"
   },
   {
     "id": "E1.BIN:065:0040",
@@ -301,7 +301,7 @@
     "locuteur": "Tamaki",
     "en": "I mean, I guess Tadashi and me could{SAUT}go with you, but...{ATTENTE}",
     "locuteur_fr": "Tamaki",
-    "fr": "Bon, je suppose Tadashi et moi{SAUT}pourrions venir, mais...{ATTENTE}"
+    "fr": "Bon, je suppose que Tadashi et moi{SAUT}pourrions venir, mais...{ATTENTE}"
   },
   {
     "id": "E1.BIN:065:0046",
@@ -349,7 +349,7 @@
     "locuteur": "Ayase",
     "en": "Good thing we took a little side trip{SAUT}to the Dream World.{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Heureux d'avoir fait un détour{SAUT}par le monde des rêves.{ATTENTE}"
+    "fr": "Heureuse d'avoir fait un détour{SAUT}par le Monde des Rêves.{ATTENTE}"
   },
   {
     "id": "E1.BIN:065:0053",
@@ -363,7 +363,7 @@
     "locuteur": "Ayase",
     "en": "If Tamaki and Tadashi had a shard...{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Si Tamaki et Tadashi ont un éclat...{ATTENTE}"
+    "fr": "Si Tamaki et Tadashi ont un fragment...{ATTENTE}"
   },
   {
     "id": "E1.BIN:065:0055",
@@ -398,7 +398,7 @@
     "locuteur": "Nurse Natsumi",
     "en": "...Stop yelling... I have low blood{SAUT}pressure... Ow ow ow... my head...{ATTENTE}",
     "locuteur_fr": "Natsumi",
-    "fr": "...Criez pas... Je fais de la tension{SAUT}basse... Aie... ma tête...{ATTENTE}"
+    "fr": "...Criez pas... Je fais de la tension{SAUT}basse... Aïe... ma tête...{ATTENTE}"
   },
   {
     "id": "E1.BIN:065:0060",
@@ -454,7 +454,7 @@
     "locuteur": "Nanjo",
     "en": "Do they still think they're in the{SAUT}Dream World?{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Se croient-ils encore dans le{SAUT}Monde des rêves?{ATTENTE}"
+    "fr": "Se croient-ils encore dans le{SAUT}Monde des Rêves?{ATTENTE}"
   },
   {
     "id": "E1.BIN:065:0068",
@@ -510,7 +510,7 @@
     "locuteur": "Brown",
     "en": "I'm a natural-born leader!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Je suis un chef ne!{ATTENTE}"
+    "fr": "Je suis un chef né!{ATTENTE}"
   },
   {
     "id": "E1.BIN:065:0076",

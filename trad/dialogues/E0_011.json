@@ -380,12 +380,12 @@
     "locuteur": "Vice-Principal Hanya",
     "en": "H-Hey, the principal is just joking,{SAUT}okay? Don't believe that junk...!{ATTENTE}",
     "locuteur_fr": "Adjoint Hanya",
-    "fr": "H-Hé, le proviseur plaisante,{SAUT}d'accord? Ne croyez pas ces sornettes!{ATTENTE}"
+    "fr": "H-Hé, la proviseure plaisante,{SAUT}d'accord? Ne croyez pas ces sornettes!{ATTENTE}"
   },
   {
     "id": "E0.BIN:039:0021",
     "en": "{FERME}   (*TEXTBOX_PARAM,0200*)> Vice-Principal Hanya{SAUT}Known as \"Hamya\" among the students,{SAUT}who despise his extreme strictness.(*TEXTBOX_PARAM,0000*){ATTENTE}",
-    "fr": "{FERME}   (*TEXTBOX_PARAM,0200*)> Vice-proviseur Hanya{SAUT}Surnommé \"Hamya\" par les élèves,{SAUT}qui détestent sa sévérité extrême.(*TEXTBOX_PARAM,0000*){ATTENTE}",
+    "fr": "{FERME}   (*TEXTBOX_PARAM,0200*)> Proviseur adjoint Hanya{SAUT}Surnommé \"Hamya\" par les élèves,{SAUT}qui détestent sa sévérité extrême.(*TEXTBOX_PARAM,0000*){ATTENTE}",
     "_occurrences": 2
   },
   {

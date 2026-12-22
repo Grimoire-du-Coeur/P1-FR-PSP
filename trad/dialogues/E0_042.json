@@ -200,7 +200,7 @@
     "locuteur": "Ayase",
     "en": "Don't worry, Maki-Mom! I'm more{SAUT}competent than I look, y'know!{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "T'inquiétez pas, Maman-Maki! Je suis{SAUT}plus douée que j'en ai l'air!{ATTENTE}"
+    "fr": "Vous en faites pas, Maman-Maki! Je suis{SAUT}plus douée que j'en ai l'air!{ATTENTE}"
   },
   {
     "id": "E0.BIN:160:0029",
@@ -214,7 +214,7 @@
     "locuteur": "Mai's voice",
     "en": "Waaah... ＊sniff＊{ATTENTE}",
     "locuteur_fr": "Voix de Mai",
-    "fr": "Ouinnn... ＊sniff＊{ATTENTE}"
+    "fr": "Ouinnn... ＊snif＊{ATTENTE}"
   },
   {
     "id": "E0.BIN:160:0031",
@@ -563,7 +563,7 @@
   {
     "id": "E0.BIN:160:0081",
     "en": "{FERME}   > The (*TEXTBOX_STYLE*)[0300](*TEXTBOX_PARAM,0500*)Chaos Mirror Shard(*TEXTBOX_PARAM,0000*) fit perfectly.{ATTENTE}",
-    "fr": "{FERME}   > Le (*TEXTBOX_STYLE*)[0300](*TEXTBOX_PARAM,0500*)Fragment du Miroir du Chaos(*TEXTBOX_PARAM,0000*) entre.{ATTENTE}"
+    "fr": "{FERME}   > (*TEXTBOX_STYLE*)[0300](*TEXTBOX_PARAM,0500*)Fragment du Miroir du Chaos(*TEXTBOX_PARAM,0000*) emboîté.{ATTENTE}"
   },
   {
     "id": "E0.BIN:160:0082",
