@@ -5,12 +5,12 @@
 ```text
 Relecture      █░░░░░░░░░░░░░░░░░░░░░░░    4 %       10 / 284 scripts relus
 Dialogues      ████████████████████████  100 %    8 560 / 8 572 textes
-EBOOT          ████████████████████████  100 %    2 956 / 2 956 textes
+EBOOT          ████████████████████████  100 %    2 973 / 2 973 textes
 Donjons        ████████████████████████  100 %      130 / 130 textes
 Négociations   ████████████████████████  100 %   12 487 / 12 487 textes
 Noms           ████████████████████████  100 %      439 / 439 textes
 
-Total          ████████████████████████  100 %   24 572 / 24 584 textes
+Total          ████████████████████████  100 %   24 589 / 24 601 textes
 ```
 
 La **relecture** se compte en scripts, pas en textes : on relit un fichier d'un bout à l'autre ou pas du tout. Un script compte pour relu quand son issue `Relecture : …` est **fermée**, c'est-à-dire quand ses retours ont été traités. Le plus simple pour relire est [l'outil de relecture](https://grimoire-du-coeur.github.io/p1-relecture/) : rien à installer, il montre ce qui est déjà pris et mène au prochain script que personne n'a lu.
@@ -19,7 +19,7 @@ La **relecture** se compte en scripts, pas en textes : on relit un fichier d'un 
 
 Ces entrées alourdissent leur fichier. Un bloc qui franchit sa frontière fait rester **tout le fichier en anglais** dans le jeu, sans erreur au build : c'est le plus sournois des avertissements.
 
-- [`E0_024.json`](trad/dialogues/E0_024.json) — 3 entrées
+- [`E0_024.json`](trad/dialogues/E0_024.json) — 4 entrées
 - [`BASKET_006.json`](trad/negociations/BASKET_006.json) — 1 entrée
 - [`BASKET_007.json`](trad/negociations/BASKET_007.json) — 1 entrée
 - [`KOROU_002.json`](trad/negociations/KOROU_002.json) — 1 entrée
@@ -63,30 +63,18 @@ Ces lignes dépassent la place que l'anglais occupe dans l'exécutable. Le moteu
 
 - [`EBOOT_001.json`](trad/eboot/EBOOT_001.json) — 5 lignes
 - [`EBOOT_002.json`](trad/eboot/EBOOT_002.json) — 2 lignes
-- [`EBOOT_003.json`](trad/eboot/EBOOT_003.json) — 15 lignes
-- [`EBOOT_004.json`](trad/eboot/EBOOT_004.json) — 1 ligne
-- [`EBOOT_010.json`](trad/eboot/EBOOT_010.json) — 10 lignes
+- [`EBOOT_003.json`](trad/eboot/EBOOT_003.json) — 8 lignes
+- [`EBOOT_010.json`](trad/eboot/EBOOT_010.json) — 7 lignes
 - [`EBOOT_011.json`](trad/eboot/EBOOT_011.json) — 5 lignes
-- [`EBOOT_012.json`](trad/eboot/EBOOT_012.json) — 15 lignes
+- [`EBOOT_012.json`](trad/eboot/EBOOT_012.json) — 14 lignes
 - [`EBOOT_013.json`](trad/eboot/EBOOT_013.json) — 5 lignes
-- [`EBOOT_014.json`](trad/eboot/EBOOT_014.json) — 20 lignes
-- [`EBOOT_015.json`](trad/eboot/EBOOT_015.json) — 21 lignes
-- [`EBOOT_016.json`](trad/eboot/EBOOT_016.json) — 7 lignes
+- [`EBOOT_014.json`](trad/eboot/EBOOT_014.json) — 9 lignes
+- [`EBOOT_015.json`](trad/eboot/EBOOT_015.json) — 3 lignes
 - [`EBOOT_017.json`](trad/eboot/EBOOT_017.json) — 1 ligne
-- [`EBOOT_018.json`](trad/eboot/EBOOT_018.json) — 16 lignes
-- [`EBOOT_019.json`](trad/eboot/EBOOT_019.json) — 8 lignes
-- [`EBOOT_020.json`](trad/eboot/EBOOT_020.json) — 3 lignes
 - [`EBOOT_021.json`](trad/eboot/EBOOT_021.json) — 25 lignes
 - [`EBOOT_022.json`](trad/eboot/EBOOT_022.json) — 2 lignes
-- [`EBOOT_023.json`](trad/eboot/EBOOT_023.json) — 4 lignes
-- [`EBOOT_024.json`](trad/eboot/EBOOT_024.json) — 1 ligne
-- [`EBOOT_025.json`](trad/eboot/EBOOT_025.json) — 10 lignes
-- [`EBOOT_026.json`](trad/eboot/EBOOT_026.json) — 23 lignes
-- [`EBOOT_027.json`](trad/eboot/EBOOT_027.json) — 16 lignes
-- [`EBOOT_028.json`](trad/eboot/EBOOT_028.json) — 17 lignes
-- [`EBOOT_029.json`](trad/eboot/EBOOT_029.json) — 22 lignes
-- [`EBOOT_030.json`](trad/eboot/EBOOT_030.json) — 29 lignes
-- [`EBOOT_031.json`](trad/eboot/EBOOT_031.json) — 5 lignes
+- [`EBOOT_025.json`](trad/eboot/EBOOT_025.json) — 1 ligne
+- [`EBOOT_030.json`](trad/eboot/EBOOT_030.json) — 14 lignes
 - [`EBOOT_032.json`](trad/eboot/EBOOT_032.json) — 2 lignes
 
 ## Dialogues
@@ -118,7 +106,7 @@ Prends un fichier **libre**, dis-le en ouvrant ta proposition, et il passera en 
 | [`E0_021.json`](trad/dialogues/E0_021.json) | 89 | 89 | 100 % | terminé par @CodeByHaamza |
 | [`E0_022.json`](trad/dialogues/E0_022.json) | 52 | 52 | 100 % | terminé par @CodeByHaamza |
 | [`E0_023.json`](trad/dialogues/E0_023.json) | 65 | 65 | 100 % | terminé par @CodeByHaamza |
-| [`E0_024.json`](trad/dialogues/E0_024.json) | 96 | 96 | 100 % | terminé par @CodeByHaamza · 3 à alléger |
+| [`E0_024.json`](trad/dialogues/E0_024.json) | 96 | 96 | 100 % | terminé par @CodeByHaamza · 4 à alléger |
 | [`E0_025.json`](trad/dialogues/E0_025.json) | 93 | 93 | 100 % | terminé par @CodeByHaamza |
 | [`E0_026.json`](trad/dialogues/E0_026.json) | 77 | 77 | 100 % | terminé par @CodeByHaamza |
 | [`E0_027.json`](trad/dialogues/E0_027.json) | 40 | 40 | 100 % | terminé par @CodeByHaamza |
@@ -208,36 +196,36 @@ Prends un fichier **libre**, dis-le en ouvrant ta proposition, et il passera en 
 |---|---:|---:|---:|---|
 | [`EBOOT_001.json`](trad/eboot/EBOOT_001.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 5 à vérifier · relu (#136) |
 | [`EBOOT_002.json`](trad/eboot/EBOOT_002.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 2 à vérifier · relu (#137) |
-| [`EBOOT_003.json`](trad/eboot/EBOOT_003.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 15 à vérifier · relu (#138) |
-| [`EBOOT_004.json`](trad/eboot/EBOOT_004.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 1 à vérifier |
+| [`EBOOT_003.json`](trad/eboot/EBOOT_003.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 8 à vérifier · relu (#138) |
+| [`EBOOT_004.json`](trad/eboot/EBOOT_004.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
 | [`EBOOT_005.json`](trad/eboot/EBOOT_005.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
 | [`EBOOT_006.json`](trad/eboot/EBOOT_006.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
 | [`EBOOT_007.json`](trad/eboot/EBOOT_007.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
 | [`EBOOT_008.json`](trad/eboot/EBOOT_008.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
 | [`EBOOT_009.json`](trad/eboot/EBOOT_009.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
-| [`EBOOT_010.json`](trad/eboot/EBOOT_010.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 10 à vérifier |
+| [`EBOOT_010.json`](trad/eboot/EBOOT_010.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 7 à vérifier |
 | [`EBOOT_011.json`](trad/eboot/EBOOT_011.json) | 60 | 60 | 100 % | terminé par @CodeByHaamza · 5 à vérifier |
-| [`EBOOT_012.json`](trad/eboot/EBOOT_012.json) | 58 | 58 | 100 % | terminé par @CodeByHaamza · 15 à vérifier |
+| [`EBOOT_012.json`](trad/eboot/EBOOT_012.json) | 58 | 58 | 100 % | terminé par @CodeByHaamza · 14 à vérifier |
 | [`EBOOT_013.json`](trad/eboot/EBOOT_013.json) | 82 | 82 | 100 % | terminé par @CodeByHaamza · 5 à vérifier |
-| [`EBOOT_014.json`](trad/eboot/EBOOT_014.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 20 à vérifier |
-| [`EBOOT_015.json`](trad/eboot/EBOOT_015.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 21 à vérifier |
-| [`EBOOT_016.json`](trad/eboot/EBOOT_016.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 7 à vérifier |
+| [`EBOOT_014.json`](trad/eboot/EBOOT_014.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 9 à vérifier |
+| [`EBOOT_015.json`](trad/eboot/EBOOT_015.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 3 à vérifier |
+| [`EBOOT_016.json`](trad/eboot/EBOOT_016.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
 | [`EBOOT_017.json`](trad/eboot/EBOOT_017.json) | 18 | 18 | 100 % | terminé par @CodeByHaamza · 1 à vérifier |
-| [`EBOOT_018.json`](trad/eboot/EBOOT_018.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 16 à vérifier |
-| [`EBOOT_019.json`](trad/eboot/EBOOT_019.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 8 à vérifier |
-| [`EBOOT_020.json`](trad/eboot/EBOOT_020.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 3 à vérifier |
+| [`EBOOT_018.json`](trad/eboot/EBOOT_018.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
+| [`EBOOT_019.json`](trad/eboot/EBOOT_019.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
+| [`EBOOT_020.json`](trad/eboot/EBOOT_020.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
 | [`EBOOT_021.json`](trad/eboot/EBOOT_021.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 25 à vérifier |
 | [`EBOOT_022.json`](trad/eboot/EBOOT_022.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 2 à vérifier |
-| [`EBOOT_023.json`](trad/eboot/EBOOT_023.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 4 à vérifier |
-| [`EBOOT_024.json`](trad/eboot/EBOOT_024.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 1 à vérifier |
-| [`EBOOT_025.json`](trad/eboot/EBOOT_025.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 10 à vérifier |
-| [`EBOOT_026.json`](trad/eboot/EBOOT_026.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 23 à vérifier |
-| [`EBOOT_027.json`](trad/eboot/EBOOT_027.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 16 à vérifier |
-| [`EBOOT_028.json`](trad/eboot/EBOOT_028.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 17 à vérifier |
-| [`EBOOT_029.json`](trad/eboot/EBOOT_029.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 22 à vérifier |
-| [`EBOOT_030.json`](trad/eboot/EBOOT_030.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 29 à vérifier |
-| [`EBOOT_031.json`](trad/eboot/EBOOT_031.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 5 à vérifier |
-| [`EBOOT_032.json`](trad/eboot/EBOOT_032.json) | 38 | 38 | 100 % | terminé par @CodeByHaamza · 2 à vérifier |
+| [`EBOOT_023.json`](trad/eboot/EBOOT_023.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
+| [`EBOOT_024.json`](trad/eboot/EBOOT_024.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
+| [`EBOOT_025.json`](trad/eboot/EBOOT_025.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 1 à vérifier |
+| [`EBOOT_026.json`](trad/eboot/EBOOT_026.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
+| [`EBOOT_027.json`](trad/eboot/EBOOT_027.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
+| [`EBOOT_028.json`](trad/eboot/EBOOT_028.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
+| [`EBOOT_029.json`](trad/eboot/EBOOT_029.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
+| [`EBOOT_030.json`](trad/eboot/EBOOT_030.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 14 à vérifier |
+| [`EBOOT_031.json`](trad/eboot/EBOOT_031.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
+| [`EBOOT_032.json`](trad/eboot/EBOOT_032.json) | 55 | 55 | 100 % | terminé par @CodeByHaamza · 2 à vérifier |
 
 ## Donjons
 
