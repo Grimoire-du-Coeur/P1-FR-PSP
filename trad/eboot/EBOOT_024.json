@@ -1,5 +1,65 @@
 [
   {
+    "id": "EBOOT.BIN:BE2:OFF_2905DC",
+    "en": "                Hypnos Tower 5F{FERME}",
+    "fr": "                Tour Hypnos 4e{FERME}",
+    "max": 31
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29061C",
+    "en": "                Hypnos Tower 6F{FERME}",
+    "fr": "                Tour Hypnos 5e{FERME}",
+    "max": 31
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29065C",
+    "en": "                Hypnos Tower 7F{FERME}",
+    "fr": "                Tour Hypnos 6e{FERME}",
+    "max": 31
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29069C",
+    "en": "                Hypnos Tower 8F{FERME}",
+    "fr": "                Tour Hypnos 7e{FERME}",
+    "max": 31
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2906DC",
+    "en": "                Devil's Peak 1F{FERME}",
+    "fr": "               Pic du Diable RC{FERME}",
+    "max": 31
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29071C",
+    "en": "                Devil's Peak 2F{FERME}",
+    "fr": "               Pic du Diable 1e{FERME}",
+    "max": 31
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29075C",
+    "en": "                Devil's Peak 3F{FERME}",
+    "fr": "               Pic du Diable 2e{FERME}",
+    "max": 31
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29079C",
+    "en": "                Devil's Peak 4F{FERME}",
+    "fr": "               Pic du Diable 3e{FERME}",
+    "max": 31
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2907DC",
+    "en": "                Devil's Peak 5F{FERME}",
+    "fr": "               Pic du Diable 4e{FERME}",
+    "max": 31
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29081C",
+    "en": "                Devil's Peak 6F{FERME}",
+    "fr": "               Pic du Diable 5e{FERME}",
+    "max": 31
+  },
+  {
     "id": "EBOOT.BIN:BE2:OFF_29085C",
     "en": "                Devil's Peak 7F{FERME}",
     "fr": "               Pic du Diable 6e{FERME}",
@@ -468,9 +528,15 @@
     "max": 45
   },
   {
+    "id": "EBOOT.BIN:BE2:OFF_29ADFC",
+    "en": "Weapon(*TERMINATOR*)",
+    "fr": "Arme(*TERMINATOR*)",
+    "max": 6
+  },
+  {
     "id": "EBOOT.BIN:BE2:OFF_29AE1C",
     "en": "This character cannot be commanded{FERME}",
-    "fr": "Ce personnage n'obéit à aucun ordre{FERME}",
+    "fr": "Ce personnage n'obéit à personne{FERME}",
     "max": 34
   },
   {
@@ -512,7 +578,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29AFA6",
     "en": " Defend{ATTENTE}",
-    "fr": "Défense{ATTENTE}",
+    "fr": "Garde{ATTENTE}",
     "max": 7
   },
   {
@@ -538,71 +604,5 @@
     "en": " Invoke Persona{ATTENTE}",
     "fr": " Invoquer{ATTENTE}",
     "max": 15
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29B02C",
-    "en": "Weapon attack{ATTENTE}",
-    "fr": "Attaque arme{ATTENTE}",
-    "max": 13
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29B04A",
-    "en": " Analyze a demon{ATTENTE}",
-    "fr": " Analyser démon{ATTENTE}",
-    "max": 16
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29B06E",
-    "en": " Change formation{ATTENTE}",
-    "fr": "Changer formation{ATTENTE}",
-    "max": 17
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29B094",
-    "en": "Escape{ATTENTE}",
-    "fr": "Fuir{ATTENTE}",
-    "max": 6
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29B0A4",
-    "en": "Enter auto-battle{ATTENTE}",
-    "fr": "Combat auto{ATTENTE}",
-    "max": 17
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29B0CA",
-    "en": " Begin negotiations{ATTENTE}",
-    "fr": " Négocier{ATTENTE}",
-    "max": 19
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29B0F4",
-    "en": "Enter battle{ATTENTE}",
-    "fr": "Combattre{ATTENTE}",
-    "max": 12
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29B110",
-    "en": "Obtained a mop.{ATTENTE}",
-    "fr": "Obtenu: balai.{ATTENTE}",
-    "max": 15
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29B132",
-    "en": " Obtained a scalpel.{ATTENTE}",
-    "fr": " Obtenu: scalpel.{ATTENTE}",
-    "max": 20
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29B15E",
-    "en": " Ambushed from behind!{ATTENTE}",
-    "fr": "Embuscade dans le dos!{ATTENTE}",
-    "max": 22
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29B18E",
-    "en": " Preemptive strike!{ATTENTE}",
-    "fr": " Attaque surprise!{ATTENTE}",
-    "max": 19
   }
 ]

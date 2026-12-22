@@ -233,7 +233,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2C80C0",
     "en": "winnings.{ATTENTE}",
-    "fr": "les gains.{ATTENTE}",
+    "fr": "le gain.{ATTENTE}",
     "max": 9,
     "_occurrences": 2
   },
@@ -265,7 +265,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2C81B8",
     "en": "{PAGE}The[0000]amount[0000]you[0000]win[0000]differs[0000]depending[0000]on{SAUT}",
-    "fr": "{PAGE}Le[0000]gain[0000]dépend[0000]du[0000]tirage.[0000]Mais[0000]sur[0000]un[0000]7,{SAUT}",
+    "fr": "{PAGE}Le[0000]gain[0000]suit[0000]le[0000]tirage.[0000]Mais[0000]sur[0000]un[0000]7,{SAUT}",
     "max": 33
   },
   {
@@ -379,13 +379,13 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2C86F0",
     "en": "present[0000]position.{ATTENTE}",
-    "fr": "mais[0000]pas[0000]en[0000]place.{ATTENTE}",
+    "fr": "mais[0000]mal[0000]placés.{ATTENTE}",
     "max": 16
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2C8714",
     "en": "{PAGE}The[0000]key[0000]to[0000]the[0000]game[0000]is[0000]to[0000]determine{SAUT}",
-    "fr": "{PAGE}La[0000]clé[0000]est[0000]de[0000]trouver[0000]où[0000]se[0000]place[0000]un{SAUT}",
+    "fr": "{PAGE}La[0000]clé:[0000]trouver[0000]où[0000]se[0000]place[0000]un{SAUT}",
     "max": 28
   },
   {
@@ -523,7 +523,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2C906C",
     "en": "Your[0000]goal[0000]in[0000]this[0000]game[0000]is[0000]to[0000]arrange{SAUT}",
-    "fr": "Le[0000]but:[0000]ranger[0000]les[0000]chiffres[0000]1[0000]à[0000]9[0000]sur{SAUT}",
+    "fr": "Le[0000]but:[0000]ranger[0000]les[0000]chiffres[0000]1-9[0000]sur{SAUT}",
     "max": 29
   },
   {

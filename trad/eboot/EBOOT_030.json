@@ -1,5 +1,89 @@
 [
   {
+    "id": "EBOOT.BIN:BE2:OFF_2AB516",
+    "en": "Your beauty is... stunning.{FERME}",
+    "fr": "Votre beauté... sidérante.{FERME}",
+    "max": 27
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2AB55E",
+    "en": "You have NO idea how honored I am to{SAUT}",
+    "fr": "Vous n'imaginez PAS quel honneur{SAUT}",
+    "max": 36
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2AB5A8",
+    "en": "speak to a demon of your status...{FERME}",
+    "fr": "c'est de parler à un tel démon...{FERME}",
+    "max": 34
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2AB5FE",
+    "en": "I've never known such a dunce!{FERME}",
+    "fr": "Jamais vu un pareil cancre!{FERME}",
+    "max": 30
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2AB64A",
+    "en": "You're an utter imbecile!{FERME}",
+    "fr": "Quel parfait imbécile!{FERME}",
+    "max": 25
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2AB68E",
+    "en": "Hmph... [FFFC]What a cretin.{FERME}",
+    "fr": "Hmph... [FFFC]Quel crétin.{FERME}",
+    "max": 22
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2AB6CE",
+    "en": "\"Good\" humans and \"evil\" demons...{SAUT}",
+    "fr": "\"Bon\" humain, \"mauvais\" démon...{SAUT}",
+    "max": 34
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2AB714",
+    "en": "Pure nonsense! Cooperation is vital!{FERME}",
+    "fr": "Absurde! La coopération est vitale!{FERME}",
+    "max": 36
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2AB76E",
+    "en": "Are you happy with your station in life?{SAUT}",
+    "fr": "Votre condition vous satisfait-elle?{SAUT}",
+    "max": 40
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2AB7C0",
+    "en": "Then act, or nothing will change!{FERME}",
+    "fr": "Agissez, ou rien ne changera!{FERME}",
+    "max": 33
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2AB812",
+    "en": "The masses are only truly happy when{SAUT}",
+    "fr": "Les masses ne sont heureuses{SAUT}",
+    "max": 36
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2AB85C",
+    "en": "being shepherded by the elite!{FERME}",
+    "fr": "que guidées par l'élite!{FERME}",
+    "max": 30
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2AB8AA",
+    "en": "Here, have a signed photo!{FERME}",
+    "fr": "Voici une photo dédicacée!{FERME}",
+    "max": 26
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2AB8EE",
+    "en": "Here, a down payment... a coin whose{SAUT}",
+    "fr": "Tenez, un acompte... une pièce dont{SAUT}",
+    "max": 36
+  },
+  {
     "id": "EBOOT.BIN:BE2:OFF_2AB938",
     "en": "front and back are reversed.{FERME}",
     "fr": "pile et face sont inversés.{FERME}",
@@ -38,7 +122,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2ABAD2",
     "en": "BOO!{SAUT}",
-    "fr": "BOUH!{SAUT}",
+    "fr": "BOU!{SAUT}",
     "max": 4
   },
   {
@@ -74,7 +158,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2ABC3E",
     "en": "How've you been? I heard you're on{SAUT}",
-    "fr": "Ça va? Il paraît que t'as la pêche.{SAUT}",
+    "fr": "Ça va? Paraît que t'as la pêche.{SAUT}",
     "max": 34
   },
   {
@@ -92,13 +176,13 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2ABD2E",
     "en": "their 200th birthday?{ATTENTE}",
-    "fr": "200 ans en grande pompe?{ATTENTE}",
+    "fr": "200 ans en fanfare?{ATTENTE}",
     "max": 21
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2ABD6A",
     "en": "It was their bisontennial!{FERME}",
-    "fr": "C'était leur bison-tenaire!{FERME}",
+    "fr": "C'était leur bisontenaire!{FERME}",
     "max": 26
   },
   {
@@ -128,7 +212,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2ABF04",
     "en": "a rottweiler and a poodle?{ATTENTE}",
-    "fr": "un rottweiler et un caniche?{ATTENTE}",
+    "fr": "rottweiler et caniche?{ATTENTE}",
     "max": 26
   },
   {
@@ -140,7 +224,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2ABF96",
     "en": "Get it?{FERME}",
-    "fr": "Compris?{FERME}",
+    "fr": "Pigé?{FERME}",
     "max": 7
   },
   {
@@ -248,7 +332,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2AC4F0",
     "en": "Hey, how can I get power like yours?{SAUT}",
-    "fr": "Hé, comment avoir un pouvoir comme le{SAUT}",
+    "fr": "Hé, où trouver un pouvoir comme le{SAUT}",
     "max": 36
   },
   {
@@ -266,7 +350,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2AC5DC",
     "en": "and now I see why!{FERME}",
-    "fr": "et je vois pourquoi!{FERME}",
+    "fr": "et on comprend!{FERME}",
     "max": 18
   },
   {
@@ -293,7 +377,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2AC6B8",
     "en": "I can't do much for you, but I promise{SAUT}",
-    "fr": "Je peux pas faire grand-chose pour toi,{SAUT}",
+    "fr": "Je peux pas grand-chose pour toi,{SAUT}",
     "max": 38
   },
   {
@@ -317,7 +401,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2AC806",
     "en": "It would be nice if you could put aside{SAUT}",
-    "fr": "Ce serait bien d'oublier nos différences{SAUT}",
+    "fr": "Ce serait bien d'oublier nos différends{SAUT}",
     "max": 39
   },
   {
@@ -415,7 +499,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2ACAA6",
     "en": " Horrify{FERME}",
-    "fr": "Horrifier{FERME}",
+    "fr": "Effarer{FERME}",
     "max": 8
   },
   {
@@ -445,7 +529,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2ACAE8",
     "en": "Sarcasm{FERME}",
-    "fr": "Sarcasme{FERME}",
+    "fr": "Ironie{FERME}",
     "max": 7
   },
   {
@@ -457,7 +541,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2ACB34",
     "en": "Startle{FERME}",
-    "fr": "Effrayer{FERME}",
+    "fr": "Apeurer{FERME}",
     "max": 7
   },
   {
@@ -481,7 +565,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2ACB6A",
     "en": " Cringe{FERME}",
-    "fr": "Trembler{FERME}",
+    "fr": "Frémir{FERME}",
     "max": 7
   },
   {
@@ -499,7 +583,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2ACB94",
     "en": "Plead{FERME}",
-    "fr": "Supplier{FERME}",
+    "fr": "Prier{FERME}",
     "max": 5
   },
   {
@@ -519,89 +603,5 @@
     "en": " Taunt{FERME}",
     "fr": "Railler{FERME}",
     "max": 6
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2ACC0C",
-    "en": "Snappish{FERME}",
-    "fr": "Hargneux{FERME}",
-    "max": 8
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2ACC1E",
-    "en": " Timid{FERME}",
-    "fr": "Timide{FERME}",
-    "max": 6
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2ACC2C",
-    "en": "Forceful{FERME}",
-    "fr": "Brutal{FERME}",
-    "max": 8
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2ACC3E",
-    "en": " Gloomy{FERME}",
-    "fr": " Morose{FERME}",
-    "max": 7
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2ACC4E",
-    "en": " Joyful{FERME}",
-    "fr": " Joyeux{FERME}",
-    "max": 7
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2ACC5E",
-    "en": " Foolish{FERME}",
-    "fr": " Idiot{FERME}",
-    "max": 8
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2ACC70",
-    "en": "Wise{FERME}",
-    "fr": "Sage{FERME}",
-    "max": 4
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2ACC82",
-    "en": " > Obtained a Life Stone.{FERME}",
-    "fr": "> Obtenu: Pierre de vie.{FERME}",
-    "max": 25
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2AD6CA",
-    "en": " Reiji performed a magic trick!{FERME}",
-    "fr": " Reiji a fait un tour de magie!{FERME}",
-    "max": 31
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2AD70A",
-    "en": " > Reiji gave a loud yell!{FERME}",
-    "fr": " > Reiji a poussé un cri!{FERME}",
-    "max": 26
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2AD742",
-    "en": " Reiji threatened the demon!{FERME}",
-    "fr": " Reiji a menacé le démon!{FERME}",
-    "max": 28
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2AD77E",
-    "en": " Reiji ignored the demon!{FERME}",
-    "fr": " Reiji a ignoré le démon!{FERME}",
-    "max": 25
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2AD7B2",
-    "en": " > Yukino ignored the demon!{FERME}",
-    "fr": " > Yukino a ignoré le démon!{FERME}",
-    "max": 28
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2AD7EE",
-    "en": " Yukino scolded the demon!{FERME}",
-    "fr": " Yukino a grondé le démon!{FERME}",
-    "max": 26
   }
 ]

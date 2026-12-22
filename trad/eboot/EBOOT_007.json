@@ -8,7 +8,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2CDAAC",
     "en": "Bet[0000]your[0000]winnings[0000]on[0000]another[0000]try.{ATTENTE}",
-    "fr": "Misez[0000]vos[0000]gains[0000]sur[0000]un[0000]autre[0000]tour.{ATTENTE}",
+    "fr": "Remettez[0000]vos[0000]gains[0000]en[0000]jeu.{ATTENTE}",
     "max": 28
   },
   {
@@ -242,7 +242,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2CE5EE",
     "en": "{PAGE}Use[0000]the[0000]directional[0000]buttons[0000]to[0000]move[0000]to{SAUT}",
-    "fr": "{PAGE}Allez[0000]sur[0000]une[0000]carte[0000]avec[0000]la[0000]croix,[0000]puis{SAUT}",
+    "fr": "{PAGE}Choisissez[0000]une[0000]carte[0000]à[0000]la[0000]croix,[0000]puis{SAUT}",
     "max": 32
   },
   {
@@ -351,7 +351,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2CEA92",
     "en": "These[0000]indicate[0000]both[0000]the[0000]demon's[0000]nature{SAUT}",
-    "fr": "Ils[0000]disent[0000]la[0000]nature[0000]du[0000]démon[0000]comme[0000]ses{SAUT}",
+    "fr": "Ils[0000]disent[0000]la[0000]nature[0000]du[0000]démon,[0000]ses{SAUT}",
     "max": 33
   },
   {
@@ -411,7 +411,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2CED8C",
     "en": "...Would[0000]resist[0000]fire[0000]spells,[0000]possibly{SAUT}",
-    "fr": "...résisterait[0000]aux[0000]sorts[0000]de[0000]feu,[0000]voire{SAUT}",
+    "fr": "...résisterait[0000]aux[0000]sorts[0000]Feu,[0000]voire{SAUT}",
     "max": 33
   },
   {
@@ -441,7 +441,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2CEF04",
     "en": "You[0000]must[0000]grasp[0000]your[0000]Persona's[0000]strengths{SAUT}",
-    "fr": "Saisissez[0000]les[0000]forces[0000]de[0000]votre[0000]Persona[0000]et{SAUT}",
+    "fr": "Cernez[0000]les[0000]forces[0000]de[0000]votre[0000]Persona[0000]et{SAUT}",
     "max": 34
   },
   {
@@ -466,7 +466,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2CEFD8",
     "en": "Personas[0000]that[0000]reach[0000]the[0000]maximum[0000]rank{SAUT}",
-    "fr": "Les[0000]Personae[0000]au[0000]rang[0000]8,[0000]le[0000]plus[0000]haut,{SAUT}",
+    "fr": "Les[0000]Personae[0000]au[0000]rang[0000]8,[0000]le[0000]maximum,{SAUT}",
     "max": 31
   },
   {

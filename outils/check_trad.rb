@@ -44,7 +44,10 @@
 #      français fléchit, et reformuler est souvent le bon choix. Mais sur
 #      8 572 textes et des dizaines de traducteurs, c'est le seul défaut
 #      qu'aucun relecteur humain ne verra.
-#   7. BUDGET    — une entrée EBOOT plus longue que son `max`.
+#   7. BUDGET    — une entrée EBOOT plus longue que son `max`, c'est-à-dire
+#      plus longue que l'anglais. Avertissement, pas erreur : c'est le cas de
+#      10 % d'une traduction française normale. Voir le pavé au-dessus du
+#      contrôle pour ce qu'on sait, et ce qu'on ne sait pas, du code cave.
 #
 # Et une ERREUR propre aux donjons :
 #
@@ -571,17 +574,42 @@ module CheckTrad
       muets = caracteres_sans_glyphe(e['fr'], tabla, glyphes)
       soucis << "#{id} [GLYPHE] #{muets.join(' ')} sans dessin dans la police" if muets.any?
 
-      # AVERTISSEMENT, pas erreur — et c'est une correction.
+      # ERREUR dans BE2, avertissement ailleurs.
       #
       # On a longtemps cru que depasser `max` faisait garder l'anglais par le
       # moteur. Une capture du 05/09/2026 (game/images/captures_jeu/) montre
       # l'inverse : « Charger une partie », 18 caracteres pour un `max` de 17,
       # s'affiche ENTIER sur l'ecran-titre. Le moteur redirige bien la chaine
-      # trop longue vers un code cave, comme game/CLAUDE.md le decrivait.
+      # trop longue vers un code cave, et le controle a ete rétrogradé en
+      # avertissement sur cette foi.
       #
-      # Depasser reste plus fragile que tenir dans le budget, donc on le dit.
-      # Mais bloquer sur ce motif interdisait des mots que le francais n'a pas
-      # plus courts : « No » fait deux caracteres, « Non » en fait trois.
+      # Une capture de testeur du 01/11/2026 montre un cas qui se corrompt :
+      # « C'etait leur bison-tenaire! », 27 caracteres pour un `max` de 26,
+      # dont la queue « on-tenaire! » s'affiche a la place du nom de Brown.
+      #
+      # On a d'abord cru que BE2 entier etait concerne, et passe ce controle
+      # en erreur pour cette zone. C'etait faux, pour deux raisons :
+      #
+      #   - `max` n'est PAS une mesure de la case. C'est la longueur de
+      #     l'anglais, par construction (p1es_json.rb l.165, 'max' =>
+      #     nu.length) : vrai dans 100 % des 2 956 entrees. Depasser veut donc
+      #     seulement dire « le francais est plus long que l'anglais », ce qui
+      #     arrive sur 10 % des lignes d'une traduction normale ;
+      #   - 159 entrees de BE2 depassent, et les testeurs ont traverse le jeu
+      #     en n'en signalant QUE DEUX. Si depasser corrompait, ils en
+      #     auraient vu des dizaines.
+      #
+      # Le cas Brown a donc une autre cause que sa seule longueur. Piste a
+      # verifier : le code cave est une zone FINIE, et ce sont les dernieres
+      # chaines redirigees qui tombent a cote quand elle est pleine. Si c'est
+      # ca, il faut raccourcir ASSEZ de lignes, pas toutes.
+      #
+      # Ailleurs, l'avertissement reste : bloquer partout interdirait des mots
+      # que le francais n'a pas plus courts — « No » fait deux caracteres,
+      # « Non » en fait trois.
+      #
+      # La liste des entrees a raccourcir :
+      #   python game/tools/lister_depassements_eboot.py --sortie <fichier>
       if e['max']
         # `max` est un nombre de caractères, jetons non comptés : compter pareil.
         n = e['fr'].gsub(JETON, '').length

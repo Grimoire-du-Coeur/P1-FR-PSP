@@ -1,5 +1,38 @@
 [
   {
+    "id": "EBOOT.BIN:BE2:OFF_27C1CA",
+    "en": "Weak: Electric, Nuclear, Gravity{FERME}",
+    "fr": "Faible: Élec, Atome, Gravité{FERME}",
+    "max": 32
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_27C20C",
+    "en": "                                                                            Strong: Element, Force{SAUT}",
+    "fr": "                                                                            Fort: Éléments, Force{SAUT}",
+    "max": 98
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_27C2D2",
+    "en": "Weak: Physical{FERME}",
+    "fr": "Faible: Physique{FERME}",
+    "max": 14,
+    "_occurrences": 7
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_27C2F0",
+    "en": "                                                                                          Repel: 50% Physical{SAUT}",
+    "fr": "                                                                                       Renvoie: 50% Physique{SAUT}",
+    "max": 109,
+    "_occurrences": 3
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_27C3CC",
+    "en": "Weak: Element, Force{FERME}",
+    "fr": "Faible: Élément, Force{FERME}",
+    "max": 20,
+    "_occurrences": 9
+  },
+  {
     "id": "EBOOT.BIN:BE2:OFF_27C3F6",
     "en": "                                                                                       Absorb: 100% Physical{SAUT}",
     "fr": "                                                                                     Absorbe: 100% Physique{SAUT}",
@@ -468,10 +501,29 @@
     "max": 95
   },
   {
+    "id": "EBOOT.BIN:BE2:OFF_27F8CC",
+    "en": "                                                                                                            Reserve{FERME}",
+    "fr": "                                                                                                            Réserve{FERME}",
+    "max": 115
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_27F9B4",
+    "en": "                                                                                                                        Reserve{FERME}",
+    "fr": "                                                                                                                        Réserve{FERME}",
+    "max": 127,
+    "_occurrences": 54
+  },
+  {
     "id": "EBOOT.BIN:BE2:OFF_2819B4",
     "en": "                                                                                                                        Strong: Everything{FERME}",
     "fr": "                                                                                                                        Fort: Tout{FERME}",
     "max": 138
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_281ACA",
+    "en": "                                                                                                             Reserve{FERME}",
+    "fr": "                                                                                                             Réserve{FERME}",
+    "max": 116
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_283428",
@@ -556,53 +608,5 @@
     "en": "HANGEDMAN",
     "fr": "PENDU",
     "max": 9
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_286888",
-    "en": "DEATH",
-    "fr": "MORT",
-    "max": 5
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2868A0",
-    "en": "TEMPERANCE",
-    "fr": "TEMPÉRANCE",
-    "max": 10
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2868B8",
-    "en": "DEVIL",
-    "fr": "DIABLE",
-    "max": 5
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2868D0",
-    "en": "TOWER",
-    "fr": "TOUR",
-    "max": 5
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2868E8",
-    "en": "STAR",
-    "fr": "ÉTOILE",
-    "max": 4
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_286900",
-    "en": "MOON",
-    "fr": "LUNE",
-    "max": 4
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_286930",
-    "en": "JUDGEMENT",
-    "fr": "JUGEMENT",
-    "max": 9
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_286948",
-    "en": "WORLD",
-    "fr": "MONDE",
-    "max": 5
   }
 ]

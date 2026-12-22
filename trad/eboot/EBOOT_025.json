@@ -1,5 +1,71 @@
 [
   {
+    "id": "EBOOT.BIN:BE2:OFF_29B02C",
+    "en": "Weapon attack{ATTENTE}",
+    "fr": "Attaque arme{ATTENTE}",
+    "max": 13
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29B04A",
+    "en": " Analyze a demon{ATTENTE}",
+    "fr": " Analyser démon{ATTENTE}",
+    "max": 16
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29B06E",
+    "en": " Change formation{ATTENTE}",
+    "fr": "Formation{ATTENTE}",
+    "max": 17
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29B094",
+    "en": "Escape{ATTENTE}",
+    "fr": "Fuir{ATTENTE}",
+    "max": 6
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29B0A4",
+    "en": "Enter auto-battle{ATTENTE}",
+    "fr": "Combat auto{ATTENTE}",
+    "max": 17
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29B0CA",
+    "en": " Begin negotiations{ATTENTE}",
+    "fr": " Négocier{ATTENTE}",
+    "max": 19
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29B0F4",
+    "en": "Enter battle{ATTENTE}",
+    "fr": "Combattre{ATTENTE}",
+    "max": 12
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29B110",
+    "en": "Obtained a mop.{ATTENTE}",
+    "fr": "Obtenu: balai.{ATTENTE}",
+    "max": 15
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29B132",
+    "en": " Obtained a scalpel.{ATTENTE}",
+    "fr": " Obtenu: scalpel.{ATTENTE}",
+    "max": 20
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29B15E",
+    "en": " Ambushed from behind!{ATTENTE}",
+    "fr": "Embuscade dans le dos!{ATTENTE}",
+    "max": 22
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29B18E",
+    "en": " Preemptive strike!{ATTENTE}",
+    "fr": " Attaque surprise!{ATTENTE}",
+    "max": 19
+  },
+  {
     "id": "EBOOT.BIN:BE2:OFF_29B1BA",
     "en": " and friends were annihilated...{ATTENTE}",
     "fr": " et ses amis ont été anéantis...{ATTENTE}",
@@ -248,7 +314,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29B8E4",
     "en": "No Game Overs{ATTENTE}",
-    "fr": "Pas de Game Over{ATTENTE}",
+    "fr": "Jamais vaincu{ATTENTE}",
     "max": 13
   },
   {
@@ -446,7 +512,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29C16E",
     "en": "no awakening...{ATTENTE}",
-    "fr": "s'éveille pas...{ATTENTE}",
+    "fr": "sort jamais...{ATTENTE}",
     "max": 15
   },
   {
@@ -488,7 +554,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29C358",
     "en": "Ahahahahahahahahaha... {PAUSE}[1000]It's much, much,{SAUT}",
-    "fr": "Ahahahahahahahahaha... {PAUSE}[1000]C'est bien, bien,{SAUT}",
+    "fr": "Ahahahahahahahaha... {PAUSE}[1000]C'est bien, bien,{SAUT}",
     "max": 39
   },
   {
@@ -500,7 +566,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29C3F8",
     "en": "Eat THIS!{ATTENTE}",
-    "fr": "Prends ÇA!{ATTENTE}",
+    "fr": "Mange ÇA!{ATTENTE}",
     "max": 9
   },
   {
@@ -512,7 +578,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29C478",
     "en": "too late to apologize?{ATTENTE}",
-    "fr": "trop tard pour s'excuser?{ATTENTE}",
+    "fr": "un peu tard, non?{ATTENTE}",
     "max": 22
   },
   {
@@ -524,7 +590,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29C502",
     "en": "Why won't you give up?{PAUSE}[1000] Please...{SAUT}",
-    "fr": "Pourquoi tu renonces pas?{PAUSE}[1000] Pitié...{SAUT}",
+    "fr": "Pourquoi t'accrocher?{PAUSE}[1000] Pitié...{SAUT}",
     "max": 32
   },
   {
@@ -532,71 +598,5 @@
     "en": "give up... {PAUSE}[1000]please...{ATTENTE}",
     "fr": "renonce... {PAUSE}[1000]pitié...{ATTENTE}",
     "max": 20
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29C584",
-    "en": "It's beautiful...{ATTENTE}",
-    "fr": "C'est magnifique...{ATTENTE}",
-    "max": 17
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29C5B8",
-    "en": "Damn, man...{ATTENTE}",
-    "fr": "Bon sang...{ATTENTE}",
-    "max": 12
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29C5E6",
-    "en": "Aaaaaaaah!{ATTENTE}",
-    "fr": "Aaaaaaaah!{ATTENTE}",
-    "max": 10
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29C612",
-    "en": "Rrrrwwaaaaa...! {PAUSE}[1000]Now, let us disappear{SAUT}",
-    "fr": "Rrrrwwaaaaa...! {PAUSE}[1000]Disparaissons{SAUT}",
-    "max": 37
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29C662",
-    "en": "togetherrrr!{ATTENTE}",
-    "fr": "ensemmmble!{ATTENTE}",
-    "max": 12
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29C692",
-    "en": "I am Kandori... {PAUSE}[1000]{PAUSE}[1000]God Kandori...{ATTENTE}",
-    "fr": "Moi, Kandori... {PAUSE}[1000]{PAUSE}[1000]Dieu Kandori...{ATTENTE}",
-    "max": 30
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29C6EA",
-    "en": "Have his body and soul been dominated{SAUT}",
-    "fr": "Son corps et son âme sont dominés{SAUT}",
-    "max": 37
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29C736",
-    "en": "by the Persona!?{ATTENTE}",
-    "fr": "par la Persona!?{ATTENTE}",
-    "max": 16
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29C768",
-    "en": "Holy shit...{ATTENTE}",
-    "fr": "Putain...{ATTENTE}",
-    "max": 12
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29C790",
-    "en": "Wh-What the!?{ATTENTE}",
-    "fr": "Q-Quoi!?{ATTENTE}",
-    "max": 13
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29C7C2",
-    "en": "N-Nooooo!{ATTENTE}",
-    "fr": "N-Nooooon!{ATTENTE}",
-    "max": 9
   }
 ]

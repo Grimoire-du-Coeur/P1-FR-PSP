@@ -200,7 +200,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D1CBC",
     "en": "In[0000]addition,[0000]the[0000]moon's[0000]phase[0000]may[0000]also{SAUT}",
-    "fr": "De[0000]plus,[0000]la[0000]phase[0000]de[0000]la[0000]lune[0000]agit[0000]sur[0000]la{SAUT}",
+    "fr": "De[0000]plus,[0000]la[0000]phase[0000]lunaire[0000]agit[0000]sur[0000]la{SAUT}",
     "max": 32
   },
   {
@@ -338,7 +338,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D232C",
     "en": "user[0000]to[0000]unleash[0000]special[0000]abilities.{ATTENTE}",
-    "fr": "porteur[0000]pour[0000]user[0000]de[0000]dons[0000]spéciaux.{ATTENTE}",
+    "fr": "porteur[0000]et[0000]usent[0000]de[0000]dons[0000]spéciaux.{ATTENTE}",
     "max": 30
   },
   {
@@ -392,7 +392,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D25C4",
     "en": "It[0000]also[0000]determines[0000]whether[0000]or[0000]not[0000]that{SAUT}",
-    "fr": "Elle[0000]décide[0000]aussi[0000]si[0000]le[0000]potentiel[0000]de[0000]ce{SAUT}",
+    "fr": "Elle[0000]dit[0000]aussi[0000]si[0000]le[0000]potentiel[0000]de[0000]ce{SAUT}",
     "max": 32
   },
   {
@@ -452,7 +452,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D28B2",
     "en": "will[0000]grow...{ATTENTE}",
-    "fr": "en[0000]un[0000]sens...{ATTENTE}",
+    "fr": "en[0000]somme...{ATTENTE}",
     "max": 11
   },
   {
@@ -548,7 +548,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D2D94",
     "en": "particularly[0000]in[0000]battle.{ATTENTE}",
-    "fr": "vous,[0000]surtout[0000]au[0000]combat.{ATTENTE}",
+    "fr": "vous[0000]surtout[0000]au[0000]combat.{ATTENTE}",
     "max": 21
   },
   {

@@ -558,7 +558,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2BFC14",
     "en": "{PAGE}>[0000][FF15][0000]receives[0000]damage!{ATTENTE}",
-    "fr": "{PAGE}>[0000][FF15][0000]subit[0000]des[0000]dégâts!{ATTENTE}",
+    "fr": "{PAGE}>[0000][FF15][0000]perd[0000]des[0000]PV!{ATTENTE}",
     "max": 16,
     "_occurrences": 4
   },
@@ -596,7 +596,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2BFEEC",
     "en": "{PAGE}>[0000][FF15][0000]receives[0000]heavy[0000]damage!{ATTENTE}",
-    "fr": "{PAGE}>[0000][FF15][0000]subit[0000]de[0000]lourds[0000]dégâts!{ATTENTE}",
+    "fr": "{PAGE}>[0000][FF15][0000]subit[0000]de[0000]gros[0000]dégâts!{ATTENTE}",
     "max": 21
   },
   {

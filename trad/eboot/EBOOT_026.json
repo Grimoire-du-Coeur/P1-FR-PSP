@@ -1,5 +1,71 @@
 [
   {
+    "id": "EBOOT.BIN:BE2:OFF_29C584",
+    "en": "It's beautiful...{ATTENTE}",
+    "fr": "C'est si beau...{ATTENTE}",
+    "max": 17
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29C5B8",
+    "en": "Damn, man...{ATTENTE}",
+    "fr": "Bon sang...{ATTENTE}",
+    "max": 12
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29C5E6",
+    "en": "Aaaaaaaah!{ATTENTE}",
+    "fr": "Aaaaaaaah!{ATTENTE}",
+    "max": 10
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29C612",
+    "en": "Rrrrwwaaaaa...! {PAUSE}[1000]Now, let us disappear{SAUT}",
+    "fr": "Rrrrwwaaaaa...! {PAUSE}[1000]Disparaissons{SAUT}",
+    "max": 37
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29C662",
+    "en": "togetherrrr!{ATTENTE}",
+    "fr": "ensemmmble!{ATTENTE}",
+    "max": 12
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29C692",
+    "en": "I am Kandori... {PAUSE}[1000]{PAUSE}[1000]God Kandori...{ATTENTE}",
+    "fr": "Je suis Kandori... {PAUSE}[1000]{PAUSE}[1000]Un dieu...{ATTENTE}",
+    "max": 30
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29C6EA",
+    "en": "Have his body and soul been dominated{SAUT}",
+    "fr": "Son corps et son âme sont dominés{SAUT}",
+    "max": 37
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29C736",
+    "en": "by the Persona!?{ATTENTE}",
+    "fr": "par la Persona!?{ATTENTE}",
+    "max": 16
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29C768",
+    "en": "Holy shit...{ATTENTE}",
+    "fr": "Putain...{ATTENTE}",
+    "max": 12
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29C790",
+    "en": "Wh-What the!?{ATTENTE}",
+    "fr": "Q-Quoi!?{ATTENTE}",
+    "max": 13
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29C7C2",
+    "en": "N-Nooooo!{ATTENTE}",
+    "fr": "N-Noooon!{ATTENTE}",
+    "max": 9
+  },
+  {
     "id": "EBOOT.BIN:BE2:OFF_29C7DA",
     "en": "Nyarlathotep's voice{SAUT}",
     "fr": "Voix de Nyarlathotep{SAUT}",
@@ -39,7 +105,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29C980",
     "en": "itself into me...!{ATTENTE}",
-    "fr": "en moi de force...!{ATTENTE}",
+    "fr": "en moi...!{ATTENTE}",
     "max": 18
   },
   {
@@ -105,7 +171,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29CCBC",
     "en": "Shut up!{ATTENTE}",
-    "fr": "La ferme!{ATTENTE}",
+    "fr": "Écrase!{ATTENTE}",
     "max": 8
   },
   {
@@ -129,7 +195,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29CDB2",
     "en": "Hah... You'd tell a god to condone{SAUT}",
-    "fr": "Hah... Demander à un dieu de tolérer{SAUT}",
+    "fr": "Hah... Un dieu devrait tolérer{SAUT}",
     "max": 34
   },
   {
@@ -153,13 +219,13 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29CF0C",
     "en": "If what Nanjo said is true...{ATTENTE}",
-    "fr": "Si ce que dit Nanjo est vrai...{ATTENTE}",
+    "fr": "Si Nanjo dit vrai...{ATTENTE}",
     "max": 29
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_29CF56",
     "en": "There's still time! {PAUSE}[1000]Stop this nonsense,{SAUT}",
-    "fr": "Il est encore temps! {PAUSE}[1000]Arrêtez ces folies,{SAUT}",
+    "fr": "Il est encore temps! {PAUSE}[1000]Cessez ces folies,{SAUT}",
     "max": 39
   },
   {
@@ -207,7 +273,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29D1C4",
     "en": "Y-You filth... {PAUSE}[1000]{PAUSE}[1000]Are you really sons{SAUT}",
-    "fr": "O-Ordures... {PAUSE}[1000]{PAUSE}[1000]Êtes-vous vraiment des{SAUT}",
+    "fr": "O-Ordures... {PAUSE}[1000]{PAUSE}[1000]Êtes-vous encore des{SAUT}",
     "max": 34
   },
   {
@@ -253,6 +319,13 @@
     "max": 41
   },
   {
+    "id": "EBOOT.BIN:BE2:OFF_29D402",
+    "en": " (*SPEAKER*)Harem Queen{SAUT}",
+    "fr": " (*SPEAKER*)Reine{SAUT}",
+    "max": 12,
+    "_occurrences": 2
+  },
+  {
     "id": "EBOOT.BIN:BE2:OFF_29D41E",
     "en": "N-No waaaaay...!{ATTENTE}",
     "fr": "P-Pas vraaai...!{ATTENTE}",
@@ -263,6 +336,13 @@
     "en": "Tchahahahaaaaa!{ATTENTE}",
     "fr": "Tchahahahaaaaa!{ATTENTE}",
     "max": 15
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29D482",
+    "en": "Harem Queen{SAUT}",
+    "fr": "Reine{SAUT}",
+    "max": 11,
+    "_occurrences": 3
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_29D49A",
@@ -279,7 +359,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29D530",
     "en": "Please, Chisato! Stop!{ATTENTE}",
-    "fr": "Pitié, Chisato! Arrête!{ATTENTE}",
+    "fr": "Stop, Chisato! Pitié!{ATTENTE}",
     "max": 22
   },
   {
@@ -291,19 +371,19 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29D5C0",
     "en": "I... {PAUSE}[1000]I'll have to fight you!{ATTENTE}",
-    "fr": "je... {PAUSE}[1000]je devrai te combattre!{ATTENTE}",
+    "fr": "je... {PAUSE}[1000]je vais te combattre!{ATTENTE}",
     "max": 28
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_29D61A",
     "en": "Tchahahahaha! {PAUSE}[1000]{PAUSE}[1000]My paintings are the best{SAUT}",
-    "fr": "Tchahahahaha! {PAUSE}[1000]{PAUSE}[1000]Mes tableaux sont les plus{SAUT}",
+    "fr": "Tchahahahaha! {PAUSE}[1000]{PAUSE}[1000]Mes tableaux sont{SAUT}",
     "max": 39
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_29D672",
     "en": "in the world!{ATTENTE}",
-    "fr": "beaux du monde!{ATTENTE}",
+    "fr": "sans égal!{ATTENTE}",
     "max": 13
   },
   {
@@ -328,7 +408,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29D72C",
     "en": "Shaddup!{ATTENTE}",
-    "fr": "La ferme!{ATTENTE}",
+    "fr": "Silence!{ATTENTE}",
     "max": 8
   },
   {
@@ -358,25 +438,25 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29D86C",
     "en": "That wasn't cute! {PAUSE}[1000]That wasn't cute {SAUT}",
-    "fr": "C'était pas mignon! {PAUSE}[1000]Pas mignon {SAUT}",
+    "fr": "C'était pas mignon! {PAUSE}[1000]Pas du tout {SAUT}",
     "max": 35
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_29D8B8",
     "en": "at ALL!{ATTENTE}",
-    "fr": "DU TOUT!{ATTENTE}",
+    "fr": "MIGNON!{ATTENTE}",
     "max": 7
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_29D8DA",
     "en": "What was that for!? {PAUSE}[1000]It's, like, not cute{SAUT}",
-    "fr": "Ça rime à quoi!? {PAUSE}[1000]C'est genre pas mignon{SAUT}",
+    "fr": "Ça rime à quoi!? {PAUSE}[1000]C'est genre pas du tout{SAUT}",
     "max": 40
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_29D930",
     "en": "at all!{ATTENTE}",
-    "fr": "du tout!{ATTENTE}",
+    "fr": "mignon!{ATTENTE}",
     "max": 7
   },
   {
@@ -388,13 +468,13 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29D9AA",
     "en": "Th-That was close!{ATTENTE}",
-    "fr": "C-C'était moins une!{ATTENTE}",
+    "fr": "C-C'était juste!{ATTENTE}",
     "max": 18
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_29D9E0",
     "en": "Awww... it's adorable!{ATTENTE}",
-    "fr": "Oooh... c'est adorable!{ATTENTE}",
+    "fr": "Ooh... c'est adorable!{ATTENTE}",
     "max": 22
   },
   {
@@ -412,7 +492,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29DAA2",
     "en": "pretty cute!{ATTENTE}",
-    "fr": "plutôt mignon!{ATTENTE}",
+    "fr": "très mignon!{ATTENTE}",
     "max": 12
   },
   {
@@ -454,7 +534,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29DC70",
     "en": "Damn kids! {PAUSE}[1000]You're not taking one step{SAUT}",
-    "fr": "Sales gosses! {PAUSE}[1000]Vous ne ferez pas un pas{SAUT}",
+    "fr": "Sales gosses! {PAUSE}[1000]Vous ferez pas un pas{SAUT}",
     "max": 37
   },
   {
@@ -496,7 +576,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29DE34",
     "en": "handle a few children, mm?{ATTENTE}",
-    "fr": "saurez gérer des enfants, hm?{ATTENTE}",
+    "fr": "gérerez ces enfants, hm?{ATTENTE}",
     "max": 26
   },
   {
@@ -514,7 +594,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29DF2E",
     "en": "you'd be Persona-users as well.{ATTENTE}",
-    "fr": "que vous auriez aussi une Persona.{ATTENTE}",
+    "fr": "que vous seriez aussi porteurs.{ATTENTE}",
     "max": 31
   },
   {
@@ -522,83 +602,5 @@
     "en": "Kandori!{ATTENTE}",
     "fr": "Kandori!{ATTENTE}",
     "max": 8
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29DFA4",
-    "en": "Mr. Kandori, please step back!{ATTENTE}",
-    "fr": "M. Kandori, restez en retrait!{ATTENTE}",
-    "max": 30
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29DFF4",
-    "en": "All right, don't let a single one of{SAUT}",
-    "fr": "Bien. Qu'aucun d'entre eux ne{SAUT}",
-    "max": 36
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29E03E",
-    "en": "them escape!{ATTENTE}",
-    "fr": "s'échappe!{ATTENTE}",
-    "max": 12
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29E06A",
-    "en": "Gah! Watch it! What were you gonna do{SAUT}",
-    "fr": "Gah! Attention! Et si ça m'avait{SAUT}",
-    "max": 37
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29E0B6",
-    "en": "if that hit me!? Murderers!{ATTENTE}",
-    "fr": "touché, hein!? Assassins!{ATTENTE}",
-    "max": 27
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29E0F2",
-    "en": "Left M.I.B.{SAUT}",
-    "fr": "M.I.B. gauche{SAUT}",
-    "max": 11
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29E10A",
-    "en": "Roger that.{ATTENTE}",
-    "fr": "Bien reçu.{ATTENTE}",
-    "max": 11
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29E126",
-    "en": "Right M.I.B.{SAUT}",
-    "fr": "M.I.B. droite{SAUT}",
-    "max": 12
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29E140",
-    "en": "We can't have the company's secrets{SAUT}",
-    "fr": "Les secrets de la société ne doivent{SAUT}",
-    "max": 35
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29E188",
-    "en": "leaking out. Dispose of them.{ATTENTE}",
-    "fr": "pas fuiter. Éliminez-les.{ATTENTE}",
-    "max": 29
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29E1D6",
-    "en": "Haha...ha...! You're all so cool!{SAUT}",
-    "fr": "Haha...ha...! Vous êtes trop cool!{SAUT}",
-    "max": 33
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29E21A",
-    "en": "It's reaaaally fascinating.{ATTENTE}",
-    "fr": "C'est vraiiiment fascinant.{ATTENTE}",
-    "max": 27
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_29E262",
-    "en": "So c'mon, let us go! Pretty please?{ATTENTE}",
-    "fr": "Allez, laissez-nous filer! Pitié?{ATTENTE}",
-    "max": 35
   }
 ]

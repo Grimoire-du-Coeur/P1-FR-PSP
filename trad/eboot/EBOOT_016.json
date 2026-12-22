@@ -68,7 +68,7 @@
   {
     "id": "EBOOT.BIN:LE_UI:OFF_2923CC",
     "en": "Exit: Leave the dungeon。",
-    "fr": "Sortie: quitte le donjon。",
+    "fr": "Sortie: hors du donjon。",
     "max": 24
   },
   {
@@ -194,7 +194,7 @@
   {
     "id": "EBOOT.BIN:LE_UI:OFF_2A20E4",
     "en": "(Toggles Persona summoning and",
-    "fr": "(Active l'invocation de Persona",
+    "fr": "(Active l'invocation Persona",
     "max": 30
   },
   {
@@ -266,13 +266,13 @@
   {
     "id": "EBOOT.BIN:LE_UI:OFF_2A4ABC",
     "en": "Persona and stand again to grasp the truth",
-    "fr": "Persona, relevez-vous, saisissez la vérité",
+    "fr": "Persona, relevez-vous et saisissez la",
     "max": 42
   },
   {
     "id": "EBOOT.BIN:LE_UI:OFF_2A4B34",
     "en": "of life!",
-    "fr": "de la vie!",
+    "fr": "vérité!",
     "max": 8
   },
   {
@@ -308,7 +308,7 @@
   {
     "id": "EBOOT.BIN:LE_UI:OFF_2D3D7C",
     "en": "Luck up",
-    "fr": "Chance +",
+    "fr": "Chance+",
     "max": 7
   },
   {
@@ -326,7 +326,7 @@
   {
     "id": "EBOOT.BIN:LE_UI:OFF_2D3E24",
     "en": "Speed up",
-    "fr": "Vitesse +",
+    "fr": "Vitesse+",
     "max": 8
   },
   {
@@ -537,7 +537,7 @@
   {
     "id": "EBOOT.BIN:LE_UI:OFF_2D83FC",
     "en": "Strange Phenomena",
-    "fr": "Phénomènes étranges",
+    "fr": "Étrange phénomène",
     "max": 17
   },
   {
@@ -561,7 +561,7 @@
   {
     "id": "EBOOT.BIN:LE_UI:OFF_2D84CC",
     "en": "Hospital Disappearance",
-    "fr": "Disparition à l'hôpital",
+    "fr": "Disparue à l'hôpital",
     "max": 22
   },
   {

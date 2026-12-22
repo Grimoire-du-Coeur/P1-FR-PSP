@@ -59,14 +59,14 @@
   {
     "id": "EBOOT.BIN:LE_UI:OFF_1E4B8C",
     "en": "Assume another Persona",
-    "fr": "Endosser un autre Persona",
+    "fr": "Changer de Persona",
     "max": 22,
     "_occurrences": 2
   },
   {
     "id": "EBOOT.BIN:LE_UI:OFF_1E4BC4",
     "en": "Use an item",
-    "fr": "User un objet",
+    "fr": "Vos objets",
     "max": 11,
     "_occurrences": 2
   },
@@ -80,7 +80,7 @@
   {
     "id": "EBOOT.BIN:LE_UI:OFF_1E4C34",
     "en": "Contact which demon?",
-    "fr": "Contacter quel démon?",
+    "fr": "Parler à quel démon?",
     "max": 20
   },
   {
@@ -98,7 +98,7 @@
   {
     "id": "EBOOT.BIN:LE_UI:OFF_1E4CB8",
     "en": "Demons' details",
-    "fr": "Détail des démons",
+    "fr": "Détail démons",
     "max": 15
   },
   {
@@ -158,13 +158,13 @@
   {
     "id": "EBOOT.BIN:LE_UI:OFF_1E4F44",
     "en": "Auto-Act",
-    "fr": "Agir auto",
+    "fr": "Auto",
     "max": 8
   },
   {
     "id": "EBOOT.BIN:LE_UI:OFF_1E4F5C",
     "en": "Set Actions",
-    "fr": "Régler actes",
+    "fr": "Consignes",
     "max": 11
   },
   {
@@ -218,7 +218,7 @@
   {
     "id": "EBOOT.BIN:LE_UI:OFF_1E537C",
     "en": "Formation edits will be lost. Proceed?",
-    "fr": "Les changements seront perdus. Continuer?",
+    "fr": "Changements perdus. Continuer?",
     "max": 38
   },
   {
@@ -368,37 +368,37 @@
   {
     "id": "EBOOT.BIN:LE_UI:OFF_263F84",
     "en": "Retry loading system data?",
-    "fr": "Relire les données système?",
+    "fr": "Retenter la lecture?",
     "max": 26
   },
   {
     "id": "EBOOT.BIN:LE_UI:OFF_263FBC",
     "en": "Retry saving suspend data?",
-    "fr": "Sauver à nouveau la rapide?",
+    "fr": "Retenter la sauvegarde?",
     "max": 26
   },
   {
     "id": "EBOOT.BIN:LE_UI:OFF_263FF4",
     "en": "Retry saving game data?",
-    "fr": "Sauver à nouveau la partie?",
+    "fr": "Retenter la sauvegarde?",
     "max": 23
   },
   {
     "id": "EBOOT.BIN:LE_UI:OFF_264024",
     "en": "Retry saving system data?",
-    "fr": "Sauver à nouveau le système?",
+    "fr": "Retenter la sauvegarde?",
     "max": 25
   },
   {
     "id": "EBOOT.BIN:LE_UI:OFF_264058",
     "en": "Delete save data?",
-    "fr": "Effacer la partie?",
+    "fr": "Effacer données?",
     "max": 17
   },
   {
     "id": "EBOOT.BIN:LE_UI:OFF_26407C",
     "en": "Cancel save?",
-    "fr": "Ne pas sauver?",
+    "fr": "Sans sauver?",
     "max": 12
   },
   {
@@ -440,13 +440,13 @@
   {
     "id": "EBOOT.BIN:LE_UI:OFF_1A4580",
     "en": "Are you sure?",
-    "fr": "Vous êtes sûr?",
+    "fr": "Confirmer?",
     "max": 13
   },
   {
     "id": "EBOOT.BIN:LE_UI:OFF_1A459C",
     "en": "Items on hand",
-    "fr": "Objets en main",
+    "fr": "Vos objets",
     "max": 13
   },
   {
@@ -458,7 +458,7 @@
   {
     "id": "EBOOT.BIN:LE_UI:OFF_1A45EC",
     "en": "Cards on hand",
-    "fr": "Cartes en main",
+    "fr": "Vos cartes",
     "max": 13
   },
   {
@@ -500,7 +500,7 @@
   {
     "id": "EBOOT.BIN:LE_UI:OFF_1A62C0",
     "en": "A guide to the map icons.",
-    "fr": "Guide des icônes de carte.",
+    "fr": "Les icônes de la carte.",
     "max": 25
   },
   {
@@ -530,7 +530,7 @@
   {
     "id": "EBOOT.BIN:LE_UI:OFF_250E50",
     "en": "What would you like to hear about?",
-    "fr": "De quoi voulez-vous entendre parler?",
+    "fr": "De quoi voulez-vous que je parle?",
     "max": 34
   },
   {

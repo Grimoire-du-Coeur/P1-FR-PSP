@@ -1,14 +1,32 @@
 [
   {
+    "id": "EBOOT.BIN:BE2:OFF_1EE66C",
+    "en": "  (*SCENE_SEP*)   (*HIDE_MSG*) (*WAIT_INPUT*) [1800] (*SHOW_MSG*) (*SCENE_INIT*)   You can't get it from that side.{ATTENTE}",
+    "fr": "  (*SCENE_SEP*)   (*HIDE_MSG*) (*WAIT_INPUT*) [1800] (*SHOW_MSG*) (*SCENE_INIT*)   Inaccessible de ce côté.{ATTENTE}",
+    "max": 44
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_1EE6D6",
+    "en": " [1800]                                                                                                                                                                                                               (*HIDE_MSG*) (*WAIT_INPUT*) [1800] (*SHOW_MSG*) (*SCENE_INIT*)   There's nothing inside.{ATTENTE}",
+    "fr": " [1800]                                                                                                                                                                                                               (*HIDE_MSG*) (*WAIT_INPUT*) [1800] (*SHOW_MSG*) (*SCENE_INIT*)   Il n'y a rien dedans.{ATTENTE}",
+    "max": 238
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_1EE8C4",
+    "en": " [1800]                                                                                                                                                                                                                        (*HIDE_MSG*) (*WAIT_INPUT*) [1800] (*SHOW_MSG*) (*SCENE_INIT*)   > There seems to be nothing here.{ATTENTE}",
+    "fr": " [1800]                                                                                                                                                                                                                        (*HIDE_MSG*) (*WAIT_INPUT*) [1800] (*SHOW_MSG*) (*SCENE_INIT*)   > Il ne semble rien y avoir ici.{ATTENTE}",
+    "max": 257
+  },
+  {
     "id": "EBOOT.BIN:BE2:OFF_2527AC",
     "en": "Casino coins(*TERMINATOR*)",
-    "fr": "Jetons de casino(*TERMINATOR*)",
+    "fr": "Jetons(*TERMINATOR*)",
     "max": 12
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2527C6",
     "en": " Casino coins(*TERMINATOR*)",
-    "fr": "Jetons de casino(*TERMINATOR*)",
+    "fr": "Jetons(*TERMINATOR*)",
     "max": 13
   },
   {
@@ -33,7 +51,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2642E2",
     "en": " System data loaded.(*TERMINATOR*)",
-    "fr": "Données système chargées.(*TERMINATOR*)",
+    "fr": "Système chargé.(*TERMINATOR*)",
     "max": 20
   },
   {
@@ -188,6 +206,18 @@
     "max": 11
   },
   {
+    "id": "EBOOT.BIN:BE2:OFF_275562",
+    "en": " [A708] [7805] Harem Queen(*TERMINATOR*)",
+    "fr": " [A708] [7805] Reine(*TERMINATOR*)",
+    "max": 14
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2755BA",
+    "en": " [A708] [3408] Harem Queen(*TERMINATOR*)",
+    "fr": " [A708] [3408] Reine(*TERMINATOR*)",
+    "max": 14
+  },
+  {
     "id": "EBOOT.BIN:BE2:OFF_276114",
     "en": "  [50C3] Mr. Bear(*TERMINATOR*)",
     "fr": "  [50C3] M. Ours(*TERMINATOR*)",
@@ -215,20 +245,20 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2774B8",
     "en": "Wards off weak foes(*TERMINATOR*)",
-    "fr": "Éloigne les ennemis faibles(*TERMINATOR*)",
+    "fr": "Chasse les faibles(*TERMINATOR*)",
     "max": 19,
     "_occurrences": 2
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2774E0",
     "en": "Proof you conquered Devil's Peak(*TERMINATOR*)",
-    "fr": "Preuve de la conquête du Pic du Diable(*TERMINATOR*)",
+    "fr": "Preuve: Pic du Diable conquis(*TERMINATOR*)",
     "max": 32
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_277522",
     "en": " Proof you conquered the Mikage Ruins(*TERMINATOR*)",
-    "fr": "Preuve de la conquête des Ruines Mikage(*TERMINATOR*)",
+    "fr": "Preuve: Ruines Mikage conquises(*TERMINATOR*)",
     "max": 37
   },
   {
@@ -246,13 +276,13 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2775DC",
     "en": "The \"awakened\" Maki's compact(*TERMINATOR*)",
-    "fr": "Poudrier de la Maki \"éveillée\"(*TERMINATOR*)",
+    "fr": "Poudrier de Maki \"éveillée\"(*TERMINATOR*)",
     "max": 29
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_277618",
     "en": "The \"ideal\" Maki's compact(*TERMINATOR*)",
-    "fr": "Poudrier de la Maki \"idéale\"(*TERMINATOR*)",
+    "fr": "Poudrier de Maki \"idéale\"(*TERMINATOR*)",
     "max": 26
   },
   {
@@ -270,7 +300,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2776C8",
     "en": "The mysterious girl's compact(*TERMINATOR*)",
-    "fr": "Poudrier de la fille mystérieuse(*TERMINATOR*)",
+    "fr": "Poudrier: fille mystérieuse(*TERMINATOR*)",
     "max": 29
   },
   {
@@ -288,13 +318,13 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_277784",
     "en": "Opens the police cells(*TERMINATOR*)",
-    "fr": "Ouvre les cellules du poste(*TERMINATOR*)",
+    "fr": "Ouvre les cellules(*TERMINATOR*)",
     "max": 22
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2777B2",
     "en": " Maki's compact(*TERMINATOR*)",
-    "fr": "Poudrier de Maki(*TERMINATOR*)",
+    "fr": "Poudrier (Maki)(*TERMINATOR*)",
     "max": 15
   },
   {
@@ -330,7 +360,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_27790E",
     "en": " The food of the gods(*TERMINATOR*)",
-    "fr": "La nourriture des dieux(*TERMINATOR*)",
+    "fr": "Nourriture des dieux(*TERMINATOR*)",
     "max": 21
   },
   {
@@ -348,25 +378,25 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2779CA",
     "en": " The drama club's Snow Queen mask(*TERMINATOR*)",
-    "fr": "Masque de la Reine des Neiges du club(*TERMINATOR*)",
+    "fr": "Masque de la Reine des Neiges(*TERMINATOR*)",
     "max": 33
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_277A0E",
     "en": " Some aqqIe pie Ayase baked(*TERMINATOR*)",
-    "fr": "Tarte aux pommes faite par Ayase(*TERMINATOR*)",
+    "fr": "Tarte aux pommes d'Ayase(*TERMINATOR*)",
     "max": 27
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_277A46",
     "en": " Some appIe pie Ayase baked(*TERMINATOR*)",
-    "fr": "Tarte aux pommes faite par Ayase(*TERMINATOR*)",
+    "fr": "Tarte aux pommes d'Ayase(*TERMINATOR*)",
     "max": 27
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_277A7E",
     "en": " Some apple pie Ayase baked(*TERMINATOR*)",
-    "fr": "Tarte aux pommes faite par Ayase(*TERMINATOR*)",
+    "fr": "Tarte aux pommes d'Ayase(*TERMINATOR*)",
     "max": 27
   },
   {
@@ -573,35 +603,5 @@
     "en": " Medium Wind damage (all foes)(*TERMINATOR*)",
     "fr": " Vent moyen (ts enn.)(*TERMINATOR*)",
     "max": 30
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2784E4",
-    "en": "Light Wind damage (all foes)(*TERMINATOR*)",
-    "fr": "Vent léger (ts enn.)(*TERMINATOR*)",
-    "max": 28
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_27851E",
-    "en": " Heavy Wind damage (area)(*TERMINATOR*)",
-    "fr": " Vent lourd (zone)(*TERMINATOR*)",
-    "max": 25
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_278552",
-    "en": " Heavy Ice damage+Freeze (all foes)(*TERMINATOR*)",
-    "fr": " Gel lourd+Gelé (ts enn.)(*TERMINATOR*)",
-    "max": 35
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_27859A",
-    "en": " Medium Ice damage+Freeze (all foes)(*TERMINATOR*)",
-    "fr": " Gel moyen+Gelé (ts enn.)(*TERMINATOR*)",
-    "max": 36
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_2785E4",
-    "en": "Light Ice damage+Freeze (all foes)(*TERMINATOR*)",
-    "fr": "Gel léger+Gelé (ts enn.)(*TERMINATOR*)",
-    "max": 34
   }
 ]

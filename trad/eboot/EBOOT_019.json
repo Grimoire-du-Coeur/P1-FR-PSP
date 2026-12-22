@@ -1,5 +1,35 @@
 [
   {
+    "id": "EBOOT.BIN:BE2:OFF_2784E4",
+    "en": "Light Wind damage (all foes)(*TERMINATOR*)",
+    "fr": "Vent léger (ts enn.)(*TERMINATOR*)",
+    "max": 28
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_27851E",
+    "en": " Heavy Wind damage (area)(*TERMINATOR*)",
+    "fr": " Vent lourd (zone)(*TERMINATOR*)",
+    "max": 25
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_278552",
+    "en": " Heavy Ice damage+Freeze (all foes)(*TERMINATOR*)",
+    "fr": " Gel lourd+Gelé (ts enn.)(*TERMINATOR*)",
+    "max": 35
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_27859A",
+    "en": " Medium Ice damage+Freeze (all foes)(*TERMINATOR*)",
+    "fr": " Gel moyen+Gelé (ts enn.)(*TERMINATOR*)",
+    "max": 36
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2785E4",
+    "en": "Light Ice damage+Freeze (all foes)(*TERMINATOR*)",
+    "fr": "Gel léger+Gelé (ts enn.)(*TERMINATOR*)",
+    "max": 34
+  },
+  {
     "id": "EBOOT.BIN:BE2:OFF_27862A",
     "en": " Heavy Ice damage+Freeze (area)(*TERMINATOR*)",
     "fr": " Gel lourd+Gelé (zone)(*TERMINATOR*)",
@@ -44,13 +74,13 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2787C8",
     "en": "Blows all foes backwards(*TERMINATOR*)",
-    "fr": "Repousse tous les ennemis(*TERMINATOR*)",
+    "fr": "Repousse les ennemis(*TERMINATOR*)",
     "max": 24
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2787FA",
     "en": " Sucks in all foes(*TERMINATOR*)",
-    "fr": "Aspire tous les ennemis(*TERMINATOR*)",
+    "fr": "Aspire les ennemis(*TERMINATOR*)",
     "max": 18
   },
   {
@@ -146,7 +176,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_278B78",
     "en": "Shows a map of the area(*TERMINATOR*)",
-    "fr": "Montre la carte des lieux(*TERMINATOR*)",
+    "fr": "Montre la carte du lieu(*TERMINATOR*)",
     "max": 23
   },
   {
@@ -176,7 +206,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_278CC4",
     "en": "Cures ailments (1 ally)(*TERMINATOR*)",
-    "fr": "Soigne les maux (1 allié)(*TERMINATOR*)",
+    "fr": "Soigne maux (1 allié)(*TERMINATOR*)",
     "max": 23
   },
   {
@@ -254,13 +284,13 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_27938A",
     "en": " Split into two(*TERMINATOR*)",
-    "fr": "Se divise en deux(*TERMINATOR*)",
+    "fr": "Se dédouble(*TERMINATOR*)",
     "max": 15
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2793AA",
     "en": " Instant kill; user dies (1 foe)(*TERMINATOR*)",
-    "fr": "Tue net; l'utilisateur meurt (1 enn.)(*TERMINATOR*)",
+    "fr": "Tue net, puis meurt (1 enn.)(*TERMINATOR*)",
     "max": 32
   },
   {
@@ -272,7 +302,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_279436",
     "en": " Special Phys damage; user dies (area)(*TERMINATOR*)",
-    "fr": "Phys spécial; l'utilisateur meurt (zone)(*TERMINATOR*)",
+    "fr": "Phys spécial, puis meurt (zone)(*TERMINATOR*)",
     "max": 38
   },
   {
@@ -284,7 +314,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2794DA",
     "en": " Random damage (area)(*TERMINATOR*)",
-    "fr": "Dégâts aléatoires (zone)(*TERMINATOR*)",
+    "fr": "Dégâts variés (zone)(*TERMINATOR*)",
     "max": 21
   },
   {
@@ -575,38 +605,5 @@
     "en": " Light Rush damage (1 foe)(*TERMINATOR*)",
     "fr": " Ruée léger (1 enn.)(*TERMINATOR*)",
     "max": 26
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_27A1FC",
-    "en": "Prevents escape from battle, 3 turns(*TERMINATOR*)",
-    "fr": "Empêche la fuite, 3 tours(*TERMINATOR*)",
-    "max": 36
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_27A246",
-    "en": " Summons multiple demons(*TERMINATOR*)",
-    "fr": "Invoque plusieurs démons(*TERMINATOR*)",
-    "max": 24
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_27A278",
-    "en": "Heavy Miracle damage (area)(*TERMINATOR*)",
-    "fr": "Miracle lourd (zone)(*TERMINATOR*)",
-    "max": 27,
-    "_occurrences": 2
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_27A2E8",
-    "en": "Heavy Curse damage (area)(*TERMINATOR*)",
-    "fr": "Curse lourd (zone)(*TERMINATOR*)",
-    "max": 25,
-    "_occurrences": 2
-  },
-  {
-    "id": "EBOOT.BIN:BE2:OFF_27A350",
-    "en": "Medium Elec damage+Shock (area)(*TERMINATOR*)",
-    "fr": "Élec moyen+Choc (zone)(*TERMINATOR*)",
-    "max": 31,
-    "_occurrences": 2
   }
 ]
