@@ -5,12 +5,12 @@
 ```text
 Relecture      █░░░░░░░░░░░░░░░░░░░░░░░    4 %       10 / 284 scripts relus
 Dialogues      ████████████████████████  100 %    8 560 / 8 572 textes
-EBOOT          ████████████████████████  100 %    2 973 / 2 973 textes
+EBOOT          ████████████████████████  100 %    2 984 / 2 984 textes
 Donjons        ████████████████████████  100 %      130 / 130 textes
 Négociations   ████████████████████████  100 %   12 487 / 12 487 textes
 Noms           ████████████████████████  100 %      439 / 439 textes
 
-Total          ████████████████████████  100 %   24 589 / 24 601 textes
+Total          ████████████████████████  100 %   24 600 / 24 612 textes
 ```
 
 La **relecture** se compte en scripts, pas en textes : on relit un fichier d'un bout à l'autre ou pas du tout. Un script compte pour relu quand son issue `Relecture : …` est **fermée**, c'est-à-dire quand ses retours ont été traités. Le plus simple pour relire est [l'outil de relecture](https://grimoire-du-coeur.github.io/p1-relecture/) : rien à installer, il montre ce qui est déjà pris et mène au prochain script que personne n'a lu.
@@ -63,7 +63,7 @@ Ces lignes dépassent la place que l'anglais occupe dans l'exécutable. Le moteu
 
 - [`EBOOT_001.json`](trad/eboot/EBOOT_001.json) — 5 lignes
 - [`EBOOT_002.json`](trad/eboot/EBOOT_002.json) — 2 lignes
-- [`EBOOT_003.json`](trad/eboot/EBOOT_003.json) — 8 lignes
+- [`EBOOT_003.json`](trad/eboot/EBOOT_003.json) — 7 lignes
 - [`EBOOT_010.json`](trad/eboot/EBOOT_010.json) — 7 lignes
 - [`EBOOT_011.json`](trad/eboot/EBOOT_011.json) — 5 lignes
 - [`EBOOT_012.json`](trad/eboot/EBOOT_012.json) — 14 lignes
@@ -74,8 +74,8 @@ Ces lignes dépassent la place que l'anglais occupe dans l'exécutable. Le moteu
 - [`EBOOT_021.json`](trad/eboot/EBOOT_021.json) — 25 lignes
 - [`EBOOT_022.json`](trad/eboot/EBOOT_022.json) — 2 lignes
 - [`EBOOT_025.json`](trad/eboot/EBOOT_025.json) — 1 ligne
-- [`EBOOT_030.json`](trad/eboot/EBOOT_030.json) — 14 lignes
-- [`EBOOT_032.json`](trad/eboot/EBOOT_032.json) — 2 lignes
+- [`EBOOT_030.json`](trad/eboot/EBOOT_030.json) — 7 lignes
+- [`EBOOT_032.json`](trad/eboot/EBOOT_032.json) — 5 lignes
 
 ## Dialogues
 
@@ -196,7 +196,7 @@ Prends un fichier **libre**, dis-le en ouvrant ta proposition, et il passera en 
 |---|---:|---:|---:|---|
 | [`EBOOT_001.json`](trad/eboot/EBOOT_001.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 5 à vérifier · relu (#136) |
 | [`EBOOT_002.json`](trad/eboot/EBOOT_002.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 2 à vérifier · relu (#137) |
-| [`EBOOT_003.json`](trad/eboot/EBOOT_003.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 8 à vérifier · relu (#138) |
+| [`EBOOT_003.json`](trad/eboot/EBOOT_003.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 7 à vérifier · relu (#138) |
 | [`EBOOT_004.json`](trad/eboot/EBOOT_004.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
 | [`EBOOT_005.json`](trad/eboot/EBOOT_005.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
 | [`EBOOT_006.json`](trad/eboot/EBOOT_006.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
@@ -223,9 +223,9 @@ Prends un fichier **libre**, dis-le en ouvrant ta proposition, et il passera en 
 | [`EBOOT_027.json`](trad/eboot/EBOOT_027.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
 | [`EBOOT_028.json`](trad/eboot/EBOOT_028.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
 | [`EBOOT_029.json`](trad/eboot/EBOOT_029.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
-| [`EBOOT_030.json`](trad/eboot/EBOOT_030.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 14 à vérifier |
+| [`EBOOT_030.json`](trad/eboot/EBOOT_030.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 7 à vérifier |
 | [`EBOOT_031.json`](trad/eboot/EBOOT_031.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
-| [`EBOOT_032.json`](trad/eboot/EBOOT_032.json) | 55 | 55 | 100 % | terminé par @CodeByHaamza · 2 à vérifier |
+| [`EBOOT_032.json`](trad/eboot/EBOOT_032.json) | 66 | 66 | 100 % | terminé par @CodeByHaamza · 5 à vérifier |
 
 ## Donjons
 
