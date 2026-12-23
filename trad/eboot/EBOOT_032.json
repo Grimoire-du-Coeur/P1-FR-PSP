@@ -342,5 +342,79 @@
     "en": "Clerk{SAUT}",
     "fr": "Vendeur{SAUT}",
     "max": 5
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_290098",
+    "en": "                  Tartarus{FERME}",
+    "fr": "                  Tartare{FERME}",
+    "max": 26,
+    "_occurrences": 6
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29049E",
+    "en": "               Dream World{FERME}",
+    "fr": "               Monde des Rêves{FERME}",
+    "max": 26
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_29119A",
+    "en": "                 Lost Forest{FERME}",
+    "fr": "                 Forêt perdue{FERME}",
+    "max": 28,
+    "_occurrences": 2
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2914DA",
+    "en": "                 Black Market{FERME}",
+    "fr": "                 Marché noir{FERME}",
+    "max": 29
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_291F18",
+    "en": "                  Mikage Sun Mall{FERME}",
+    "fr": "                  Sun Mall Mikage{FERME}",
+    "max": 33,
+    "_occurrences": 2
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2921A2",
+    "en": "             Joy Street{FERME}",
+    "fr": "             Rue Joy{FERME}",
+    "max": 23
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2B4E60",
+    "en": "          Ice Castle{FERME}",
+    "fr": "          Château de Glace{FERME}",
+    "max": 20,
+    "_occurrences": 2
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2B593A",
+    "en": "             Hypnos Tower{FERME}",
+    "fr": "             Tour Hypnos{FERME}",
+    "max": 25,
+    "_occurrences": 2
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2B5C3A",
+    "en": "             Nemesis Tower{FERME}",
+    "fr": "             Tour Némésis{FERME}",
+    "max": 26,
+    "_occurrences": 4
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2B6026",
+    "en": "               Thanatos Tower{FERME}",
+    "fr": "               Tour Thanatos{FERME}",
+    "max": 29,
+    "_occurrences": 2
+  },
+  {
+    "id": "EBOOT.BIN:BE2:OFF_2B6AE2",
+    "en": "         Mikage Police Station{FERME}",
+    "fr": "         Police Mikage{FERME}",
+    "max": 30,
+    "_occurrences": 2
   }
 ]

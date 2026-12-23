@@ -69,6 +69,10 @@
 #      redirige vers un code cave : ça marche, c'est prouvé en jeu, mais c'est
 #      plus fragile que de tenir dans la place d'origine. Les dialogues n'ont
 #      pas de `max`, ce contrôle ne s'y déclenche donc jamais.
+#  10bis. CASE   — dans l'EBOOT, le jeu garde un pointeur par réponse d'une
+#      liste (*RESPONSE*), et chacun vise la première lettre de l'anglais. Une
+#      réponse trop longue pousserait la suivante : « olé, non. » au lieu de
+#      « Désolé, non. » (vu le 23/12/2026).
 #  11. EFFACEMENT — avec `--base <ref>`, une traduction présente dans la version
 #      de référence et vide dans celle-ci. Ce n'est jamais voulu : c'est une
 #      proposition partie d'une copie périmée du fichier (fork pas synchronisé),
@@ -515,6 +519,36 @@ module CheckTrad
     end
   end
 
+  REPONSE = '(*RESPONSE*)'
+  VIDE_TETE = /\A(?: |\[0000\])*/
+
+  # Un jeton ou un code occupe une case, comme une lettre.
+  def cases(texte)
+    texte.gsub(/\{[A-Z]+\}|\(\*[^*]*\*\)|\[[0-9A-Fa-f]{4}\]/, '#').length
+  end
+
+  # Les réponses qui poussent la suivante hors de la case visée par le jeu.
+  def reponses_trop_longues(entree)
+    en = entree['en'].to_s.split(REPONSE, -1)
+    fr = entree['fr'].to_s.split(REPONSE, -1)
+    return [] if en.length < 3
+    return ["#{fr.length - 1} réponses au lieu de #{en.length - 1}"] unless en.length == fr.length
+
+    position = 0
+    debuts = en.map do |seg|
+      debut = position + cases(seg[VIDE_TETE])
+      position += cases(seg) + 1
+      debut
+    end
+    (0...en.length - 1).filter_map do |i|
+      place = debuts[i + 1] - debuts[i] - 1
+      texte = fr[i].sub(VIDE_TETE, '').rstrip
+      next if cases(texte) <= place
+
+      "« #{texte} » : #{cases(texte)} caractères pour une case de #{place}"
+    end
+  end
+
   def verifier(chemin, tabla, glyphes, canari = nil, termes = [], reference = nil)
     entrees = JSON.parse(File.read(chemin, encoding: 'UTF-8'))
     # La métrique et la borne de la zone, une fois pour tout le fichier. Sans
@@ -617,8 +651,11 @@ module CheckTrad
           # Slot fixe : pas de code cave possible, le build refuserait.
           soucis << "#{id} [SLOT] #{n} caractères pour un slot de #{e['max']} — à raccourcir, le jeu n'a pas la place"
         elsif n > e['max']
-          avertis << "#{id} [BUDGET] #{n} caractères pour un maximum de #{e['max']} — passe par un code cave, à vérifier en jeu"
+          avertis << "#{id} [BUDGET] #{n} caractères pour un maximum de #{e['max']} — le build cherche la place après, et laisse l'anglais s'il n'y en a pas"
         end
+      end
+      if id.start_with?('EBOOT.BIN:BE')
+        soucis.concat(reponses_trop_longues(e).map { |m| "#{id} [CASE] #{m}" })
       end
 
       # LARGEUR, en PIXELS. La borne de la zone est la ligne anglaise affichée

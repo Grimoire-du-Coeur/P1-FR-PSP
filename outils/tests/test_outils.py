@@ -129,6 +129,10 @@ class CheckTrad(Verdict):
     def test_largeur(self):
         self.verdict(self.check(CAS / "check_trad" / "largeur" / "dialogues" / "CAS.json"), 1, "[LARGEUR]")
 
+    def test_case(self):
+        # « Non. » pousserait « Oui. » d'une case : le jeu lirait « ui. ».
+        self.verdict(self.check(CAS / "check_trad" / "case" / "eboot" / "CAS.json"), 1, "[CASE]")
+
     def test_json_casse(self):
         with tempfile.TemporaryDirectory() as tmp:
             fichier = Path(tmp) / "dialogues" / "CAS.json"

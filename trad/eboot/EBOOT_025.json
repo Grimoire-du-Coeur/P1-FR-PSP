@@ -56,7 +56,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29B15E",
     "en": " Ambushed from behind!{ATTENTE}",
-    "fr": "Embuscade dans le dos!{ATTENTE}",
+    "fr": "Surpris par derrière!{ATTENTE}",
     "max": 22
   },
   {
@@ -254,7 +254,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29B726",
     "en": " A character cannot move{ATTENTE}",
-    "fr": "Un personnage est bloqué{ATTENTE}",
+    "fr": "Personnage immobile{ATTENTE}",
     "max": 24
   },
   {
@@ -284,7 +284,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29B826",
     "en": " No event battles{ATTENTE}",
-    "fr": "Combats fixes off{ATTENTE}",
+    "fr": "Sans combat fixe{ATTENTE}",
     "max": 17
   },
   {

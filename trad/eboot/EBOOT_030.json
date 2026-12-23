@@ -444,7 +444,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2ACA16",
     "en": " Scold{FERME}",
-    "fr": "Gronder{FERME}",
+    "fr": "Râler{FERME}",
     "max": 6
   },
   {
@@ -457,7 +457,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2ACA36",
     "en": " Bully{FERME}",
-    "fr": "Brimer{FERME}",
+    "fr": "Vexer{FERME}",
     "max": 6
   },
   {
@@ -475,7 +475,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2ACA6E",
     "en": " Abuse{FERME}",
-    "fr": "Insulter{FERME}",
+    "fr": "Jurer{FERME}",
     "max": 6
   },
   {
@@ -493,7 +493,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2ACA9A",
     "en": " Sing{FERME}",
-    "fr": "Chanter{FERME}",
+    "fr": "Chant{FERME}",
     "max": 5
   },
   {
@@ -505,7 +505,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2ACAB8",
     "en": "Brag{FERME}",
-    "fr": "Se vanter{FERME}",
+    "fr": "Frime{FERME}",
     "max": 4
   },
   {
@@ -517,13 +517,13 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2ACAD0",
     "en": "Taunt{FERME}",
-    "fr": "Railler{FERME}",
+    "fr": "Huer{FERME}",
     "max": 5
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2ACADC",
     "en": "Dance{FERME}",
-    "fr": "Danser{FERME}",
+    "fr": "Danse{FERME}",
     "max": 5
   },
   {
@@ -547,13 +547,13 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2ACB44",
     "en": "Chat{FERME}",
-    "fr": "Discuter{FERME}",
+    "fr": "Jaser{FERME}",
     "max": 4
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2ACB4E",
     "en": " Joke{FERME}",
-    "fr": "Blaguer{FERME}",
+    "fr": "Gag{FERME}",
     "max": 5
   },
   {
@@ -589,7 +589,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2ACBA0",
     "en": "Sing{FERME}",
-    "fr": "Chanter{FERME}",
+    "fr": "Chant{FERME}",
     "max": 4
   },
   {
@@ -601,7 +601,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2ACBBA",
     "en": " Taunt{FERME}",
-    "fr": "Railler{FERME}",
+    "fr": "Huer{FERME}",
     "max": 6
   }
 ]
