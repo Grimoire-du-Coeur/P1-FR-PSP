@@ -50,19 +50,19 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2ACCD0",
     "en": "No(*RESPONSE*) Yes(*RESPONSE*)Ignore(*RESPONSE*) Answer(*RESPONSE*) ......(*RESPONSE*) Wait a minute!(*RESPONSE*) ",
-    "fr": "Non(*RESPONSE*) Oui(*RESPONSE*)Ignorer(*RESPONSE*) Répondre(*RESPONSE*)......(*RESPONSE*)Une minute!(*RESPONSE*) ",
+    "fr": "Non(*RESPONSE*) Oui(*RESPONSE*)Ignorer(*RESPONSE*) Parler(*RESPONSE*)......(*RESPONSE*)Une minute!(*RESPONSE*) ",
     "max": 42
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2ACDC0",
     "en": "Think again.(*RESPONSE*) Alright.(*RESPONSE*) I can't give you any.(*RESPONSE*)It's yours.(*RESPONSE*)No way.(*RESPONSE*)Oh, all right.(*RESPONSE*) Get your own.(*RESPONSE*)Here, take it.(*RESPONSE*) Nope! Nuh-uh!(*RESPONSE*)Fiiiine...(*RESPONSE*) No way! Get lost!(*RESPONSE*)Here y'go!(*RESPONSE*) No.(*RESPONSE*)Yes.(*RESPONSE*) I'm afraid not.(*RESPONSE*)Here you are.(*RESPONSE*)Screw that!(*RESPONSE*)Oh well, sure.(*RESPONSE*) You don't get any.(*RESPONSE*) Take it!(*RESPONSE*) Out of the question.(*RESPONSE*) Very well.(*RESPONSE*) It's not for you.(*RESPONSE*)Very well, take it.(*RESPONSE*)No. Way.(*RESPONSE*) Okay.(*RESPONSE*)Eh, never mind.(*RESPONSE*)Take it, you thief!(*RESPONSE*)No!(*RESPONSE*)Okay!(*RESPONSE*)You can't have any!(*RESPONSE*)Sure, here you go.(*RESPONSE*) Don't give(*RESPONSE*) Give(*RESPONSE*) ",
-    "fr": "Repense-y.(*RESPONSE*) D'accord.(*RESPONSE*) Je peux rien donner.(*RESPONSE*)C'est à toi.(*RESPONSE*)Jamais.(*RESPONSE*)Bon, d'accord.(*RESPONSE*) Trouve le tien.(*RESPONSE*)Tiens, prends.(*RESPONSE*) Non! Nan-nan!(*RESPONSE*)Booon...(*RESPONSE*) Jamais! Dégage!(*RESPONSE*)Et voilà!(*RESPONSE*) Non.(*RESPONSE*)Oui.(*RESPONSE*) Désolé, non.(*RESPONSE*)Tiens, voilà.(*RESPONSE*)Tu rêves!(*RESPONSE*)Bon, allez.(*RESPONSE*) Tu n'auras rien.(*RESPONSE*) Prends!(*RESPONSE*) Hors de question.(*RESPONSE*) Très bien.(*RESPONSE*) Pas pour toi.(*RESPONSE*)Très bien, prends.(*RESPONSE*)Ja. Mais.(*RESPONSE*) Entendu.(*RESPONSE*)Bah, laisse.(*RESPONSE*)Prends, voleur!(*RESPONSE*)Non!(*RESPONSE*)Oui!(*RESPONSE*)Tu n'auras rien!(*RESPONSE*)Tiens, voilà.(*RESPONSE*) Refuser(*RESPONSE*) Donner(*RESPONSE*) ",
+    "fr": "Repense-y.(*RESPONSE*) D'accord.(*RESPONSE*) Je peux rien donner.(*RESPONSE*)Prends-le.(*RESPONSE*)Jamais.(*RESPONSE*)Bon, d'accord.(*RESPONSE*) Et puis quoi?(*RESPONSE*)Tiens, prends.(*RESPONSE*) Non! Nan-nan!(*RESPONSE*)Booon...(*RESPONSE*) Jamais! Dégage!(*RESPONSE*)Et voilà!(*RESPONSE*) Non(*RESPONSE*)Oui.(*RESPONSE*) Désolé, non.(*RESPONSE*)Tiens, voilà.(*RESPONSE*)Tu rêves!(*RESPONSE*)Bon, allez.(*RESPONSE*) Tu n'auras rien.(*RESPONSE*) Prends!(*RESPONSE*) Hors de question.(*RESPONSE*) Très bien.(*RESPONSE*) Pas pour toi.(*RESPONSE*)Très bien, prends.(*RESPONSE*)Ja. Mais.(*RESPONSE*) Soit.(*RESPONSE*)Bah, laisse.(*RESPONSE*)Prends, voleur!(*RESPONSE*)Non(*RESPONSE*)Oui!(*RESPONSE*)Tu n'auras rien!(*RESPONSE*)Tiens, voilà.(*RESPONSE*) Refuser(*RESPONSE*) Céder(*RESPONSE*) ",
     "max": 424
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2AD1C0",
     "en": "Get out of my sight.(*RESPONSE*) Pay me a tribute.(*RESPONSE*)I want a spell card.(*RESPONSE*) Get outta here.(*RESPONSE*)Fork something over.(*RESPONSE*) Spell card. Now.(*RESPONSE*) Just go already!(*RESPONSE*) Like, gimme an item!(*RESPONSE*) Um, a spell card?(*RESPONSE*)Be on your way.(*RESPONSE*)May I have an item?(*RESPONSE*)A spell card, please.(*RESPONSE*)Get outta here!(*RESPONSE*)Gimme what you got.(*RESPONSE*)Spell card! Hit me!(*RESPONSE*)Leave my sight.(*RESPONSE*)Compensate me.(*RESPONSE*) I need a spell card.(*RESPONSE*) Get outta here!(*RESPONSE*)Give me your stuff!(*RESPONSE*)Spell card! Now!(*RESPONSE*) Go away!(*RESPONSE*) I want something.(*RESPONSE*)Spell card, please!(*RESPONSE*)Get out of here.(*RESPONSE*) Give me something.(*RESPONSE*) I want a spell card!(*RESPONSE*) ",
-    "fr": "Hors de ma vue.(*RESPONSE*) Paie ton tribut.(*RESPONSE*)Une carte de sort.(*RESPONSE*) Dégage d'ici.(*RESPONSE*)Allonge la monnaie.(*RESPONSE*) Carte de sort. Là.(*RESPONSE*) Allez, dégage!(*RESPONSE*) Genre, file un truc!(*RESPONSE*) Euh, une carte de sort?(*RESPONSE*)Va ton chemin.(*RESPONSE*)Un objet, peut-être?(*RESPONSE*)Une carte de sort, oui.(*RESPONSE*)Dégage d'ici!(*RESPONSE*)File ce que tu as.(*RESPONSE*)Carte de sort! Vas-y!(*RESPONSE*)Quitte ma vue.(*RESPONSE*)Dédommage-moi.(*RESPONSE*) Une carte de sort, vite.(*RESPONSE*) Dégage d'ici!(*RESPONSE*)File-moi tes trucs!(*RESPONSE*)Carte de sort! Vite!(*RESPONSE*) Va-t'en!(*RESPONSE*) Je veux un truc.(*RESPONSE*)Carte de sort, merci!(*RESPONSE*)Sors d'ici.(*RESPONSE*) Donne-moi un truc.(*RESPONSE*) Je veux une carte!(*RESPONSE*) ",
+    "fr": "Hors de ma vue.(*RESPONSE*) Paie ton tribut.(*RESPONSE*)Une carte de sort.(*RESPONSE*) Dégage d'ici.(*RESPONSE*)Allonge la monnaie.(*RESPONSE*) Ta carte de sort.(*RESPONSE*) Allez, dégage!(*RESPONSE*) Genre, file un truc!(*RESPONSE*) Euh, une carte?(*RESPONSE*)Va ton chemin.(*RESPONSE*)Un objet pour moi?(*RESPONSE*)Une carte, de grâce.(*RESPONSE*)Dégage d'ici!(*RESPONSE*)File ce que tu as.(*RESPONSE*)Une carte! Envoie!(*RESPONSE*)Quitte ma vue.(*RESPONSE*)Dédommage-moi.(*RESPONSE*) Il me faut une carte.(*RESPONSE*) Dégage d'ici!(*RESPONSE*)File-moi tes trucs!(*RESPONSE*)Une carte! Vite!(*RESPONSE*) Va-t'en!(*RESPONSE*) Je veux un truc.(*RESPONSE*)Une carte, merci!(*RESPONSE*)Sors d'ici.(*RESPONSE*) Donne-moi un truc.(*RESPONSE*) Je veux une carte!(*RESPONSE*) ",
     "max": 479
   },
   {
@@ -134,7 +134,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2AD956",
     "en": " > Ayase dissed the demon!{FERME}",
-    "fr": "> Ayase a raillé le démon!{FERME}",
+    "fr": "> Ayase a vanné le démon!{FERME}",
     "max": 26
   },
   {
@@ -182,13 +182,13 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2ADB16",
     "en": " Mark busted a move!{FERME}",
-    "fr": "Mark s'est déhanché!{FERME}",
+    "fr": "Mark se déhanche!{FERME}",
     "max": 20
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2ADB42",
     "en": " Nanjo delivered a sarcastic remark!{FERME}",
-    "fr": "Nanjo a lancé une pique sarcastique!{FERME}",
+    "fr": "Nanjo lance une pique sarcastique!{FERME}",
     "max": 36
   },
   {
@@ -218,7 +218,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2ADC5A",
     "en": " Brown tried to startle the demon!{FERME}",
-    "fr": "Brown a tenté d'effrayer le démon!{FERME}",
+    "fr": "Brown tente d'effrayer le démon!{FERME}",
     "max": 34
   },
   {
@@ -236,7 +236,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2ADCFE",
     "en": " > Brown hit on the demon!{FERME}",
-    "fr": "> Brown a dragué le démon!{FERME}",
+    "fr": "> Brown drague le démon!{FERME}",
     "max": 26
   },
   {

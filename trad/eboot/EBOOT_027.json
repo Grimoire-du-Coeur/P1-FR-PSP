@@ -272,7 +272,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A1E92",
     "en": " [FF15]'s Persona, (*TEXTBOX_PARAM*)[0600][FF0C](*TEXTBOX_PARAM*) ,{SAUT}",
-    "fr": "Persona de [FF15], (*TEXTBOX_PARAM*)[0600][FF0C](*TEXTBOX_PARAM*) ,{SAUT}",
+    "fr": "Persona: [FF15], (*TEXTBOX_PARAM*)[0600][FF0C](*TEXTBOX_PARAM*) ,{SAUT}",
     "max": 15
   },
   {
@@ -292,7 +292,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A1F22",
     "en": " > [FF15]'s Persona, (*TEXTBOX_PARAM*)[0600][FF0C](*TEXTBOX_PARAM*) ,{SAUT}",
-    "fr": "> Persona de [FF15], (*TEXTBOX_PARAM*)[0600][FF0C](*TEXTBOX_PARAM*) ,{SAUT}",
+    "fr": "> Persona: [FF15], (*TEXTBOX_PARAM*)[0600][FF0C](*TEXTBOX_PARAM*) ,{SAUT}",
     "max": 17,
     "_occurrences": 3
   },

@@ -80,7 +80,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2787FA",
     "en": " Sucks in all foes(*TERMINATOR*)",
-    "fr": "Aspire les ennemis(*TERMINATOR*)",
+    "fr": "Avale les ennemis(*TERMINATOR*)",
     "max": 18
   },
   {
@@ -248,7 +248,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_278E36",
     "en": " Restores full HP (1 ally)(*TERMINATOR*)",
-    "fr": "Rend tous les HP (1 allié)(*TERMINATOR*)",
+    "fr": "Soigne à fond (1 allié)(*TERMINATOR*)",
     "max": 26
   },
   {
