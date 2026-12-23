@@ -414,7 +414,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_28FD1C",
     "en": "                St. Hermelin Gym{FERME}",
-    "fr": "            Gymnase St. Hermelin{FERME}",
+    "fr": "                Gym St. Hermelin{FERME}",
     "max": 32,
     "_occurrences": 2
   },
