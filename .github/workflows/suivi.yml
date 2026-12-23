@@ -33,8 +33,20 @@ concurrency:
 jobs:
   suivi:
     runs-on: ubuntu-latest
+    environment: robot
     steps:
-      # SUIVI_TOKEN, s'il existe, est un jeton personnel du mainteneur. Il ne
+      # L'application GitHub « grimoire-robot » est la seule autorisée à pousser sur main sans pull
+      # request. Tant qu'elle n'est pas réglée (environnement « robot »), le jeton intégré sert encore.
+      - name: Jeton du robot
+        id: robot
+        if: ${{ vars.ROBOT_CLIENT_ID }}
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          client-id: ${{ vars.ROBOT_CLIENT_ID }}
+          private-key: ${{ secrets.ROBOT_CLE_PRIVEE }}
+          permission-contents: write
+
+      # L'application « grimoire-robot » passe en premier. SUIVI_TOKEN, s'il existe, est un jeton personnel du mainteneur. Il ne
       # sert qu'à une chose : le jour où `main` exigera que la validation passe
       # avant tout push, le jeton du robot sera refusé — vérifié en conditions
       # réelles, « push declined due to repository rule violations ». Un jeton
@@ -44,7 +56,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main
-          token: ${{ secrets.SUIVI_TOKEN || github.token }}
+          token: ${{ steps.robot.outputs.token || secrets.SUIVI_TOKEN || github.token }}
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
