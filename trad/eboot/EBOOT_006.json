@@ -220,19 +220,19 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2CC28C",
     "en": "K[0000]are[0000]worth[0000]10,[0000]and[0000]A[0000]is[0000]worth[0000]either{SAUT}",
-    "fr": "10,[0000]et[0000]A[0000]vaut[0000]au[0000]choix[0000]Après[0000]le{SAUT}",
+    "fr": "10,[0000]et[0000]A[0000]vaut[0000]au[0000]choix{SAUT}",
     "max": 29
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2CC2EA",
     "en": "{PAGE}After[0000]the[0000]player[0000]Stands,[0000]the[0000]dealer{SAUT}",
-    "fr": "{PAGE}Rester[0000]du[0000]joueur,[0000]le[0000]croupier[0000]tire.{SAUT}",
+    "fr": "{PAGE}Quand[0000]le[0000]joueur[0000]reste,[0000]le[0000]croupier{SAUT}",
     "max": 30
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2CC334",
     "en": "will[0000]draw[0000]cards.{ATTENTE}",
-    "fr": "{ATTENTE}",
+    "fr": "tire[0000]des[0000]cartes.{ATTENTE}",
     "max": 14
   },
   {
