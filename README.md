@@ -105,23 +105,24 @@ Dans PPSSPP, **fenêtre fermée** : `Remplacement de textures` **ON**,
 
 ### Sans le pack HD
 
-La traduction fonctionne très bien sans lui — c'est ainsi qu'elle a été
-développée. Le texte est simplement en résolution d'origine.
+La traduction se joue aussi sans lui, en résolution d'origine. Garde quand même
+**les textures fournies avec le correctif** et l'option `Remplacement de
+textures` : les accents et les images françaises viennent d'elles, pas de l'ISO.
+
+Une PSP ou une PS Vita n'a pas cette option : pour l'instant, la traduction vise
+donc **PPSSPP uniquement**.
 
 <img src="assets/separateur.svg" width="100%" alt="">
 
-## Ton premier fichier, en cinq minutes
+## Ta première relecture, en cinq minutes
 
-1. Ouvre [SUIVI.md](SUIVI.md), prends un fichier marqué **libre**.
-2. Clique dessus dans [`trad/`](trad/), puis sur le crayon ✏️ en haut à droite.
-3. Remplis les champs `fr`. Ne touche à rien d'autre.
-4. En bas : **Create a new branch**, puis **Propose changes**.
-5. Le robot te répond en une minute et annote précisément ce qui cloche, s'il
-   y a lieu. Tu corriges au même endroit.
-
-Tu ne sais pas lequel prendre ? Les lots libres sont décrits un par un dans
-les [issues « bon premier lot »](../../issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) :
-la scène, qui parle, et ce qu'il faut savoir avant de commencer.
+1. Ouvre l'**[outil de relecture](https://grimoire-du-coeur.github.io/p1-relecture/)**
+   et choisis le filtre **Pas encore relus**.
+2. Lis le script comme un roman. L'anglais s'affiche à la demande.
+3. Une réplique à reprendre ? **Proposer** : l'outil vérifie pendant que tu tapes
+   que ça tient dans le jeu.
+4. **Envoyer** ouvre une issue déjà remplie. Rien à corriger ? Le bouton devient
+   **Signaler relu**, et ça compte tout autant.
 
 Tout est détaillé dans **[CONTRIBUTING.md](CONTRIBUTING.md)**. Tu n'as pas
 besoin du jeu, ni de savoir coder, ni d'avoir fini le fichier d'un coup.
@@ -132,9 +133,9 @@ besoin du jeu, ni de savoir coder, ni d'avoir fini le fichier d'un coup.
 
 | | |
 |---|---|
-| **Dialogues** (`trad/dialogues/`) | 8 572 textes, 104 fichiers — **ouvert** |
-| **Menus, écrans et combat** (`trad/eboot/`) | 2 956 textes, 32 fichiers — **terminé** le 20/09/2026 ; relecture bienvenue, surtout sur les lignes marquées « à vérifier en jeu » dans [SUIVI.md](SUIVI.md) |
-| **Donjons** (`trad/donjons/`) | 130 textes, 2 fichiers — **ouvert** |
+| **Dialogues** (`trad/dialogues/`) | 8 572 textes, 104 fichiers — **terminé** le 03/10/2026 ; c'est là que la relecture aide le plus |
+| **Menus, écrans et combat** (`trad/eboot/`) | 2 984 textes, 32 fichiers — **terminé** le 20/09/2026 ; relecture bienvenue, surtout sur les lignes marquées « à vérifier en jeu » dans [SUIVI.md](SUIVI.md) |
+| **Donjons** (`trad/donjons/`) | 130 textes, 2 fichiers — **terminé** ; relecture bienvenue |
 | **Négociations** (`trad/negociations/`) | 12 487 textes, 139 fichiers — **terminé** le 01/10/2026. Ce que les démons répondent quand on leur parle en combat, un dossier par personnalité : 29 voix, du voyou au petit ange. Relecture bienvenue |
 | **Noms d'objets, d'armes et de sorts** (`trad/noms/`) | 439 noms, 7 fichiers — **terminé** le 01/10/2026, jour de son ouverture ; relecture bienvenue, c'est de la terminologie qui se voit partout dans les menus |
 | Noms de démons, de Personae et sorts signature | **gardés en anglais** : Pixie reste Pixie, Bufu reste Bufu, comme dans toute la série |
@@ -153,8 +154,11 @@ toutes ses occurrences est automatique.
 - [x] menus, écrans, interface de combat et donjons cartographiés, ouverts à
       la traduction — et **terminés**
 - [x] négociations extraites, réinjectées et ouvertes à la traduction
-- [ ] **les dialogues** — c'est là qu'on a besoin de monde
-- [ ] **les négociations** — le plus gros morceau, 29 personnalités de démons
+- [x] dialogues et négociations traduits à 100 %
+- [ ] **la relecture** : tous les dialogues ont déjà été relus face à l'anglais le
+      22/12/2026 ([#148](../../pull/148)). Le compteur de [SUIVI.md](SUIVI.md) ne
+      compte que les scripts relus avec l'outil, il est donc plus bas
+- [ ] **la bêta en jeu**, du début à la fin
 - [x] noms d'objets, d'armes, d'armures et de sorts : triés, mesurés et ouverts
       — 238 arbitrages de 2026 repris et accentués
 - [ ] retrouver les noms de lieux — le bandeau `1F Empty Classroom` de la
