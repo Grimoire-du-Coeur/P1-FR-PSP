@@ -111,12 +111,46 @@ NOS = {
     "000000008327c5ad3c0a824c": "SnowQueenGoodEndingText_fr.png",
     "000000004455fdfc2217e809": "YukaEnding_fr.png",
     "000000008d805d591890a0b4": "StatButtons_fr.png",
-    "0000000047929c1a4e560663": "MenuHPSP_fr.png",
     "00000000a3c25ec07a8889fd": "CharStatus_fr.png",
     "000000002e0321b425fcf218": "EXPEarned_fr.png",
     "0000000041e4d26841c759ff": "LevelUp_fr.png",
     "00000000116d685926df1509": "Result_fr.png",
     "00000000d0924a6a872797bb": "LV_fr.png",
+}
+
+# Nos ISO donnent a ces planches une palette a elles : leur empreinte change, et
+# le pack ne les reconnait plus. Une ligne par palette, sans les pixels (huit
+# zeros). PPSSPP l'essaie avant l'empreinte complete du pack. Vu en jeu le
+# 28/12/2026 : sans elles, « Command », « Velvet Room » et l'en-tete du tableau
+# des Personae restaient en anglais. Meme liste que `preparer_kit_beta.py`.
+PAR_PALETTE = {
+    "000000005eeccfb400000000": "PersonaOrder_fr.png",
+    "00000000e4ea99a200000000": "PersonaText_fr.png",
+    "0000000047e887cc00000000": "ShopPriceText_fr.png",
+    "0000000043e6cbc500000000": "BattleInfoText_fr.png",
+    "00000000da20704400000000": "AnalyzeText_fr.png",
+    "00000000b305a40400000000": "FusionPageText_fr.png",
+    "00000000bcc6781b00000000": "ItemTypes_fr.png",
+    "0000000006ae1c4d00000000": "FusionKeyText_fr.png",
+    "00000000ef0bb12700000000": "MenuPersona_fr.png",
+    "00000000ccaec25300000000": "ShortStats_fr.png",
+    "00000000c8ab08ab00000000": "MovieTitleTime_fr.png",
+    "00000000b82dea5600000000": "MakiEnding_fr.png",
+    "00000000cdbd036300000000": "MasaoEnding_fr.png",
+    "00000000aa7508f200000000": "KeiEnding_fr.png",
+    "00000000c98f736e00000000": "ErikoEnding_fr.png",
+    "000000008f3092ab00000000": "HidehikoEnding_fr.png",
+    "00000000125ed31c00000000": "ReijiEnding_fr.png",
+    "000000006b54cbbd00000000": "GoodEndStory_fr.png",
+    "00000000776c302f00000000": "BadEndStory_fr.png",
+    "00000000a65b166700000000": "SnowQueenGoodEndingText_fr.png",
+    "0000000095f8043000000000": "ProtagEnding_fr.png",
+    "00000000159c2f8000000000": "MenuTitres_fr.png",
+    "000000005057fcab00000000": "AttackRange_fr.png",
+    "000000003fb6f09a00000000": "CharStatus_fr.png",
+    "000000002fa5086a00000000": "VelvetTitle_fr.png",
+    "000000001cad66dd00000000": "NoMovie_fr.png",
+    "00000000c4259c1a00000000": "Etages_fr.png",
 }
 
 LIGNE = re.compile(r"^\s*([0-9a-f]{16,32})\s*=\s*(\S.*?)\s*$")
@@ -165,6 +199,14 @@ def main(argv=None):
                 pas_prets.append((cible, notre))
         sorties.append(ligne)
 
+    def present(nom):
+        return any((d / nom).exists() for d in (dst, TRADUIT_HD, Path.cwd()))
+
+    if not args.anglais:
+        ajouts = [f"{h} = {f}" for h, f in PAR_PALETTE.items() if present(f)]
+        ou = sorties.index("[hashranges]") if "[hashranges]" in sorties else len(sorties)
+        sorties[ou:ou] = ["", "# Persona 1 FR", *ajouts, ""]
+
     if args.anglais:
         print("  mode ANGLAIS : le pack HD reste intact, aucun fichier francais utilise.")
         print("  Sert a photographier l'avant/apres a conditions egales — repasser")
@@ -189,7 +231,7 @@ def main(argv=None):
 
     # Nos fichiers francais doivent survivre a la copie : on les met de cote.
     a_garder = {}
-    for f in set(NOS.values()) | {"mappings_images.txt"}:
+    for f in {*NOS.values(), *PAR_PALETTE.values(), "mappings_images.txt"}:
         # le depot passe EN DERNIER : c'est lui qui gagne.
         for p in (dst / f, TRADUIT_HD / f):
             if p.exists():

@@ -165,8 +165,21 @@ faite pour fonctionner avec**. Ce n'est pas notre travail, c'est celui de
 
 **<https://gamebanana.com/mods/309876>** · 207 Mo · 793 textures
 
+<p align="center"><img src="assets/animations/hd-balayage.gif" width="100%" alt="Le même écran sans puis avec le pack HD : Igor, les portraits de l'équipe, le combat"></p>
+
+<p align="center"><sub>Le même instant du jeu, au même réglage : seules les textures changent.</sub></p>
+
 Il refait les polices, l'interface, les cartes de Persona, les portraits, les
 cartes du monde, l'interface de combat, les crédits et les mini-jeux du casino.
+Nos menus sont redessinés à cette taille, pour rester en français avec lui.
+
+| | |
+|:---:|:---:|
+| <img src="assets/captures/hd-titre.png" alt="L'écran-titre avec le pack HD : Appuyez sur une touche"> | <img src="assets/captures/hd-menu.png" alt="Le menu principal en français avec le pack HD"> |
+| <img src="assets/captures/hd-combat.png" alt="Un combat avec le pack HD, menus en français"> | <img src="assets/captures/hd-velours.png" alt="La Chambre de Velours avec le pack HD"> |
+
+<p align="center"><sub>Traduction française et pack HD de Ryuubu, dans PPSSPP.</sub></p>
+
 Nous n'avons pas le droit de le redistribuer : il se télécharge chez lui.
 
 <details>
