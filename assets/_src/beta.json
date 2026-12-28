@@ -1,0 +1,59 @@
+{
+  "date": "28/12/2026",
+  "jauges": [
+    [
+      "Textes traduits",
+      100
+    ],
+    [
+      "Scènes parlées sous-titrées",
+      100
+    ],
+    [
+      "Dialogues relus par l'équipe",
+      100
+    ],
+    [
+      "Histoire testée en jeu",
+      15
+    ]
+  ],
+  "etapes": [
+    [
+      "Lycée",
+      "fait"
+    ],
+    [
+      "Hôpital",
+      "fait"
+    ],
+    [
+      "Ville",
+      "fait"
+    ],
+    [
+      "Temple",
+      "fait"
+    ],
+    [
+      "Police",
+      "fait"
+    ],
+    [
+      "Usine",
+      "fait"
+    ],
+    [
+      "SEBEC",
+      "en cours"
+    ],
+    [
+      "L'autre monde",
+      "à venir"
+    ],
+    [
+      "Reine des Neiges",
+      "à venir"
+    ]
+  ]
+}
