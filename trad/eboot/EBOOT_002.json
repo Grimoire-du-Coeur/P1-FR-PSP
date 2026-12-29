@@ -2,7 +2,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2BB5BE",
     "en": "[0000][0000][0000]Ice[0000]Castle[0000]Classroom{FERME}",
-    "fr": "Salle[0000]Château[0000]Glace{FERME}",
+    "fr": "Salle[0000]du[0000]château{FERME}",
     "max": 18,
     "_occurrences": 2
   },
