@@ -3,7 +3,7 @@
 > Fichier **généré**. Ne pas le modifier à la main : chaque fusion l'écrase.
 
 ```text
-Relecture      █░░░░░░░░░░░░░░░░░░░░░░░    4 %       10 / 284 scripts relus
+2e lecture     █░░░░░░░░░░░░░░░░░░░░░░░    4 %       10 / 284 scripts relus
 Dialogues      ████████████████████████  100 %    8 560 / 8 572 textes
 EBOOT          ████████████████████████  100 %    2 984 / 2 984 textes
 Donjons        ████████████████████████  100 %      130 / 130 textes
@@ -13,7 +13,7 @@ Noms           █████████████████████�
 Total          ████████████████████████  100 %   24 600 / 24 612 textes
 ```
 
-La **relecture** se compte en scripts, pas en textes : on relit un fichier d'un bout à l'autre ou pas du tout. Un script compte pour relu quand son issue `Relecture : …` est **fermée**, c'est-à-dire quand ses retours ont été traités. Le plus simple pour relire est [l'outil de relecture](https://grimoire-du-coeur.github.io/p1-relecture/) : rien à installer, il montre ce qui est déjà pris et mène au prochain script que personne n'a lu.
+Tous les **dialogues** ont déjà été relus par l'équipe face à l'anglais, le 22/12/2026 ([#148](../../pull/148)). La **2e lecture** est celle que tout le monde peut faire en ligne. Elle se compte en scripts, pas en textes : on relit un fichier d'un bout à l'autre ou pas du tout. Un script compte pour relu quand son issue `Relecture : …` est **fermée**, c'est-à-dire quand ses retours ont été traités. Le plus simple pour relire est [l'outil de relecture](https://grimoire-du-coeur.github.io/p1-relecture/) : rien à installer, il montre ce qui est déjà pris et mène au prochain script que personne n'a lu.
 
 ## Poids à surveiller
 
@@ -23,7 +23,9 @@ Ces entrées alourdissent leur fichier. Un bloc qui franchit sa frontière fait 
 - [`BASKET_006.json`](trad/negociations/BASKET_006.json) — 1 entrée
 - [`BASKET_007.json`](trad/negociations/BASKET_007.json) — 1 entrée
 - [`KOROU_002.json`](trad/negociations/KOROU_002.json) — 1 entrée
-- [`KOUMAN_001.json`](trad/negociations/KOUMAN_001.json) — 2 entrées
+- [`KOUMAN_001.json`](trad/negociations/KOUMAN_001.json) — 1 entrée
+- [`KYOUKI_003.json`](trad/negociations/KYOUKI_003.json) — 1 entrée
+- [`KYOUKI_004.json`](trad/negociations/KYOUKI_004.json) — 1 entrée
 - [`SINSI_003.json`](trad/negociations/SINSI_003.json) — 2 entrées
 - [`SYOUJO_001.json`](trad/negociations/SYOUJO_001.json) — 1 entrée
 - [`SYOUJO_002.json`](trad/negociations/SYOUJO_002.json) — 1 entrée
@@ -37,6 +39,9 @@ Ces entrées alourdissent leur fichier. Un bloc qui franchit sa frontière fait 
 Terminologie à confirmer — un terme du dictionnaire apparaît dans l'anglais sans sa traduction officielle dans le français. Ce n'est pas forcément une faute, mais ça mérite un avis.
 
 - [`E0_043.json`](trad/dialogues/E0_043.json) — 1 terme
+- [`EBOOT_008.json`](trad/eboot/EBOOT_008.json) — 1 terme
+- [`EBOOT_009.json`](trad/eboot/EBOOT_009.json) — 3 termes
+- [`EBOOT_010.json`](trad/eboot/EBOOT_010.json) — 3 termes
 
 ## Largeur à surveiller
 
@@ -61,18 +66,18 @@ Ces lignes sont plus larges que l'anglaise et approchent de la limite de la boî
 
 Ces lignes dépassent la place que l'anglais occupe dans l'exécutable. Le moteur les redirige vers un espace libre et ça marche — « Charger une partie » le fait déjà — mais c'est plus fragile que de tenir dans le budget. Un coup d'œil à l'écran suffit à confirmer.
 
-- [`EBOOT_001.json`](trad/eboot/EBOOT_001.json) — 5 lignes
-- [`EBOOT_002.json`](trad/eboot/EBOOT_002.json) — 2 lignes
-- [`EBOOT_003.json`](trad/eboot/EBOOT_003.json) — 7 lignes
+- [`EBOOT_001.json`](trad/eboot/EBOOT_001.json) — 7 lignes
+- [`EBOOT_002.json`](trad/eboot/EBOOT_002.json) — 12 lignes
+- [`EBOOT_003.json`](trad/eboot/EBOOT_003.json) — 8 lignes
 - [`EBOOT_010.json`](trad/eboot/EBOOT_010.json) — 7 lignes
-- [`EBOOT_011.json`](trad/eboot/EBOOT_011.json) — 5 lignes
+- [`EBOOT_011.json`](trad/eboot/EBOOT_011.json) — 9 lignes
 - [`EBOOT_012.json`](trad/eboot/EBOOT_012.json) — 14 lignes
 - [`EBOOT_013.json`](trad/eboot/EBOOT_013.json) — 5 lignes
 - [`EBOOT_014.json`](trad/eboot/EBOOT_014.json) — 9 lignes
 - [`EBOOT_015.json`](trad/eboot/EBOOT_015.json) — 3 lignes
 - [`EBOOT_017.json`](trad/eboot/EBOOT_017.json) — 1 ligne
 - [`EBOOT_021.json`](trad/eboot/EBOOT_021.json) — 25 lignes
-- [`EBOOT_022.json`](trad/eboot/EBOOT_022.json) — 2 lignes
+- [`EBOOT_022.json`](trad/eboot/EBOOT_022.json) — 3 lignes
 - [`EBOOT_025.json`](trad/eboot/EBOOT_025.json) — 1 ligne
 - [`EBOOT_030.json`](trad/eboot/EBOOT_030.json) — 7 lignes
 - [`EBOOT_032.json`](trad/eboot/EBOOT_032.json) — 5 lignes
@@ -194,17 +199,17 @@ Prends un fichier **libre**, dis-le en ouvrant ta proposition, et il passera en 
 
 | Fichier | Textes | Traduits | % | État |
 |---|---:|---:|---:|---|
-| [`EBOOT_001.json`](trad/eboot/EBOOT_001.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 5 à vérifier · relu (#136) |
-| [`EBOOT_002.json`](trad/eboot/EBOOT_002.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 2 à vérifier · relu (#137) |
-| [`EBOOT_003.json`](trad/eboot/EBOOT_003.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 7 à vérifier · relu (#138) |
+| [`EBOOT_001.json`](trad/eboot/EBOOT_001.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 7 à vérifier · relu (#136) |
+| [`EBOOT_002.json`](trad/eboot/EBOOT_002.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 12 à vérifier · relu (#137) |
+| [`EBOOT_003.json`](trad/eboot/EBOOT_003.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 8 à vérifier · relu (#138) |
 | [`EBOOT_004.json`](trad/eboot/EBOOT_004.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
 | [`EBOOT_005.json`](trad/eboot/EBOOT_005.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
 | [`EBOOT_006.json`](trad/eboot/EBOOT_006.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
 | [`EBOOT_007.json`](trad/eboot/EBOOT_007.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
-| [`EBOOT_008.json`](trad/eboot/EBOOT_008.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
-| [`EBOOT_009.json`](trad/eboot/EBOOT_009.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
-| [`EBOOT_010.json`](trad/eboot/EBOOT_010.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 7 à vérifier |
-| [`EBOOT_011.json`](trad/eboot/EBOOT_011.json) | 60 | 60 | 100 % | terminé par @CodeByHaamza · 5 à vérifier |
+| [`EBOOT_008.json`](trad/eboot/EBOOT_008.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 1 terme |
+| [`EBOOT_009.json`](trad/eboot/EBOOT_009.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 3 termes |
+| [`EBOOT_010.json`](trad/eboot/EBOOT_010.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 3 termes |
+| [`EBOOT_011.json`](trad/eboot/EBOOT_011.json) | 60 | 60 | 100 % | terminé par @CodeByHaamza · 9 à vérifier |
 | [`EBOOT_012.json`](trad/eboot/EBOOT_012.json) | 58 | 58 | 100 % | terminé par @CodeByHaamza · 14 à vérifier |
 | [`EBOOT_013.json`](trad/eboot/EBOOT_013.json) | 82 | 82 | 100 % | terminé par @CodeByHaamza · 5 à vérifier |
 | [`EBOOT_014.json`](trad/eboot/EBOOT_014.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 9 à vérifier |
@@ -215,7 +220,7 @@ Prends un fichier **libre**, dis-le en ouvrant ta proposition, et il passera en 
 | [`EBOOT_019.json`](trad/eboot/EBOOT_019.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
 | [`EBOOT_020.json`](trad/eboot/EBOOT_020.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
 | [`EBOOT_021.json`](trad/eboot/EBOOT_021.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 25 à vérifier |
-| [`EBOOT_022.json`](trad/eboot/EBOOT_022.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 2 à vérifier |
+| [`EBOOT_022.json`](trad/eboot/EBOOT_022.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 3 à vérifier |
 | [`EBOOT_023.json`](trad/eboot/EBOOT_023.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
 | [`EBOOT_024.json`](trad/eboot/EBOOT_024.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
 | [`EBOOT_025.json`](trad/eboot/EBOOT_025.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 1 à vérifier |
@@ -271,7 +276,7 @@ Prends un fichier **libre**, dis-le en ouvrant ta proposition, et il passera en 
 | [`HIHO_007.json`](trad/negociations/HIHO_007.json) | 68 | 68 | 100 % | terminé par @ATMC14, @CodeByHaamza |
 | [`KEMONO_001.json`](trad/negociations/KEMONO_001.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
 | [`KEMONO_002.json`](trad/negociations/KEMONO_002.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
-| [`KEMONO_003.json`](trad/negociations/KEMONO_003.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
+| [`KEMONO_003.json`](trad/negociations/KEMONO_003.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 1 à relire |
 | [`KEMONO_004.json`](trad/negociations/KEMONO_004.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 1 à relire |
 | [`KEMONO_005.json`](trad/negociations/KEMONO_005.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 1 à relire |
 | [`KEMONO_006.json`](trad/negociations/KEMONO_006.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 1 à relire |
@@ -296,7 +301,7 @@ Prends un fichier **libre**, dis-le en ouvrant ta proposition, et il passera en 
 | [`KOSIKI_005.json`](trad/negociations/KOSIKI_005.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
 | [`KOSIKI_006.json`](trad/negociations/KOSIKI_006.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
 | [`KOSIKI_007.json`](trad/negociations/KOSIKI_007.json) | 25 | 25 | 100 % | terminé par @CodeByHaamza |
-| [`KOUMAN_001.json`](trad/negociations/KOUMAN_001.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 2 à alléger |
+| [`KOUMAN_001.json`](trad/negociations/KOUMAN_001.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 1 à alléger |
 | [`KOUMAN_002.json`](trad/negociations/KOUMAN_002.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
 | [`KOUMAN_003.json`](trad/negociations/KOUMAN_003.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
 | [`KOUMAN_004.json`](trad/negociations/KOUMAN_004.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
@@ -310,8 +315,8 @@ Prends un fichier **libre**, dis-le en ouvrant ta proposition, et il passera en 
 | [`KUTISAKE_003.json`](trad/negociations/KUTISAKE_003.json) | 81 | 81 | 100 % | terminé par @CodeByHaamza |
 | [`KYOUKI_001.json`](trad/negociations/KYOUKI_001.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
 | [`KYOUKI_002.json`](trad/negociations/KYOUKI_002.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
-| [`KYOUKI_003.json`](trad/negociations/KYOUKI_003.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
-| [`KYOUKI_004.json`](trad/negociations/KYOUKI_004.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
+| [`KYOUKI_003.json`](trad/negociations/KYOUKI_003.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 1 à alléger |
+| [`KYOUKI_004.json`](trad/negociations/KYOUKI_004.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza · 1 à alléger |
 | [`KYOUKI_005.json`](trad/negociations/KYOUKI_005.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
 | [`KYOUKI_006.json`](trad/negociations/KYOUKI_006.json) | 100 | 100 | 100 % | terminé par @CodeByHaamza |
 | [`KYOUKI_007.json`](trad/negociations/KYOUKI_007.json) | 23 | 23 | 100 % | terminé par @CodeByHaamza |
