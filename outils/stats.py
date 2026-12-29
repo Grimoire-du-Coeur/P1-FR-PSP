@@ -489,7 +489,7 @@ def ecrire_badges_readme(racine: Path, sections, fait: int, tout: int, relecture
         lignes.insert(
             3,
             ligne_badge(
-                f"relecture : {pct(relus, scripts)} %"
+                f"seconde lecture en ligne : {pct(relus, scripts)} %"
                 f" ({relus} script{'s' if relus > 1 else ''} relu{'s' if relus > 1 else ''}"
                 f" sur {scripts})",
                 "badge_relecture",
@@ -531,7 +531,7 @@ def rendre(sections, reservations, sante, auteurs=None, relectures=None):
         relus = sum(1 for f in tous if relectures.get(f, {}).get("relu"))
         cours = sum(1 for f in tous if relectures.get(f, {}).get("en_cours"))
         lignes.append(
-            f"{'Relecture':<14} {barre(relus, len(tous))}  "
+            f"{'2e lecture':<14} {barre(relus, len(tous))}  "
             f"{round(100 * relus / len(tous)) if tous else 0:>3} %   "
             f"{relus:>6} / {len(tous)} script{'s' if relus > 1 else ''} relu{'s' if relus > 1 else ''}"
             + (f", {cours} en cours" if cours else "")
@@ -562,7 +562,9 @@ def rendre(sections, reservations, sante, auteurs=None, relectures=None):
 
     if relectures is not None:
         lignes.append(
-            "La **relecture** se compte en scripts, pas en textes : on relit un fichier "
+            "Tous les **dialogues** ont déjà été relus par l'équipe face à l'anglais, le "
+            "22/12/2026 ([#148](../../pull/148)). La **2e lecture** est celle que tout le "
+            "monde peut faire en ligne. Elle se compte en scripts, pas en textes : on relit un fichier "
             "d'un bout à l'autre ou pas du tout. Un script compte pour relu quand son "
             "issue `Relecture : …` est **fermée**, c'est-à-dire quand ses retours ont été "
             "traités. Le plus simple pour relire est "
@@ -693,11 +695,12 @@ def main(argv=None):
     # Le badge de relecture : il ne se mele pas aux autres, qui comptent des
     # textes traduits. Celui-ci compte des scripts relus, et c'est l'etape en
     # cours — un depot qui affiche « 100 % » partout laisse croire que c'est
-    # fini alors que personne n'a encore relu une ligne.
+    # fini. L'equipe a deja relu tous les dialogues (#148) : ce compteur-ci ne
+    # mesure que la seconde lecture, faite en ligne par la communaute.
     if relectures is not None:
         tous = [f for _, _, pf, _, _ in sections for f, _, _ in pf]
         relus = sum(1 for f in tous if relectures.get(f, {}).get("relu"))
-        ecrire_badge(racine / ".github" / "badge_relecture.json", "relecture", relus, len(tous))
+        ecrire_badge(racine / ".github" / "badge_relecture.json", "seconde lecture en ligne", relus, len(tous))
         cours = sum(1 for f in tous if relectures.get(f, {}).get("en_cours"))
         print(f"  {'Relecture':<14} {relus} / {len(tous)} scripts relus, {cours} en cours")
         ecrire_badges_readme(racine, sections, fait, tout, (relus, len(tous)))

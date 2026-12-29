@@ -1,6 +1,8 @@
-"""Génère les visuels animés du README : bannière et séparateur.
+"""Génère les visuels animés du README : bannière, séparateur et jauge du bêta-test.
 
-    python game/public/assets/_src/gen_visuels.py   # -> game/public/assets/banniere.svg, separateur.svg
+    python game/public/assets/_src/gen_visuels.py   # -> game/public/assets/*.svg
+
+Les chiffres de la jauge sont dans beta.json, à côté : les changer, relancer.
 
 Thème : la jaquette PSP de Shin Megami Tensei: Persona. Ciel lavande et
 brume qui dérive, lune voilée, papillons de Philémon qui volent, éventail
@@ -21,6 +23,7 @@ Dépendance de développement : fontTools (pip install -r assets/_src/requiremen
 
 from __future__ import annotations
 
+import json
 import random
 from pathlib import Path
 
@@ -205,7 +208,114 @@ def separateur() -> str:
 """
 
 
+def beta() -> str:
+    """Le tableau de bord du bêta-test : les jauges et le chemin parcouru dans l'histoire."""
+    d = json.loads((ASSETS / "_src/beta.json").read_text(encoding="utf-8"))
+    W, H = 1200, 440
+    grasse, normale = Police("segoeuib.ttf"), Police("segoeui.ttf")
+    morceaux, regles = [], []
+
+    for i, (nom, valeur) in enumerate(d["jauges"]):
+        y = 102 + i * 44
+        large = 560 * valeur / 100
+        morceaux.append(
+            f'<path d="{grasse.chemin(nom, 70, y + 13, 19)}" fill="{BLANC}"/>'
+            f'<rect x="430" y="{y - 3}" width="560" height="20" rx="10" fill="#FFFFFF" opacity=".13"/>'
+            f'<g class="j j{i}"><rect x="430" y="{y - 3}" width="{_n(large)}" height="20" rx="10" fill="url(#or)"/></g>'
+            f'<path d="{grasse.chemin(f"{valeur} %", 1014, y + 15, 24)}" fill="{OR_PALE}"/>'
+        )
+        regles.append(f".j{i}{{animation-delay:{i * 0.35:.2f}s}}")
+
+    n = len(d["etapes"])
+    x0, pas, y = 100, 1000 / (n - 1), 340
+    faites = sum(e == "fait" for _, e in d["etapes"])
+    morceaux.append(
+        f'<rect x="{x0}" y="{y - 2}" width="1000" height="4" rx="2" fill="#FFFFFF" opacity=".16"/>'
+        f'<g class="j"><rect x="{x0}" y="{y - 2}" width="{_n(min(1000, pas * faites))}" height="4" rx="2" fill="{OR}"/></g>'
+    )
+    for i, (nom, etat) in enumerate(d["etapes"]):
+        x = x0 + i * pas
+        couleur = {"fait": OR, "en cours": BLEU_PAPILLON}.get(etat, "#3A2A58")
+        if etat == "en cours":
+            morceaux.append(f'<circle class="onde" cx="{_n(x)}" cy="{y}" r="13" fill="{BLEU_PAPILLON}"/>')
+        morceaux.append(
+            f'<circle cx="{_n(x)}" cy="{y}" r="11" fill="{couleur}" stroke="{LAVANDE_PALE}" stroke-width="1.5"/>'
+        )
+        if etat == "fait":
+            morceaux.append(
+                f'<path d="M{_n(x - 5)} {y} l3.6 4 l6.6 -8" fill="none" stroke="{NUIT}" stroke-width="2.6" '
+                'stroke-linecap="round" stroke-linejoin="round"/>'
+            )
+        teinte = LAVANDE if etat == "à venir" else BLANC
+        morceaux.append(f'<path d="{grasse.centre(nom, x, y + 38, 15)}" fill="{teinte}"/>')
+        if etat == "en cours":
+            morceaux.append(f'<path d="{normale.centre("en cours", x, y + 58, 14)}" fill="{BLEU_PAPILLON}"/>')
+            morceaux.append(papillon("vol", x, y - 38, 0.62, BLEU_PAPILLON, 0))
+
+    titre = grasse.chemin("BÊTA-TEST EN COURS", 70, 62, 28, 3)
+    date = normale.chemin(
+        f"mis à jour le {d['date']}", 1130 - normale.largeur(f"mis à jour le {d['date']}", 16), 60, 16
+    )
+    resume = ", ".join(f"{nom} : {v} %" for nom, v in d["jauges"])
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-labelledby="t d">
+<title id="t">Bêta-test en cours</title>
+<desc id="d">{resume}.</desc>
+<defs>
+<linearGradient id="fond" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{NUIT}"/><stop offset="1" stop-color="#3A2363"/></linearGradient>
+<linearGradient id="or" x1="0" x2="1"><stop offset="0" stop-color="{VIOLET}"/><stop offset="1" stop-color="{OR}"/></linearGradient>
+</defs>
+<style>.j{{transform-box:fill-box;transform-origin:0 50%;animation:remplit 1.6s cubic-bezier(.2,.8,.2,1) both}}{"".join(regles)}@keyframes remplit{{from{{transform:scaleX(0)}}}}.onde{{transform-box:fill-box;transform-origin:50% 50%;animation:onde 2s ease-out infinite}}@keyframes onde{{from{{opacity:.8}}to{{opacity:0;transform:scale(2.4)}}}}.ailes{{transform-box:fill-box;transform-origin:50% 50%;animation:bat .55s ease-in-out infinite alternate}}@keyframes bat{{to{{transform:scaleX(.3)}}}}.vol{{animation:vol 4s ease-in-out infinite}}@keyframes vol{{50%{{transform:translateY(-8px)}}}}@media (prefers-reduced-motion:reduce){{*{{animation:none!important}}}}</style>
+<rect width="{W}" height="{H}" rx="18" fill="url(#fond)"/>
+<rect x="1.5" y="1.5" width="{W - 3}" height="{H - 3}" rx="17" fill="none" stroke="{OR}" stroke-opacity=".5"/>
+<path d="{titre}" fill="{OR_PALE}"/>
+<path d="{date}" fill="{LAVANDE}"/>
+{"".join(morceaux)}
+</svg>
+"""
+
+
+def titre_section(texte: str) -> str:
+    """Un titre de section : carte de tarot qui respire, texte balayé par la lumière, papillon."""
+    W, H = 1200, 84
+    fine = Police("segoeuisl.ttf")  # Segoe UI Semilight, comme le titre de la jaquette
+    chemin = fine.chemin(texte, 92, 56, 40, 1)
+    fin = 92 + fine.largeur(texte, 40, 1)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{texte}">
+<defs>
+<linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="{NUIT}"/><stop offset=".7" stop-color="#3A2363"/><stop offset="1" stop-color="{VIOLET}"/></linearGradient>
+<linearGradient id="r" x1="0" x2="1"><stop offset="0" stop-color="{OR}" stop-opacity="0"/><stop offset=".5" stop-color="{OR}"/><stop offset="1" stop-color="{OR}" stop-opacity="0"/></linearGradient>
+<clipPath id="t"><path d="{chemin}"/></clipPath>
+</defs>
+<style>.c{{transform-box:fill-box;transform-origin:50% 50%;animation:c 5s ease-in-out infinite}}@keyframes c{{50%{{transform:rotate(-6deg) translateY(-2px)}}}}.r{{animation:r 6s ease-in-out infinite}}@keyframes r{{0%{{transform:translateX(-260px)}}60%,100%{{transform:translateX({_n(fin + 60)}px)}}}}.ailes{{transform-box:fill-box;transform-origin:50% 50%;animation:bat .55s ease-in-out infinite alternate}}@keyframes bat{{to{{transform:scaleX(.3)}}}}.v{{animation:v 7s ease-in-out infinite}}@keyframes v{{50%{{transform:translate(-26px,-9px)}}}}@media (prefers-reduced-motion:reduce){{*{{animation:none!important}}.r{{opacity:0}}}}</style>
+<path d="M0 0 H{W} L{W - 34} {H} H0 Z" fill="url(#f)"/>
+<rect x="0" y="0" width="7" height="{H}" fill="{OR}"/>
+<g class="c"><rect x="33" y="15" width="36" height="54" rx="4" fill="#241338" stroke="{OR}" stroke-width="1.6"/><path d="M51 28 L54 39 L64 42 L54 45 L51 56 L48 45 L38 42 L48 39 Z" fill="{OR}"/></g>
+<path d="{chemin}" fill="{BLANC}"/>
+<g clip-path="url(#t)"><rect class="r" x="0" y="0" width="200" height="{H}" fill="url(#r)"/></g>
+{papillon("v", 1090, 40, 0.8, BLEU_PAPILLON, 12)}
+{papillon("v", 1010, 54, 0.45, LAVANDE_PALE, -10)}
+</svg>
+"""
+
+
+# nom du fichier -> titre affiché dans le README
+TITRES = {
+    "avancement": "Où on en est",
+    "video": "Les cinématiques, sous-titrées",
+    "jeu": "Le jeu, en français",
+    "aider": "Relire ou tester",
+    "hd": "Le rendu HD, recommandé",
+    "contenu": "Ce qui est traduit",
+    "patch": "Le correctif",
+    "merci": "Remerciements",
+}
+
+
 if __name__ == "__main__":
     (ASSETS / "banniere.svg").write_text(banniere(), encoding="utf-8", newline="\n")
     (ASSETS / "separateur.svg").write_text(separateur(), encoding="utf-8", newline="\n")
-    print("banniere.svg et separateur.svg générés")
+    (ASSETS / "beta.svg").write_text(beta(), encoding="utf-8", newline="\n")
+    (ASSETS / "titres").mkdir(exist_ok=True)
+    for nom, texte in TITRES.items():
+        (ASSETS / "titres" / f"{nom}.svg").write_text(titre_section(texte), encoding="utf-8", newline="\n")
+    print("banniere.svg, separateur.svg, beta.svg et titres/ générés")
