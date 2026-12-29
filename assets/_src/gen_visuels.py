@@ -231,7 +231,7 @@ def beta() -> str:
     faites = sum(e == "fait" for _, e in d["etapes"])
     morceaux.append(
         f'<rect x="{x0}" y="{y - 2}" width="1000" height="4" rx="2" fill="#FFFFFF" opacity=".16"/>'
-        f'<g class="j"><rect x="{x0}" y="{y - 2}" width="{_n(pas * faites)}" height="4" rx="2" fill="{OR}"/></g>'
+        f'<g class="j"><rect x="{x0}" y="{y - 2}" width="{_n(min(1000, pas * faites))}" height="4" rx="2" fill="{OR}"/></g>'
     )
     for i, (nom, etat) in enumerate(d["etapes"]):
         x = x0 + i * pas

@@ -48,7 +48,7 @@ Discord francophone des traductions Persona. La page du projet est sur
 <h2><img src="assets/titres/avancement.svg" width="100%" alt="Où on en est"></h2>
 
 <p align="center">
-  <img src="assets/beta.svg" width="100%" alt="Bêta-test en cours. Textes traduits : 100 %. Scènes parlées sous-titrées : 100 %. Dialogues relus par l'équipe : 100 %. Histoire testée en jeu : 15 %.">
+  <img src="assets/beta.svg" width="100%" alt="Bêta-test en cours. Textes traduits : 100 %. Scènes parlées sous-titrées : 100 %. Dialogues relus par l'équipe : 100 %. Histoire testée en jeu : 100 %.">
 </p>
 
 - **Traduction** : 24 612 textes. C'est fini, il ne reste que des retouches.
@@ -56,9 +56,11 @@ Discord francophone des traductions Persona. La page du projet est sur
   corrigé plus de 350 textes au passage ([#148](../../pull/148)). Une seconde
   lecture est ouverte à tout le monde, en ligne : un œil neuf voit toujours autre
   chose. Le détail est dans [SUIVI.md](SUIVI.md).
-- **Bêta-test** : l'histoire est jouée du début à la fin, écran par écran. Le
-  pourcentage compte les répliques des scènes traversées, sur 8 572. La route de la
-  Reine des Neiges n'a pas encore été jouée.
+- **Bêta-test** : les deux routes et leurs **quatre fins** ont été jouées en
+  entier dans PPSSPP. Le pourcentage compte les étapes de
+  l'histoire, pas chaque réplique : certaines changent selon l'équipe et les
+  réponses, et toutes n'ont pas été vues. Rien n'a encore été essayé sur une vraie
+  PSP.
 
 Pas de date de sortie : c'est un projet de loisir. La suite est dans la
 [feuille de route](docs/FEUILLE_DE_ROUTE.md).
