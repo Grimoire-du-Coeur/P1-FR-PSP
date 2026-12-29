@@ -151,6 +151,9 @@ PAR_PALETTE = {
     "000000002fa5086a00000000": "VelvetTitle_fr.png",
     "000000001cad66dd00000000": "NoMovie_fr.png",
     "00000000c4259c1a00000000": "Etages_fr.png",
+    "000000006913cfb400000000": "Ascenseur_fr.png",
+    "000000008327cbac00000000": "FinCogito_fr.png",
+    "000000008327c4ad00000000": "FinAtlus_fr.png",
 }
 
 LIGNE = re.compile(r"^\s*([0-9a-f]{16,32})\s*=\s*(\S.*?)\s*$")
