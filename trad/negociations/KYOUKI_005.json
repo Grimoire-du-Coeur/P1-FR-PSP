@@ -125,7 +125,7 @@
   {
     "id": "KYOUKI.BIN:text:0482",
     "en": "What a fool! Resisting is only gonna{SAUT}make it hurt more! Not that I care.(*RESPONSE*)",
-    "fr": "Quel idiot! Résister va juste faire{SAUT}plus mal! Pas que ça me gêne.(*RESPONSE*)"
+    "fr": "Quel idiot! Résister va juste faire{SAUT}plus mal! Moi, je m'en fiche.(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0483",
@@ -150,7 +150,7 @@
   {
     "id": "KYOUKI.BIN:text:0487",
     "en": "Hey, you! You're not suspecting me, are{SAUT}ya!?(*RESPONSE*)",
-    "fr": "Hé, toi!{SAUT}Tu me soupçonnes pas, si!?(*RESPONSE*)"
+    "fr": "Hé, toi!{SAUT}Tu me soupçonnes pas, hein!?(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0488",
@@ -235,7 +235,7 @@
   {
     "id": "KYOUKI.BIN:text:0511",
     "en": "Not good at all! I punish tramps like{SAUT}you!(*RESPONSE*)",
-    "fr": "Pas bien du tout! Je punis les{SAUT}salopes comme toi!(*RESPONSE*)",
+    "fr": "Pas bien du tout!{SAUT}Je punis les garces comme toi!(*RESPONSE*)",
     "_occurrences": 2
   },
   {
@@ -275,7 +275,7 @@
   {
     "id": "KYOUKI.BIN:text:0520",
     "en": "  You tramp! Why you gotta rob me!?(*RESPONSE*)",
-    "fr": "  Salope! Pourquoi tu me voles!?(*RESPONSE*)"
+    "fr": "  Garce! Pourquoi tu me voles!?(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0521",
@@ -389,7 +389,7 @@
   {
     "id": "KYOUKI.BIN:text:0568",
     "en": "   Dumbass! You're ten years too young to{SAUT}be flirting!(*RESPONSE*)",
-    "fr": "   Abruti! T'as dix ans de trop peu{SAUT}pour draguer!(*RESPONSE*)"
+    "fr": "   Abruti! Reviens{SAUT}draguer dans dix ans!(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0569",
@@ -434,7 +434,7 @@
   {
     "id": "KYOUKI.BIN:text:0577",
     "en": "   Alright... What genius gave this guy a{SAUT}knife!? He's not all there...(*RESPONSE*)",
-    "fr": "   Bon... Quel génie a filé un couteau{SAUT}à ce type!? Il a pas tout...(*RESPONSE*)"
+    "fr": "   Bon... Quel génie a filé un couteau{SAUT}à ce type!? Il a pas toute sa tête...(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0578",

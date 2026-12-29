@@ -8,7 +8,7 @@
   {
     "id": "YAKUZA.BIN:text:0001",
     "en": " You want a fist in yer face, punk!?{SAUT}I don't trust no empty suits like you{SAUT}who get interested in yakuza!(*RESPONSE*)",
-    "fr": "Tu veux mon poing dans la gueule, minus?{SAUT}Je me méfie des costards vides comme{SAUT}toi qui s'intéressent aux yakuzas!(*RESPONSE*)"
+    "fr": "Tu veux mon poing dans la gueule,{SAUT}minus!? Je me méfie des costards vides{SAUT}comme toi qui s'intéressent aux yakuzas!(*RESPONSE*)"
   },
   {
     "id": "YAKUZA.BIN:text:0002",
@@ -120,7 +120,7 @@
   {
     "id": "YAKUZA.BIN:text:0024",
     "en": "You sniff too much product? Look real{SAUT}close, I'm a man.(*RESPONSE*)",
-    "fr": "T'as sniffé trop de laque? Regarde{SAUT}bien, je suis un homme.(*RESPONSE*)"
+    "fr": "T'as sniffé trop de came? Regarde{SAUT}bien, je suis un homme.(*RESPONSE*)"
   },
   {
     "id": "YAKUZA.BIN:text:0025",

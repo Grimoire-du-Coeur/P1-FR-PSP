@@ -226,7 +226,7 @@
   {
     "id": "TENSI.BIN:text:0145",
     "en": "  If you heighten your faith in the Lord,{SAUT}this negotiation will be successful.(*RESPONSE*)",
-    "fr": "  Élevez votre foi en le Seigneur, et{SAUT}cette négociation aboutira.(*RESPONSE*)",
+    "fr": "  Fortifiez votre foi au Seigneur, et{SAUT}cette négociation aboutira.(*RESPONSE*)",
     "_occurrences": 2
   },
   {
@@ -290,7 +290,7 @@
   {
     "id": "TENSI.BIN:text:0156",
     "en": " H-How deplorable, being ridiculed by a{SAUT}human... So this is the extent of{SAUT}His power...(*RESPONSE*)",
-    "fr": " Q-Quelle honte, railler par{SAUT}un humain... Voilà donc{SAUT}l'étendue de Son pouvoir...(*RESPONSE*)",
+    "fr": " Q-Quelle honte,{SAUT}raillé par un humain...{SAUT}Voilà donc l'étendue de Son pouvoir...(*RESPONSE*)",
     "_occurrences": 2
   },
   {

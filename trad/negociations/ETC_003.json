@@ -90,7 +90,7 @@
   {
     "id": "ETC.BIN:text:0296",
     "en": "{PAGE}[FFED](*SPEAKER*)Cherub{SAUT}...No need, high one! It is the{SAUT}blindness of human eyes...(*OPTION*)",
-    "fr": "{PAGE}[FFED](*SPEAKER*)Cherub{SAUT}...Nul besoin, très haut! Cécité{SAUT}des yeux humains...(*OPTION*)"
+    "fr": "{PAGE}[FFED](*SPEAKER*)Cherub ...Nul besoin,{SAUT}très haut!{SAUT}Ces humains sont aveugles...(*OPTION*)"
   },
   {
     "id": "ETC.BIN:text:0297",
@@ -152,7 +152,7 @@
   {
     "id": "ETC.BIN:text:0313",
     "en": "{PAGE}[FFED](*SPEAKER*)Throne{SAUT}...No need, high one! It is the{SAUT}blindness of human eyes...(*OPTION*)",
-    "fr": "{PAGE}[FFED](*SPEAKER*)Throne{SAUT}...Nul besoin, très haut! Cécité{SAUT}des yeux humains...(*OPTION*)"
+    "fr": "{PAGE}[FFED](*SPEAKER*)Throne ...Nul besoin,{SAUT}très haut!{SAUT}Ces humains sont aveugles...(*OPTION*)"
   },
   {
     "id": "ETC.BIN:text:0314",
@@ -214,7 +214,7 @@
   {
     "id": "ETC.BIN:text:0330",
     "en": "{PAGE}[FFED](*SPEAKER*)Dominion{SAUT}...No need, high one! It is the{SAUT}blindness of human eyes...(*OPTION*)",
-    "fr": "{PAGE}[FFED](*SPEAKER*)Dominion{SAUT}...Nul besoin, très haut! Cécité{SAUT}des yeux humains...(*OPTION*)"
+    "fr": "{PAGE}[FFED](*SPEAKER*)Dominion ...Nul besoin,{SAUT}très haut!{SAUT}Ces humains sont aveugles...(*OPTION*)"
   },
   {
     "id": "ETC.BIN:text:0331",
@@ -276,7 +276,7 @@
   {
     "id": "ETC.BIN:text:0347",
     "en": "{PAGE}[FFED](*SPEAKER*)Virtue{SAUT}...No need, high one! It is the{SAUT}blindness of human eyes...(*OPTION*)",
-    "fr": "{PAGE}[FFED](*SPEAKER*)Virtue{SAUT}...Nul besoin, très haut! Cécité{SAUT}des yeux humains...(*OPTION*)"
+    "fr": "{PAGE}[FFED](*SPEAKER*)Virtue ...Nul besoin,{SAUT}très haut!{SAUT}Ces humains sont aveugles...(*OPTION*)"
   },
   {
     "id": "ETC.BIN:text:0348",
@@ -344,7 +344,7 @@
   {
     "id": "ETC.BIN:text:0366",
     "en": "{PAGE}[FFED](*SPEAKER*)Power{SAUT}...No need, high one! It is the{SAUT}blindness of human eyes...(*OPTION*)",
-    "fr": "{PAGE}[FFED](*SPEAKER*)Power{SAUT}...Nul besoin, très haut! Cécité{SAUT}des yeux humains...(*OPTION*)"
+    "fr": "{PAGE}[FFED](*SPEAKER*)Power ...Nul besoin,{SAUT}très haut!{SAUT}Ces humains sont aveugles...(*OPTION*)"
   },
   {
     "id": "ETC.BIN:text:0367",
@@ -406,7 +406,7 @@
   {
     "id": "ETC.BIN:text:0385",
     "en": "{PAGE}[FFED](*SPEAKER*)Principality{SAUT}...No need, high one! It is the{SAUT}blindness of human eyes...(*OPTION*)",
-    "fr": "{PAGE}[FFED](*SPEAKER*)Principality{SAUT}...Nul besoin, très haut! Cécité{SAUT}des yeux humains...(*OPTION*)"
+    "fr": "{PAGE}[FFED](*SPEAKER*)Principality ...Nul besoin,{SAUT}très haut!{SAUT}Ces humains sont aveugles...(*OPTION*)"
   },
   {
     "id": "ETC.BIN:text:0386",
@@ -458,7 +458,7 @@
   {
     "id": "ETC.BIN:text:0402",
     "en": "{PAGE}[FFED](*SPEAKER*)Archangel{SAUT}...No need, high one! It is the{SAUT}blindness of human eyes...(*OPTION*)",
-    "fr": "{PAGE}[FFED](*SPEAKER*)Archangel{SAUT}...Nul besoin, très haut! Cécité{SAUT}des yeux humains...(*OPTION*)"
+    "fr": "{PAGE}[FFED](*SPEAKER*)Archangel ...Nul besoin,{SAUT}très haut!{SAUT}Ces humains sont aveugles...(*OPTION*)"
   },
   {
     "id": "ETC.BIN:text:0403",

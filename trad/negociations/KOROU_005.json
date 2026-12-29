@@ -57,7 +57,7 @@
   {
     "id": "KOROU.BIN:text:0415",
     "en": "   ...Seems you aren't all talk...(*RESPONSE*)",
-    "fr": "   ...On dirait que tu parles pas en vain...(*RESPONSE*)"
+    "fr": "   ...On dirait que c'est pas que du vent...(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0416",
@@ -72,7 +72,7 @@
   {
     "id": "KOROU.BIN:text:0418",
     "en": " Ho, ho! What an outrageous story! I can{SAUT}see why you're a good talker.(*RESPONSE*)",
-    "fr": " Ho, ho! Quelle histoire scandaleuse! Je{SAUT}vois pourquoi tu es bon bavard.(*RESPONSE*)"
+    "fr": " Ho, ho! Quelle histoire insensée!{SAUT}Tu as vraiment du bagou.(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0419",
@@ -132,7 +132,7 @@
   {
     "id": "KOROU.BIN:text:0430",
     "en": " Hohoho, I see through everything!(*RESPONSE*)",
-    "fr": " Hohoho, je vois tout à travers!(*RESPONSE*)"
+    "fr": " Hohoho, rien ne m'échappe!(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0431",
@@ -307,7 +307,7 @@
   {
     "id": "KOROU.BIN:text:0468",
     "en": "   Quit nitpickin'! You're just tryin' to{SAUT}find fault with everything!(*RESPONSE*)",
-    "fr": "   Arrête de chipoter! Tu cherches juste{SAUT}la faute en tout!(*RESPONSE*)"
+    "fr": "   Arrête de chipoter!{SAUT}Tu cherches la petite bête!(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0469",
@@ -317,7 +317,7 @@
   {
     "id": "KOROU.BIN:text:0470",
     "en": " Hey! Talkin' big is fine, but no lying!{SAUT}Lying is for lowlifes!(*RESPONSE*)",
-    "fr": " Hé! Parler haut, c'est bien, mais pas{SAUT}mentir! Mentir, c'est pour les minables!(*RESPONSE*)"
+    "fr": " Hé! Se vanter, c'est bien, mais pas{SAUT}mentir! Mentir, c'est pour les minables!(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0471",

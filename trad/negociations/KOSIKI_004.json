@@ -65,7 +65,7 @@
   {
     "id": "KOSIKI.BIN:text:0332",
     "en": "Sometimes the use of adequate force is{SAUT}desirable.(*RESPONSE*)",
-    "fr": "Parfois un usage de force suffisante{SAUT}est souhaitable.(*RESPONSE*)"
+    "fr": "Parfois, un peu de{SAUT}force est souhaitable.(*RESPONSE*)"
   },
   {
     "id": "KOSIKI.BIN:text:0333",
@@ -127,7 +127,7 @@
   {
     "id": "KOSIKI.BIN:text:0344",
     "en": " Methinks the space betwixt thy ears is{SAUT}vacant. I deal not with the ignorant!(*RESPONSE*)",
-    "fr": " Je crois l'espace entre tes oreilles{SAUT}vide. Je ne traite pas les ignorants!(*RESPONSE*)"
+    "fr": " Je crois bien vide l'espace entre tes{SAUT}oreilles. Je ne traite pas les ignorants!(*RESPONSE*)"
   },
   {
     "id": "KOSIKI.BIN:text:0345",
@@ -147,7 +147,7 @@
   {
     "id": "KOSIKI.BIN:text:0348",
     "en": "What a hopeless coward.(*RESPONSE*)",
-    "fr": "Quel lâche sans espoir.(*RESPONSE*)"
+    "fr": "Quel lâche incurable.(*RESPONSE*)"
   },
   {
     "id": "KOSIKI.BIN:text:0349",
@@ -303,7 +303,7 @@
   {
     "id": "KOSIKI.BIN:text:0388",
     "en": "   Thou art a conceited but honest child.(*RESPONSE*)",
-    "fr": "   Te voilà enfant vain mais honnête.(*RESPONSE*)",
+    "fr": "   Quel enfant vaniteux, mais honnête.(*RESPONSE*)",
     "_occurrences": 2
   },
   {
@@ -410,7 +410,7 @@
   {
     "id": "KOSIKI.BIN:text:0416",
     "en": "  I said only what was right...(*RESPONSE*)",
-    "fr": "  Je n'ai dit que le juste...(*RESPONSE*)"
+    "fr": "  Je n'ai dit que la vérité...(*RESPONSE*)"
   },
   {
     "id": "KOSIKI.BIN:text:0417",
@@ -465,7 +465,7 @@
   {
     "id": "KOSIKI.BIN:text:0436",
     "en": "Be that thy true intent? Thou canst{SAUT}remain calm only because thou knowest{SAUT}not the true fear of ghost stories...(*RESPONSE*)",
-    "fr": "Est-ce là ta vraie pensée? Tu restes{SAUT}calme parce que tu ignores la vraie{SAUT}peur qu'inspirent les récits d'ombres...(*RESPONSE*)"
+    "fr": "Est-ce là ta vraie pensée?{SAUT}Tu restes calme parce que tu ignores la{SAUT}vraie peur des histoires de fantômes...(*RESPONSE*)"
   },
   {
     "id": "KOSIKI.BIN:text:0437",

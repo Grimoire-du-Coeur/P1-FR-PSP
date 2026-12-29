@@ -62,7 +62,7 @@
   {
     "id": "WORM.BIN:text:0518",
     "en": " KRRR... ME AM AMAZING... BUT WAY{SAUT}YOU SAY IT IS SUSPICIOUS...(*RESPONSE*)",
-    "fr": " KRRR... MOI GÉNIAL... MAIS TON{SAUT}TON SEMBLE LOUCHE...(*RESPONSE*)"
+    "fr": " KRRR... MOI GÉNIAL... MAIS{SAUT}TA VOIX SEMBLE LOUCHE...(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0519",
@@ -112,7 +112,7 @@
   {
     "id": "WORM.BIN:text:0528",
     "en": "   ME POOR... MONEY MAKE WORLD GO{SAUT}ROUND AFTER ALL...{ATTENTE}",
-    "fr": "   MOI PAUVRE... ARGENT FAIT{SAUT}TOURNER MONDE, FINALEMENT...{ATTENTE}"
+    "fr": "   MOI PAUVRE... ARGENT FAIT{SAUT}TOURNER MONDE..., FINALEMENT...{ATTENTE}"
   },
   {
     "id": "WORM.BIN:text:0529",

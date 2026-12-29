@@ -242,7 +242,7 @@
   {
     "id": "KOROU.BIN:text:0252",
     "en": "{PAGE}It really makes the spirit flow over,{SAUT}even in an old fogey like me!(*RESPONSE*)",
-    "fr": "{PAGE}Ça fait vraiment déborder l'esprit,{SAUT}même chez un vieux croûton comme moi!(*RESPONSE*)"
+    "fr": "{PAGE}Ça fait chaud au coeur,{SAUT}même à un vieux croûton comme moi!(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0253",
@@ -317,7 +317,7 @@
   {
     "id": "KOROU.BIN:text:0267",
     "en": "{PAGE}Alright, to show my gratitude, I'll{SAUT}return the favor!(*OPTION*)",
-    "fr": "{PAGE}Bien, pour montrer ma gratitude, je{SAUT}te rends la faveur!(*OPTION*)"
+    "fr": "{PAGE}Bien, pour montrer ma gratitude,{SAUT}je te rends la pareille!(*OPTION*)"
   },
   {
     "id": "KOROU.BIN:text:0268",
@@ -382,7 +382,7 @@
   {
     "id": "KOROU.BIN:text:0280",
     "en": "   You ain't got the goods!? Anyone who'd{SAUT}negotiate without life stones is a real{SAUT}terror...(*RESPONSE*)",
-    "fr": "   Tu as pas la marchandise!? Qui{SAUT}négocierait sans pierres de vie est une{SAUT}vraie terreur...(*RESPONSE*)"
+    "fr": "   Tu as pas la marchandise!?{SAUT}Qui négocie sans pierre de{SAUT}vie est une vraie terreur...(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0281",
@@ -402,7 +402,7 @@
   {
     "id": "KOROU.BIN:text:0284",
     "en": "I ain't no profiteer, but I'd like a{SAUT}[FFF4] very much.(*OPTION*)",
-    "fr": "Je suis pas un profiteur, mais j'aimerais{SAUT}beaucoup un [FFF4].(*OPTION*)"
+    "fr": "Je suis pas un profiteur, mais j'aimerais{SAUT}beaucoup avoir ça: [FFF4].(*OPTION*)"
   },
   {
     "id": "KOROU.BIN:text:0285",

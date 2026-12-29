@@ -552,13 +552,13 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A5836",
     "en": " [FFF9] took damage.{FERME}",
-    "fr": " [FFF9] est touché.{FERME}",
+    "fr": " [FFF9] perd des HP.{FERME}",
     "max": 14
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2A5856",
     "en": " > [FFF9] was healed!{FERME}",
-    "fr": " > [FFF9] est soigné!{FERME}",
+    "fr": " > [FFF9] récupère!{FERME}",
     "max": 15
   },
   {

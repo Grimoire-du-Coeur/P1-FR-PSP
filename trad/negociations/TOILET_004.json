@@ -94,12 +94,12 @@
   {
     "id": "TOILET.BIN:resp:0257",
     "en": "Keep threatening(*RESPONSE*)[0A89]  ",
-    "fr": "Continue de menacer(*RESPONSE*)[0A89]"
+    "fr": "Continuer à menacer(*RESPONSE*)[0A89]"
   },
   {
     "id": "TOILET.BIN:resp:0267",
     "en": "Were you surprised?(*RESPONSE*)",
-    "fr": "T'as été surpris?(*RESPONSE*)",
+    "fr": "T'as été surprise?(*RESPONSE*)",
     "_occurrences": 2
   }
 ]

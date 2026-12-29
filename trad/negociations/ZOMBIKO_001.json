@@ -413,7 +413,7 @@
   {
     "id": "ZOMBIKO.BIN:text:0084",
     "en": "  What's with you!? Don't make fun of me{SAUT}just because I'm a zombie!(*RESPONSE*)",
-    "fr": "Ça va pas!? Te moque pas de moi juste{SAUT}parce que je suis un zombie!(*RESPONSE*)"
+    "fr": "Ça va pas!? Te moque pas de moi{SAUT}juste parce que je suis une zombie!(*RESPONSE*)"
   },
   {
     "id": "ZOMBIKO.BIN:text:0085",
@@ -428,7 +428,7 @@
   {
     "id": "ZOMBIKO.BIN:text:0087",
     "en": "   Just because I'm a zombie doesn't mean{SAUT}you can treat me like that...(*RESPONSE*)",
-    "fr": "C'est pas parce que je suis un zombie{SAUT}que tu peux me traiter comme ça...(*RESPONSE*)"
+    "fr": "C'est pas parce que je suis une zombie{SAUT}que tu peux me traiter comme ça...(*RESPONSE*)"
   },
   {
     "id": "ZOMBIKO.BIN:text:0088",

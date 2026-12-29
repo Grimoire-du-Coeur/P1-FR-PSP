@@ -2,7 +2,7 @@
   {
     "id": "KOROU.BIN:text:0507",
     "en": "What are you sayin'!? The world is all{SAUT}brother and sister, ain't we!?{ATTENTE}",
-    "fr": "Qu'est-ce que tu dis!? Le monde est{SAUT}tout frères et soeurs, non!?{ATTENTE}"
+    "fr": "Qu'est-ce que tu dis!?{SAUT}On est tous frères et soeurs, non!?{ATTENTE}"
   },
   {
     "id": "KOROU.BIN:text:0508",
@@ -112,7 +112,7 @@
   {
     "id": "KOROU.BIN:text:0529",
     "en": "I know that. I'm just happy to feel my{SAUT}heart throb for the first time in forever.(*RESPONSE*)",
-    "fr": "Je sais. Je suis juste heureux de sentir{SAUT}mon coeur battre pour la première fois.(*RESPONSE*)"
+    "fr": "Je sais. Je suis juste heureux de sentir{SAUT}mon coeur battre après tout ce temps.(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0530",
@@ -167,7 +167,7 @@
   {
     "id": "KOROU.BIN:text:0540",
     "en": "What's makin' that 'ding' sound? Is{SAUT}there a monk with a bell trapped in{SAUT}there...?(*RESPONSE*)",
-    "fr": "C'est quoi ce 'ding'? Il y a un moine{SAUT}avec une cloche enfermé là{SAUT}dedans...?(*RESPONSE*)"
+    "fr": "C'est quoi ce 'ding'?{SAUT}Il y a un moine avec une{SAUT}cloche enfermé là-dedans...?(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0541",

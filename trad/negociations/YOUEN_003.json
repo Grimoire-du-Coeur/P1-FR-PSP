@@ -242,7 +242,7 @@
   {
     "id": "YOUEN.BIN:text:0251",
     "en": "   Heehee... You have a [FFF4],{SAUT}don't you? That's what I want.(*OPTION*)",
-    "fr": "Hihi... Tu as un [FFF4],{SAUT}pas vrai? C'est ça que je veux.(*OPTION*)"
+    "fr": "Hihi... Tu as ça: [FFF4],{SAUT}pas vrai? C'est ça que je veux.(*OPTION*)"
   },
   {
     "id": "YOUEN.BIN:text:0252",

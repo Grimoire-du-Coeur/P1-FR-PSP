@@ -18,7 +18,7 @@
   {
     "id": "KOROU.BIN:text:0307",
     "en": "   Eh? I'm losin' interest here.(*RESPONSE*)",
-    "fr": "   Eh? Je perds mon intérêt, là.(*RESPONSE*)"
+    "fr": "   Eh? Je commence à m'ennuyer.(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0308",
@@ -50,7 +50,7 @@
   {
     "id": "KOROU.BIN:text:0313",
     "en": "Ho, ho! You want to hear the ramblings{SAUT}of an old man? Sure! I'll indulge ya.(*RESPONSE*)",
-    "fr": "Ho, ho! Tu veux entendre les radotages{SAUT}d'un vieux? Bien sûr! Je t'en régale.(*RESPONSE*)"
+    "fr": "Ho, ho! Tu veux entendre les radotages{SAUT}d'un vieux? Bien sûr! Régale-toi.(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0314",
@@ -160,7 +160,7 @@
   {
     "id": "KOROU.BIN:text:0335",
     "en": " Argh! What an unruly whippersnapper!{SAUT}Time to bring out the wooden spoon!(*RESPONSE*)",
-    "fr": " Argh! Quel galopin indiscipliné!{SAUT}Il est temps de sortir la cuillère!(*RESPONSE*)"
+    "fr": " Argh! Quel galopin indiscipliné!{SAUT}Il est temps de sortir le martinet!(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0336",
@@ -350,7 +350,7 @@
   {
     "id": "KOROU.BIN:text:0373",
     "en": " ...You're fine with men!? Well, in my{SAUT}day, that wouldn't fly...(*RESPONSE*)",
-    "fr": " ...Les hommes te vont!? Bon, de mon{SAUT}temps, ça passait pas...(*RESPONSE*)"
+    "fr": " ...Les hommes, ça te va!? Bon, de mon{SAUT}temps, ça passait pas...(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0374",

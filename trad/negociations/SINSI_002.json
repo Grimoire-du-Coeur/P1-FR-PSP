@@ -82,7 +82,7 @@
   {
     "id": "SINSI.BIN:text:0119",
     "en": "  Using such uncanny trickery... How{SAUT}alarming! You are far too dangerous![FFFD][6AFF][F500]  Ah, thank goodness! If you can continue{SAUT}to make such things appear, perhaps we{SAUT}could ride out this depression.(*RESPONSE*)",
-    "fr": "  User de tours si étranges... Quelle{SAUT}alarme! Vous êtes bien trop dangereux![FFFD][6AFF][F500]Ah, quel soulagement! Si vous savez{SAUT}faire paraître de telles choses, nous{SAUT}traverserons peut-être la crise.(*RESPONSE*)"
+    "fr": "  User de tours si étranges... C'est{SAUT}alarmant! Vous êtes bien trop dangereux![FFFD][6AFF][F500]Ah, quel soulagement! Si vous savez{SAUT}faire paraître de telles choses, nous{SAUT}traverserons peut-être la crise.(*RESPONSE*)"
   },
   {
     "id": "SINSI.BIN:text:0120",
@@ -377,7 +377,7 @@
   {
     "id": "SINSI.BIN:text:0178",
     "en": "   That is wonderful!(*RESPONSE*)",
-    "fr": "   Voilà merveilleux!(*RESPONSE*)"
+    "fr": "   Voilà qui est merveilleux!(*RESPONSE*)"
   },
   {
     "id": "SINSI.BIN:text:0179",
@@ -417,7 +417,7 @@
   {
     "id": "SINSI.BIN:text:0186",
     "en": " Why would you say that...? That's a{SAUT}bit fishy...(*RESPONSE*)",
-    "fr": " Pourquoi dire cela...? Voilà qui{SAUT}sent le louche...(*RESPONSE*)"
+    "fr": " Pourquoi dire cela...?{SAUT}Voilà qui est louche...(*RESPONSE*)"
   },
   {
     "id": "SINSI.BIN:text:0187",

@@ -77,7 +77,7 @@
   {
     "id": "BASKET.BIN:text:0116",
     "en": "  You the fool tryin' to step to a baller{SAUT}with crazy dunk action?[FFFD][64FF][F500]  I just like shootin' hoops... I don't{SAUT}know why you'd be after me...(*RESPONSE*)",
-    "fr": "  C'est toi le sot qui défie un basketteur{SAUT}au dunk de fou?[FFFD][64FF][F500]  J'aime juste jouer au panier... Je sais{SAUT}pas pourquoi tu m'en veux...(*RESPONSE*)"
+    "fr": "  C'est toi l'idiot qui défie{SAUT}un basketteur au dunk de fou?[FFFD][64FF][F500]  J'aime juste tirer au panier...{SAUT}Je sais pas pourquoi tu m'en veux...(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0117",
@@ -87,7 +87,7 @@
   {
     "id": "BASKET.BIN:text:0118",
     "en": "  You got a screw loose or somethin'!?[FFFD][66FF][F500] This guy's dangerous...(*RESPONSE*)",
-    "fr": "  Tu as un boulon qui manque ou quoi!?[FFFD][66FF][F500] Ce type est dangereux...(*RESPONSE*)"
+    "fr": "  Il te manque une case ou quoi!?[FFFD][66FF][F500] Ce type est dangereux...(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0119",

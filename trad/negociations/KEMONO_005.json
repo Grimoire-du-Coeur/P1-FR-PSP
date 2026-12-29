@@ -12,7 +12,7 @@
   {
     "id": "KEMONO.BIN:text:0410",
     "en": "  AWOOOO! ME REAL FUN! ME REALLY REALLY{SAUT}FUN!(*OPTION*)",
-    "fr": "  AWOOOO! MOI VRAI MARRANT!{SAUT}MOI VRAIMENT MARRANT!(*OPTION*)"
+    "fr": "  AWOOOO! MOI BIEN AMUSÉ!{SAUT}MOI VRAIMENT AMUSÉ!(*OPTION*)"
   },
   {
     "id": "KEMONO.BIN:text:0411",
@@ -32,7 +32,7 @@
   {
     "id": "KEMONO.BIN:text:0414",
     "en": "YOU INTERESTING! ME REALLY FUN!{SAUT}WE BEST FRIENDS!{ATTENTE}",
-    "fr": "TOI INTÉRESSANT! MOI VRAI MARRANT!{SAUT}NOUS GRANDS AMIS!{ATTENTE}"
+    "fr": "TOI INTÉRESSANT! MOI BIEN AMUSÉ!{SAUT}NOUS GRANDS AMIS!{ATTENTE}"
   },
   {
     "id": "KEMONO.BIN:text:0415",
@@ -293,7 +293,7 @@
   {
     "id": "KEMONO.BIN:text:0467",
     "en": "   THAT SONG... NO. ME NOT JUDGE. ME HAVE{SAUT}BAD FEELING.(*RESPONSE*)",
-    "fr": "   CE CHANT... NON. MOI PAS JUGER. MOI{SAUT}MAUVAIS PRESSENTI.(*RESPONSE*)"
+    "fr": "   CE CHANT... NON.{SAUT}MOI PAS JUGER. MOI INQUIET.(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0468",
@@ -373,17 +373,17 @@
   {
     "id": "KEMONO.BIN:text:0483",
     "en": " ME LIKE SUSHI! WE GET ALONG!(*RESPONSE*)",
-    "fr": " MOI AIMER SUSHI! NOUS BIEN VA!(*RESPONSE*)"
+    "fr": " MOI AIMER SUSHI! NOUS PAREILS!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0484",
     "en": "   ME LIKE HAMBURGER! WE GET ALONG!(*RESPONSE*)",
-    "fr": "   MOI AIMER HAMBURGER! NOUS BIEN VA!(*RESPONSE*)"
+    "fr": "   MOI AIMER HAMBURGER! NOUS PAREILS!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0485",
     "en": "   ME LIKE FRIED RICE! WE GET ALONG!(*RESPONSE*)",
-    "fr": "   MOI AIMER RIZ FRIT! NOUS BIEN ALLER!(*RESPONSE*)"
+    "fr": "   MOI AIMER RIZ FRIT! NOUS PAREILS!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0486",

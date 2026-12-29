@@ -12,7 +12,7 @@
   {
     "id": "ETC.BIN:text:0002",
     "en": "{PAGE}> Karma Pride has no intention of{SAUT}negotiating with humans!(*RESPONSE*)",
-    "fr": "{PAGE}> Karma Pride n'a aucune intention de{SAUT}négocier avec des humains!(*RESPONSE*)"
+    "fr": "{PAGE}> Orgueil n'a aucune intention de{SAUT}négocier avec des humains!(*RESPONSE*)"
   },
   {
     "id": "ETC.BIN:text:0003",
@@ -22,7 +22,7 @@
   {
     "id": "ETC.BIN:text:0004",
     "en": "{PAGE}> Karma Sloth yawned... It doesn't{SAUT}have the energy to negotiate!(*RESPONSE*)",
-    "fr": "{PAGE}> Karma Sloth a bâillé... Pas{SAUT}l'énergie de négocier!(*RESPONSE*)"
+    "fr": "{PAGE}> Paresse a bâillé... Pas{SAUT}l'énergie de négocier!(*RESPONSE*)"
   },
   {
     "id": "ETC.BIN:text:0005",
@@ -32,7 +32,7 @@
   {
     "id": "ETC.BIN:text:0006",
     "en": "{PAGE}> Karma Wrath prefers a heated battle{SAUT}to negotiations!(*RESPONSE*)",
-    "fr": "{PAGE}> Karma Wrath préfère un combat{SAUT}enflammé aux négociations!(*RESPONSE*)"
+    "fr": "{PAGE}> Colère préfère un combat{SAUT}enflammé aux négociations!(*RESPONSE*)"
   },
   {
     "id": "ETC.BIN:text:0007",
@@ -42,7 +42,7 @@
   {
     "id": "ETC.BIN:text:0008",
     "en": "{PAGE}> Karma Envy is jealous of someone,{SAUT}somewhere... Negotiations are{SAUT}impossible!(*RESPONSE*)",
-    "fr": "{PAGE}> Karma Envy jalouse quelqu'un,{SAUT}quelque part... Négociation{SAUT}impossible!(*RESPONSE*)"
+    "fr": "{PAGE}> Envie jalouse quelqu'un,{SAUT}quelque part... Négociation{SAUT}impossible!(*RESPONSE*)"
   },
   {
     "id": "ETC.BIN:text:0009",
@@ -52,7 +52,7 @@
   {
     "id": "ETC.BIN:text:0010",
     "en": "{PAGE}> Karma Greed seems to want something,{SAUT}but whatever that is, it's not a{SAUT}negotiation!(*RESPONSE*)",
-    "fr": "{PAGE}> Karma Greed semble vouloir quelque{SAUT}chose, mais quoi que ce soit, pas{SAUT}une négociation!(*RESPONSE*)"
+    "fr": "{PAGE}> Gourmandise semble vouloir quelque{SAUT}chose, mais quoi que ce soit, pas{SAUT}une négociation!(*RESPONSE*)"
   },
   {
     "id": "ETC.BIN:text:0011",
@@ -63,7 +63,7 @@
   {
     "id": "ETC.BIN:text:0012",
     "en": "{PAGE}> Karma Lust is lost in its own lewd{SAUT}fantasies! Negotiations are impossible!(*RESPONSE*)",
-    "fr": "{PAGE}> Karma Lust est perdu dans ses rêveries{SAUT}lubriques! Négociation impossible!(*RESPONSE*)"
+    "fr": "{PAGE}> Luxure se perd dans ses rêveries{SAUT}lubriques! Négociation impossible!(*RESPONSE*)"
   },
   {
     "id": "ETC.BIN:text:0014",

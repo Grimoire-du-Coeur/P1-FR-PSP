@@ -47,7 +47,7 @@
   {
     "id": "ZOMB_MAN.BIN:text:0109",
     "en": " Then go out with me! Ahurhurhur!(*RESPONSE*)",
-    "fr": " Alors sors avec moi! Arghrghrgh!(*RESPONSE*)"
+    "fr": " Alors sors avec moi! Ahurhurhur!(*RESPONSE*)"
   },
   {
     "id": "ZOMB_MAN.BIN:text:0110",
@@ -332,7 +332,7 @@
   {
     "id": "ZOMB_MAN.BIN:text:0166",
     "en": "   I wanna present to give to a girl.{SAUT}Gimme a [FFF4].(*OPTION*)",
-    "fr": "   J'veux un cadeau pour une fille.{SAUT}File-moi un [FFF4].(*OPTION*)"
+    "fr": "   J'veux un cadeau pour une fille.{SAUT}File-moi ça: [FFF4].(*OPTION*)"
   },
   {
     "id": "ZOMB_MAN.BIN:text:0167",

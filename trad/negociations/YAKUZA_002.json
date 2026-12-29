@@ -2,7 +2,7 @@
   {
     "id": "YAKUZA.BIN:text:0105",
     "en": "   I told ya kid, drug use is life abuse.(*RESPONSE*)",
-    "fr": "Je te l'ai dit, gamin: drogue = mort.(*RESPONSE*)"
+    "fr": "Je te l'ai dit, gamin: la drogue, ça tue.(*RESPONSE*)"
   },
   {
     "id": "YAKUZA.BIN:text:0106",
@@ -276,7 +276,7 @@
   {
     "id": "YAKUZA.BIN:text:0163",
     "en": "Well, I guess you can have this. Put it{SAUT}toward your training.(*OPTION*)",
-    "fr": "Bon, tu peux avoir ça. Mets-le dans{SAUT}ton entraînement.(*OPTION*)"
+    "fr": "Bon, tu peux avoir ça.{SAUT}Sers-t'en pour t'entraîner.(*OPTION*)"
   },
   {
     "id": "YAKUZA.BIN:text:0164",
@@ -291,7 +291,7 @@
   {
     "id": "YAKUZA.BIN:text:0166",
     "en": " Make the call! I wanna get outta here!(*OPTION*)",
-    "fr": "Passe l'appel! Je veux me tirer d'ici!(*OPTION*)"
+    "fr": "Décide-toi! Je veux me tirer d'ici!(*OPTION*)"
   },
   {
     "id": "YAKUZA.BIN:text:0167",
@@ -311,7 +311,7 @@
   {
     "id": "YAKUZA.BIN:text:0170",
     "en": "   Lawful guys should stay home and play{SAUT}Atlus games. I hear they're awesome.{SAUT}Put this toward your purchase.(*OPTION*)",
-    "fr": "Les gars réglos devraient rester chez eux{SAUT}jouer aux jeux Atlus. Il paraît que{SAUT}c'est génial. Mets ça dans l'achat.(*OPTION*)"
+    "fr": "Les gars réglos devraient rester chez{SAUT}eux jouer aux jeux Atlus. Il paraît que{SAUT}c'est génial. Voilà pour en acheter un.(*OPTION*)"
   },
   {
     "id": "YAKUZA.BIN:text:0171",
@@ -391,7 +391,7 @@
   {
     "id": "YAKUZA.BIN:text:0186",
     "en": "   [FFEB]Hey, I'm [FFF3]. I figured I{SAUT}could kill some time talkin' to you{SAUT}civvies.[FFFD][06FF][F500][FFEE]You look like you're pretty well-off!{SAUT}Share the wealth, would ya?[FFF1](*RESPONSE*)",
-    "fr": "[FFEB]Hé, moi c'est [FFF3]. Je me disais que{SAUT}je pouvais tuer le temps en causant{SAUT}avec vous, les civils.[FFFD][06FF][F500][FFEE]T'as l'air plutôt à l'aise!{SAUT}Partage la richesse, tu veux?[FFF1](*RESPONSE*)"
+    "fr": "[FFEB]Hé, moi c'est [FFF3]. Je me disais que{SAUT}je pouvais tuer le temps en causant{SAUT}avec vous, les civils.[FFFD][06FF][F500][FFEE]T'as l'air plutôt à l'aise!{SAUT}Partage un peu, tu veux?[FFF1](*RESPONSE*)"
   },
   {
     "id": "YAKUZA.BIN:text:0187",
@@ -451,7 +451,7 @@
   {
     "id": "YAKUZA.BIN:text:0198",
     "en": "   You're not quite enough to be one of my{SAUT}soldiers. You're too young to be messin'{SAUT}with yakuza.(*OPTION*)",
-    "fr": "T'es pas tout à fait assez pour être un{SAUT}de mes soldats. T'es trop jeune pour{SAUT}traîner avec les yakuzas.(*OPTION*)"
+    "fr": "T'as pas encore l'étoffe d'un{SAUT}de mes soldats. T'es trop jeune{SAUT}pour traîner avec les yakuzas.(*OPTION*)"
   },
   {
     "id": "YAKUZA.BIN:text:0199",

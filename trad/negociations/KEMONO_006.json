@@ -12,7 +12,7 @@
   {
     "id": "KEMONO.BIN:text:0511",
     "en": " ROAAAR! NOT WHAT ME ASKED! YOU WEIRD!(*RESPONSE*)",
-    "fr": " ROAAAR! PAS CE QUE MOI DEMANDÉ! TOI DRÔLE(*RESPONSE*)"
+    "fr": " ROAAAR! PAS CE QUE MOI DEMANDÉ! TOI DRÔLE!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0512",
@@ -42,7 +42,7 @@
   {
     "id": "KEMONO.BIN:text:0517",
     "en": "ME NO GET STORY! SO LONG!(*RESPONSE*)",
-    "fr": "MOI PAS PIGER CONTE! TROP LONG(*RESPONSE*)"
+    "fr": "MOI PAS PIGER CONTE! TROP LONG!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0518",
@@ -72,7 +72,7 @@
   {
     "id": "KEMONO.BIN:text:0523",
     "en": "ME JUST CALLED BORING GAG BORING...(*RESPONSE*)",
-    "fr": "MOI JUSTE DIT QUE BLAGUE ENNUI ÉTAIT ENNUI(*RESPONSE*)"
+    "fr": "MOI JUSTE DIT BLAGUE NULLE EST NULLE...(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0524",
@@ -202,7 +202,7 @@
   {
     "id": "KEMONO.BIN:text:0549",
     "en": " SO IT REAL? BUT YOU SMIRK. ME IRKED.(*RESPONSE*)",
-    "fr": " ALORS ÇA VRAI? MAIS TOI RICANER. MOI AGACÉ(*RESPONSE*)"
+    "fr": " ALORS ÇA VRAI? MAIS TOI RICANER. MOI AGACÉ.(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0550",
@@ -257,7 +257,7 @@
   {
     "id": "KEMONO.BIN:text:0560",
     "en": "  ME NO GET IT! IN END, ME HATE YOU!(*RESPONSE*)",
-    "fr": "  MOI PAS PIGER! AU FINAL, MOI HAÏR TOI(*RESPONSE*)"
+    "fr": "  MOI PAS PIGER! AU FINAL, MOI HAÏR TOI!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0561",
@@ -377,7 +377,7 @@
   {
     "id": "KEMONO.BIN:text:0584",
     "en": "   HMM... ME POOR... MONEY MAKE WORLD{SAUT}MOVE...(*RESPONSE*)",
-    "fr": "   HMM... MOI PAUVRE... ARGENT FAIT{SAUT}TOURNER MONDE(*RESPONSE*)"
+    "fr": "   HMM... MOI PAUVRE...{SAUT}ARGENT FAIT TOURNER MONDE...(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0585",
@@ -407,7 +407,7 @@
   {
     "id": "KEMONO.BIN:text:0590",
     "en": "  ME HAPPY! IT LOOK FUN WITH YOU!(*RESPONSE*)",
-    "fr": "  MOI CONTENT! ÇA AIR MARRANT AVEC TOI(*RESPONSE*)"
+    "fr": "  MOI CONTENT! ÇA AIR MARRANT AVEC TOI!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0591",
@@ -417,7 +417,7 @@
   {
     "id": "KEMONO.BIN:text:0592",
     "en": "  HMM... YOU HAVE EXPERIENCE...YOU NOT{SAUT}UNDERESTIMATE...{ATTENTE}",
-    "fr": "  HMM... TOI DE L'EXPÉRIENCE...TOI PAS{SAUT}SOUS-ESTIMER...{ATTENTE}"
+    "fr": "  HMM... TOI DE L'EXPÉRIENCE...{SAUT}TOI PAS SOUS-ESTIMER...{ATTENTE}"
   },
   {
     "id": "KEMONO.BIN:text:0593",
@@ -462,7 +462,7 @@
   {
     "id": "KEMONO.BIN:text:0601",
     "en": " ME NO TAKE THIS! ROAAAAAAAR!(*RESPONSE*)",
-    "fr": " MOI PAS ACCEPTER ÇA! ROAAAAAAAR(*RESPONSE*)"
+    "fr": " MOI PAS ACCEPTER ÇA! ROAAAAAAAR!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0602",

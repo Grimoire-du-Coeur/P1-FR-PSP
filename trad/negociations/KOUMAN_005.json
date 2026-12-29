@@ -2,12 +2,12 @@
   {
     "id": "KOUMAN.BIN:text:0408",
     "en": "Are you saying there are no consequences{SAUT}of lying to me? Quite brazen, girl!(*RESPONSE*)",
-    "fr": "Tu dis que mentir à moi n'a aucune{SAUT}conséquence? Quelle effronterie, fille!(*RESPONSE*)"
+    "fr": "Tu crois pouvoir me mentir sans{SAUT}conséquence? Quelle effronterie, fille!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0409",
     "en": "   Ah, good girl. You're nice and honest.(*RESPONSE*)",
-    "fr": "   Ah, bonne fille. Tu es honnête.(*RESPONSE*)"
+    "fr": "   Ah, brave fille. Tu es honnête.(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0410",
@@ -37,7 +37,7 @@
   {
     "id": "KOUMAN.BIN:text:0415",
     "en": "   Hmm... They say humility is a virtue,{SAUT}do they not?(*RESPONSE*)",
-    "fr": "   Hmm... On dit l'humilité une vertu,{SAUT}n'est-ce pas?(*RESPONSE*)"
+    "fr": "   Hmm... On dit que l'humilité{SAUT}est une vertu, n'est-ce pas?(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0416",
@@ -77,7 +77,7 @@
   {
     "id": "KOUMAN.BIN:text:0423",
     "en": "   You freak! It may be fine for you,{SAUT}but not with me!(*RESPONSE*)",
-    "fr": "   Espèce de monstre! Ça te va peut-être,{SAUT}mais pas avec moi!(*RESPONSE*)"
+    "fr": "   Espèce de monstre! Ça te convient{SAUT}peut-être, mais pas à moi!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0424",
@@ -157,7 +157,7 @@
   {
     "id": "KOUMAN.BIN:text:0439",
     "en": "F-Fool! Don't poke me!(*RESPONSE*)",
-    "fr": "S-Sot! Ne me pique pas!(*RESPONSE*)"
+    "fr": "S-Sot! Ne me touche pas!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0440",
@@ -282,7 +282,7 @@
   {
     "id": "KOUMAN.BIN:text:0464",
     "en": "   Trying to get on my good side, you{SAUT}temporizing human!? I dislike your kind!(*RESPONSE*)",
-    "fr": "   Tu tentes de m'avoir à la bonne,{SAUT}humain temporisateur!? Je hais ton espèce!(*RESPONSE*)"
+    "fr": "   Tu tentes de m'amadouer, humain{SAUT}temporisateur!? Je hais ton espèce!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0465",
@@ -342,7 +342,7 @@
   {
     "id": "KOUMAN.BIN:text:0476",
     "en": "   Only a fool would ignore a warning{SAUT}issued by me! Taste my wrath!(*RESPONSE*)",
-    "fr": "   Seul un sot ignorerait un avis{SAUT}de ma part! Goûte mon courroux!(*RESPONSE*)"
+    "fr": "   Seul un sot ignorerait un avertissement{SAUT}de ma part! Goûte mon courroux!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0477",
@@ -367,7 +367,7 @@
   {
     "id": "KOUMAN.BIN:text:0481",
     "en": "   Huahaha, I already know that.{SAUT}You're not even worth enslaving.(*RESPONSE*)",
-    "fr": "   Huahaha, je le sais déjà.{SAUT}Tu ne vaux même pas d'être asservi.(*RESPONSE*)"
+    "fr": "   Huahaha, je le sais déjà.{SAUT}Tu ne mérites même pas d'être asservi.(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0482",
@@ -392,7 +392,7 @@
   {
     "id": "KOUMAN.BIN:text:0486",
     "en": "  Huahaha! Cry! Tormenting inferior beings{SAUT}is both a hobby and a prvilege of the{SAUT}superior!(*RESPONSE*)",
-    "fr": "  Huahaha! Pleure! Tourmenter les vils{SAUT}est un loisir et un privilège{SAUT}du supérieur!(*RESPONSE*)"
+    "fr": "  Huahaha! Pleure! Tourmenter{SAUT}les faibles est un loisir et{SAUT}un privilège du supérieur!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0487",

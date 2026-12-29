@@ -12,12 +12,12 @@
   {
     "id": "KOUMAN.BIN:text:0204",
     "en": "   Muahaha! Well, I AM larger than life.{SAUT}Don't be so scared.(*RESPONSE*)",
-    "fr": "   Muahaha! Bon, je SUIS plus grand que{SAUT}la vie. N'aie pas si peur.(*RESPONSE*)"
+    "fr": "   Muahaha! Bon, je SUIS hors{SAUT}du commun. N'aie pas si peur.(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0205",
     "en": "  With fear comes respect, and I command{SAUT}both! That is reason.(*RESPONSE*)",
-    "fr": "  La peur amène le respect, et je commande{SAUT}les deux! Voilà la raison.(*RESPONSE*)"
+    "fr": "  La peur amène le respect,{SAUT}et j'inspire les deux! Voilà la raison.(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0206",
@@ -122,7 +122,7 @@
   {
     "id": "KOUMAN.BIN:text:0226",
     "en": "  Huahaha, siding with you could prove{SAUT}interesting...(*OPTION*)",
-    "fr": "  Huahaha, ton côté pourrait{SAUT}s'avérer intéressant...(*OPTION*)"
+    "fr": "  Huahaha, te suivre{SAUT}pourrait être amusant...(*OPTION*)"
   },
   {
     "id": "KOUMAN.BIN:text:0227",
@@ -147,7 +147,7 @@
   {
     "id": "KOUMAN.BIN:text:0231",
     "en": "In times like this, you are damned if{SAUT}you do and damned if you don't.(*OPTION*)",
-    "fr": "En de tels moments, on est damné si on{SAUT}le fait et damné si on ne le fait pas.(*OPTION*)"
+    "fr": "En de tels moments,{SAUT}quoi qu'on fasse, on est perdant.(*OPTION*)"
   },
   {
     "id": "KOUMAN.BIN:text:0232",
@@ -253,7 +253,7 @@
   {
     "id": "KOUMAN.BIN:text:0253",
     "en": "{PAGE}Still... An inferior being reaching out{SAUT}for my attention...Wise or foolhardy?{SAUT}We shall soon see.[FFFD][74FF][F500][FFED]Hmph! If it isn't a merry band of{SAUT}inferior creatures!{ATTENTE}",
-    "fr": "{PAGE}Pourtant... Un être inférieur qui réclame{SAUT}mon attention...Sage ou téméraire?{SAUT}Nous le verrons bientôt.[FFFD][74FF][F500][FFED]Hmph! Voilà une joyeuse bande de{SAUT}créatures inférieures!{ATTENTE}"
+    "fr": "{PAGE}Pourtant... Un être inférieur qui réclame{SAUT}mon attention... Sage ou téméraire?{SAUT}Nous le verrons bientôt.[FFFD][74FF][F500][FFED]Hmph! Voilà une joyeuse bande de{SAUT}créatures inférieures!{ATTENTE}"
   },
   {
     "id": "KOUMAN.BIN:text:0254",
@@ -299,7 +299,7 @@
   {
     "id": "KOUMAN.BIN:text:0262",
     "en": "{PAGE}Though you are inferior, you would make{SAUT}a sufficient henchman. Not bad at all.(*RESPONSE*)",
-    "fr": "{PAGE}Bien qu'inférieur, tu ferais un{SAUT}suffisant homme de main. Pas mal du tout.(*RESPONSE*)"
+    "fr": "{PAGE}Bien qu'inférieur, tu ferais un homme{SAUT}de main convenable. Pas mal du tout.(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0264",
@@ -329,7 +329,7 @@
   {
     "id": "KOUMAN.BIN:text:0269",
     "en": "   [FFED]Ha! To think it was an inferior human!{SAUT}Fools who stand up to us, despite their{SAUT}weakness!{ATTENTE}",
-    "fr": "   [FFED]Ha! Penser que c'était un humain vil!{SAUT}Des sots qui nous tiennent tête,{SAUT}malgré leur faiblesse!{ATTENTE}"
+    "fr": "   [FFED]Ha! Penser que c'était un vil humain!{SAUT}Des sots qui nous tiennent tête,{SAUT}malgré leur faiblesse!{ATTENTE}"
   },
   {
     "id": "KOUMAN.BIN:text:0270",
@@ -400,7 +400,7 @@
   {
     "id": "KOUMAN.BIN:text:0284",
     "en": "   Muahahaha! You are incredibly interesting{SAUT}for a human!(*OPTION*)",
-    "fr": "   Muahahaha! Tu es incroyablement curieux{SAUT}pour un humain!(*OPTION*)"
+    "fr": "   Muahahaha! Tu es fort{SAUT}intéressant pour un humain!(*OPTION*)"
   },
   {
     "id": "KOUMAN.BIN:text:0285",
@@ -425,7 +425,7 @@
   {
     "id": "KOUMAN.BIN:text:0289",
     "en": "Muahaha! You are interesting! A diamond{SAUT}among the rough stones of lowly humans!{ATTENTE}",
-    "fr": "Muahaha! Tu es curieux! Un diamant parmi{SAUT}les cailloux des vils humains!{ATTENTE}"
+    "fr": "Muahaha! Tu m'intrigues! Un diamant{SAUT}parmi les cailloux des vils humains!{ATTENTE}"
   },
   {
     "id": "KOUMAN.BIN:text:0290",
@@ -480,7 +480,7 @@
   {
     "id": "KOUMAN.BIN:text:0300",
     "en": "   You came into a negotiation without any{SAUT}money...? How absurd! The poor can die!(*RESPONSE*)",
-    "fr": "   Tu es venu négocier sans argent...?{SAUT}Absurde! Les pauvres peuvent mourir!(*RESPONSE*)"
+    "fr": "   Tu es venu négocier sans argent...?{SAUT}Absurde! Que meurent les pauvres!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0301",
@@ -501,6 +501,6 @@
   {
     "id": "KOUMAN.BIN:text:0304",
     "en": "Hmm... Even meager ones like you should{SAUT}have a life stone. Present one to me.(*OPTION*)",
-    "fr": "Hmm... Même les maigres comme toi{SAUT}devraient avoir une pierre de vie. Donne.(*OPTION*)"
+    "fr": "Hmm... Même les miséreux comme toi{SAUT}devraient avoir une pierre de vie. Donne.(*OPTION*)"
   }
 ]

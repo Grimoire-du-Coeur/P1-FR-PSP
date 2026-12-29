@@ -22,7 +22,7 @@
   {
     "id": "KOROU.BIN:text:0004",
     "en": "  Ho ho! I'm like a stone wall. You{SAUT}couldn't break me if ya tried![FFFD][03FF][F500] Argh! It don't take much to rough up{SAUT}you high-spirited youths! Ya got no{SAUT}backbone![FFFD][04FF][F500]   I got my pride too! My back may be{SAUT}givin' out, but I accept your challenge!(*RESPONSE*)",
-    "fr": "  Ho ho! Je suis un mur de pierre. Tu{SAUT}me briserais pas en essayant![FFFD][03FF][F500] Argh! Il en faut peu pour bousculer{SAUT}des jeunes fougueux! Vous avez pas{SAUT}de colonne![FFFD][04FF][F500]   J'ai ma fierté aussi! Mon dos lâche,{SAUT}mais j'accepte ton défi!(*RESPONSE*)"
+    "fr": "  Ho ho! Je suis un mur de pierre. Tu{SAUT}me briserais pas en essayant![FFFD][03FF][F500] Argh! Il en faut peu pour{SAUT}bousculer des jeunes fougueux!{SAUT}Vous avez pas de cran![FFFD][04FF][F500]   J'ai ma fierté aussi! Mon dos lâche,{SAUT}mais j'accepte ton défi!(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0005",
@@ -103,7 +103,7 @@
   {
     "id": "KOROU.BIN:text:0020",
     "en": "  Everything you're sayin' is a baseless{SAUT}lie! Nothin' worse than youngsters{SAUT}lyin' through their teeth!(*RESPONSE*)",
-    "fr": "  Tout ce que tu dis est un mensonge{SAUT}sans fond! Rien de pire qu'un jeune{SAUT}qui menti comme il respire!(*RESPONSE*)"
+    "fr": "  Tout ce que tu dis est pur mensonge!{SAUT}Rien de pire qu'un jeune{SAUT}qui ment comme il respire!(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0021",
@@ -163,7 +163,7 @@
   {
     "id": "KOROU.BIN:text:0032",
     "en": "   What's with that act? It's downright{SAUT}colorless! Do something about it![FFFD][1CFF][F500]   Ho ho... My stomach's all unsettled...(*RESPONSE*)",
-    "fr": "   C'est quoi ce numéro? C'est carrément{SAUT}incolore! Fais quelque chose![FFFD][1CFF][F500]   Ho ho... J'ai l'estomac tout retourné...(*RESPONSE*)"
+    "fr": "   C'est quoi ce numéro? C'est{SAUT}carrément fade! Fais quelque chose![FFFD][1CFF][F500]   Ho ho... J'ai l'estomac tout retourné...(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0033",
@@ -173,7 +173,7 @@
   {
     "id": "KOROU.BIN:text:0034",
     "en": "   Heh! You're a fun fella. That's a life{SAUT}worth livin'.(*RESPONSE*)",
-    "fr": "   Hé! Tu es un drôle de type. Voilà une{SAUT}vie qui valait d'être vécue.(*RESPONSE*)"
+    "fr": "   Hé! Tu es un drôle de type.{SAUT}Voilà une vie qui vaut d'être vécue.(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0035",
@@ -268,7 +268,7 @@
   {
     "id": "KOROU.BIN:text:0053",
     "en": " Sarcasm, eh!? You've got a mean spirit,{SAUT}human! I'll knock some sense into ya![FFFD][2EFF][F500]Ho, ho! You agree, don't ya? I may be{SAUT}old, but I'm still a [FFF0].(*RESPONSE*)",
-    "fr": " Du sarcasme, hein!? Tu as l'esprit{SAUT}méchant, humain! Je vais te remettre![FFFD][2EFF][F500]Ho, ho! Tu es d'accord, hein? Je suis{SAUT}vieux, mais toujours un [FFF0].(*RESPONSE*)"
+    "fr": " Du sarcasme, hein!? Tu as l'esprit{SAUT}méchant, humain! Je vais t'apprendre![FFFD][2EFF][F500]Ho, ho! Tu es d'accord, hein? Je suis{SAUT}vieux, mais toujours un [FFF0].(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0054",
@@ -293,7 +293,7 @@
   {
     "id": "KOROU.BIN:text:0058",
     "en": "  Ho ho! I'm like a stone wall. You{SAUT}couldn't break me if ya tried![FFFD][33FF][F500] Argh! It don't take much to rough up{SAUT}you high-spirited youths! Ya got no{SAUT}backbone![FFFD][34FF][F500]   I got my pride too! My back may be{SAUT}givin' out, but I accept your challenge!(*RESPONSE*)",
-    "fr": "  Ho ho! Je suis un mur de pierre. Tu{SAUT}me briserais pas en essayant![FFFD][33FF][F500] Argh! Il en faut peu pour bousculer{SAUT}des jeunes fougueux! Vous avez pas{SAUT}de colonne![FFFD][34FF][F500]   J'ai ma fierté aussi! Mon dos lâche,{SAUT}mais j'accepte ton défi!(*RESPONSE*)"
+    "fr": "  Ho ho! Je suis un mur de pierre. Tu{SAUT}me briserais pas en essayant![FFFD][33FF][F500] Argh! Il en faut peu pour{SAUT}bousculer des jeunes fougueux!{SAUT}Vous avez pas de cran![FFFD][34FF][F500]   J'ai ma fierté aussi! Mon dos lâche,{SAUT}mais j'accepte ton défi!(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0060",
@@ -318,7 +318,7 @@
   {
     "id": "KOROU.BIN:text:0064",
     "en": "I'd heard you humans were two-faced, but{SAUT}I never imagined this. How many faces{SAUT}you got, anyway?[FFFD][39FF][F500]  Everything you're sayin' is a baseless{SAUT}lie! Nothin' worse than youngsters{SAUT}lyin' through their teeth![FFFD][3AFF][F500] Argh! Your story's got more holes than{SAUT}swiss cheese! I won't fall for that{SAUT}malarky!(*RESPONSE*)",
-    "fr": "On m'avait dit les humains à double{SAUT}visage, mais jamais imaginé ça. T'en{SAUT}as combien, au fait?[FFFD][39FF][F500]  Tout ce que tu dis est un mensonge{SAUT}sans fond! Rien de pire qu'un jeune{SAUT}qui menti comme il respire![FFFD][3AFF][F500] Argh! Ton histoire a plus de trous{SAUT}qu'un gruyère! Je gobe pas ces{SAUT}sornettes!(*RESPONSE*)"
+    "fr": "On m'avait dit les humains à double{SAUT}visage, mais jamais imaginé ça. T'en{SAUT}as combien, au fait?[FFFD][39FF][F500]  Tout ce que tu dis est pur mensonge!{SAUT}Rien de pire qu'un jeune{SAUT}qui ment comme il respire![FFFD][3AFF][F500] Argh! Ton histoire a plus de trous{SAUT}qu'un gruyère! Je gobe pas ces{SAUT}sornettes!(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0065",
@@ -333,7 +333,7 @@
   {
     "id": "KOROU.BIN:text:0067",
     "en": " That story was downright eerie. Why do{SAUT}human girls like those kinda stories?[FFFD][46FF][F500] Boy, that story really curdles my blood.{SAUT}...The world's a scary place.(*RESPONSE*)",
-    "fr": " Cette histoire était carrément sinistre.{SAUT}Pourquoi les filles aiment ces trucs?[FFFD][46FF][F500] Mon gars, cette histoire me glace le{SAUT}sang. ...Le monde est effrayant.(*RESPONSE*)"
+    "fr": " Cette histoire était carrément sinistre.{SAUT}Pourquoi les filles aiment ces trucs?[FFFD][46FF][F500] Eh ben, cette histoire me glace le{SAUT}sang. ...Le monde est effrayant.(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0068",
@@ -393,7 +393,7 @@
   {
     "id": "KOROU.BIN:text:0079",
     "en": "Argh! Now I'm mad! You reckon you got{SAUT}bite to back up that bark, kid!?[FFFD][52FF][F500]   What a rude li'l lady! Looks like it's{SAUT}time to put ya over my knee!(*RESPONSE*)",
-    "fr": "Argh! Là je suis fâché! Tu crois avoir{SAUT}la morsure derrière l'aboiement!?[FFFD][52FF][F500]   Quelle petite impolie! On dirait qu'il{SAUT}est temps de te mettre sur mes genoux!(*RESPONSE*)"
+    "fr": "Argh! Là je suis fâché! Tu aboies,{SAUT}mais tu mords aussi, gamine!?[FFFD][52FF][F500]   Quelle petite impolie! On dirait{SAUT}qu'il te faut une bonne correction!(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0080",
@@ -418,12 +418,12 @@
   {
     "id": "KOROU.BIN:text:0084",
     "en": "Ho ho! Well, they do say love transcends{SAUT}age, don't they? Guess it's true![FFFD][56FF][F500]   The wheel of fortune gives most everyone{SAUT}their chance. You just gotta be patient.(*RESPONSE*)",
-    "fr": "Ho ho! On dit que l'amour n'a pas d'âge,{SAUT}non? J'imagine que c'est vrai![FFFD][56FF][F500]   La roue de la fortune donne sa chance{SAUT}à presque tout le monde. Sois patient.(*RESPONSE*)"
+    "fr": "Ho ho! On dit que l'amour n'a pas d'âge,{SAUT}non? J'imagine que c'est vrai![FFFD][56FF][F500]   La roue de la fortune donne sa chance{SAUT}à presque tout le monde. Sois patiente.(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0085",
     "en": "  Hey now, you'll get your slice of the{SAUT}pie someday. No sense cryin' about it.[FFFD][57FF][F500] Argh! You've come of age, haven't ya?{SAUT}Stop clingin' to yer elders! You need{SAUT}to be independent![FFFD][58FF][F500]   I don't wanna hear it! Whinin' about{SAUT}things won't change anything!(*RESPONSE*)",
-    "fr": "  Allons, tu auras ta part du gâteau{SAUT}un jour. Pas la peine d'en pleurer.[FFFD][57FF][F500] Argh! Tu es en âge, non? Arrête de{SAUT}t'accrocher à tes aînés! Il te faut{SAUT}être indépendant![FFFD][58FF][F500]   Je veux rien entendre! Se plaindre{SAUT}ne change rien!(*RESPONSE*)"
+    "fr": "  Allons, tu auras ta part du gâteau{SAUT}un jour. Pas la peine d'en pleurer.[FFFD][57FF][F500] Argh! Tu es en âge, non?{SAUT}Arrête de t'accrocher à tes aînés!{SAUT}Il te faut être indépendante![FFFD][58FF][F500]   Je veux rien entendre! Se plaindre{SAUT}ne change rien!(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0086",
@@ -438,12 +438,12 @@
   {
     "id": "KOROU.BIN:text:0088",
     "en": "  Argh! You tryin' to put the pressure on{SAUT}me!? You're a little uppity for my{SAUT}tastes!(*RESPONSE*)",
-    "fr": "  Argh! Tu essaies de me mettre la{SAUT}pression!? Tu es un peu trop insolent{SAUT}à mon goût!(*RESPONSE*)"
+    "fr": "  Argh! Tu essaies de me mettre{SAUT}la pression!? Tu me manques{SAUT}un peu trop de respect!(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0089",
     "en": " Argh! I've got my pride to consider!{SAUT}I won't lose to a young'un like you![FFFD][5BFF][F500]Wh-What...? I'm just an old man who's{SAUT}about outta fuel...(*RESPONSE*)",
-    "fr": " Argh! J'ai ma fierté à considérer!{SAUT}Je perdrai pas contre un jeune![FFFD][5BFF][F500]Qu-Quoi...? Je suis juste un vieux{SAUT}qui n'a presque plus de carburant...(*RESPONSE*)"
+    "fr": " Argh! J'ai ma fierté, moi!{SAUT}Je perdrai pas contre un jeune![FFFD][5BFF][F500]Qu-Quoi...? Je suis juste un vieux{SAUT}qui n'a presque plus de carburant...(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0090",
@@ -493,7 +493,7 @@
   {
     "id": "KOROU.BIN:text:0099",
     "en": "  Wh-What, all of a sudden you... Boy,{SAUT}human girls are all kinds of scary.(*RESPONSE*)",
-    "fr": "  Qu-Quoi, d'un coup tu... Mon gars, les{SAUT}filles humaines font toutes peur.(*RESPONSE*)"
+    "fr": "  Qu-Quoi, d'un coup tu... Eh ben,{SAUT}les filles humaines font toutes peur.(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0100",

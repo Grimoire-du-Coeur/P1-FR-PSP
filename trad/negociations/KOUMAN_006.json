@@ -7,7 +7,7 @@
   {
     "id": "KOUMAN.BIN:text:0509",
     "en": "I was a fool to expect something from{SAUT}one all the more foolish! I have no{SAUT}business with frolicing fools!(*RESPONSE*)",
-    "fr": "J'étais sot d'attendre d'un plus sot{SAUT}encore! Je n'ai pas affaire aux{SAUT}sots qui gambadent!(*RESPONSE*)"
+    "fr": "J'étais sot d'attendre mieux d'un{SAUT}plus sot que moi! Je n'ai pas{SAUT}affaire aux sots qui gambadent!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0510",
@@ -47,7 +47,7 @@
   {
     "id": "KOUMAN.BIN:text:0517",
     "en": "  Hmph! A race of liars to this day...{SAUT}I pray for your expedient extinction...(*RESPONSE*)",
-    "fr": "  Hmph! Une race de menteurs à ce jour...{SAUT}Je prie pour ton extinction rapide...(*RESPONSE*)"
+    "fr": "  Hmph! Toujours une race de menteurs...{SAUT}Je prie pour ton extinction rapide...(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0518",
@@ -92,7 +92,7 @@
   {
     "id": "KOUMAN.BIN:text:0526",
     "en": " Hmmm... I am not so feeble-minded that{SAUT}I would wonder about being regarded as{SAUT}a wonder.(*RESPONSE*)",
-    "fr": " Hmmm... Je n'ai pas l'esprit si débile{SAUT}que je m'étonne d'être tenu pour{SAUT}une merveille.(*RESPONSE*)"
+    "fr": " Hmmm... Je n'ai pas l'esprit{SAUT}si faible que je m'étonne{SAUT}d'être tenu pour une merveille.(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0527",
@@ -152,7 +152,7 @@
   {
     "id": "KOUMAN.BIN:text:0538",
     "en": " You are but a child! Humans are{SAUT}premature beings!(*RESPONSE*)",
-    "fr": " Tu n'es qu'une enfant! Les humains sont{SAUT}des êtres prématurés!(*RESPONSE*)"
+    "fr": " Tu n'es qu'une enfant!{SAUT}Les humains sont des êtres immatures!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0539",
@@ -227,12 +227,12 @@
   {
     "id": "KOUMAN.BIN:text:0553",
     "en": "  What a foolish girl! An invitation from{SAUT}me alone is an honor most high!(*RESPONSE*)",
-    "fr": "  Quelle sotte fille! Une invitation de{SAUT}moi seul est le plus haut des honneurs!(*RESPONSE*)"
+    "fr": "  Quelle sotte fille! Une invitation de{SAUT}ma part est le plus haut des honneurs!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0554",
     "en": "Hmph... you deny me that voraciously...(*RESPONSE*)",
-    "fr": "Hmph... tu me refuses si voracement...(*RESPONSE*)"
+    "fr": "Hmph... tu me refuses avec tant d'ardeur...(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0555",
@@ -287,7 +287,7 @@
   {
     "id": "KOUMAN.BIN:text:0565",
     "en": " Ha... The world must be coming to an{SAUT}end if the rocks are getting angry.(*RESPONSE*)",
-    "fr": " Ha... Le monde doit finir si les{SAUT}cailloux se fâchent.(*RESPONSE*)"
+    "fr": " Ha... C'est la fin du monde{SAUT}si les cailloux se fâchent.(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0566",
@@ -427,7 +427,7 @@
   {
     "id": "KOUMAN.BIN:text:0593",
     "en": " Muahaha, the desperate expressions of{SAUT}the weak are so enjoyable! The pleas{SAUT}for one's life are pure bliss!(*RESPONSE*)",
-    "fr": " Muahaha, les mines désespérées des{SAUT}faibles sont si plaisantes! Les appels{SAUT}à la vie sont pure félicité!(*RESPONSE*)"
+    "fr": " Muahaha, les mines désespérées{SAUT}des faibles sont si plaisantes!{SAUT}Les entendre supplier est pure félicité!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0594",
@@ -438,7 +438,7 @@
   {
     "id": "KOUMAN.BIN:text:0595",
     "en": " Those offensive words are born of{SAUT}ignorance. I'll let it go, this time.(*RESPONSE*)",
-    "fr": " Ces mots offensants naissent de{SAUT}l'ignorance. Je passe, cette fois.(*RESPONSE*)"
+    "fr": " Ces mots offensants naissent de{SAUT}l'ignorance. Passons, pour cette fois.(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0596",
@@ -463,7 +463,7 @@
   {
     "id": "KOUMAN.BIN:text:0600",
     "en": "  How elaborate... Hmph. I suppose you may{SAUT}occupy a corner of my memory.(*RESPONSE*)",
-    "fr": "  Quelle recherche... Hmph. Tu peux{SAUT}occuper un coin de ma mémoire.(*RESPONSE*)"
+    "fr": "  Quelle mise en scène... Hmph. Tu peux{SAUT}occuper un coin de ma mémoire.(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0601",
@@ -473,7 +473,7 @@
   {
     "id": "KOUMAN.BIN:text:0602",
     "en": "   Hmmm... Awakening... Hm. That is a{SAUT}difficult question. You've made me{SAUT}reconsider, inferior girl!(*RESPONSE*)",
-    "fr": "   Hmmm... L'éveil... Hm. Voilà une{SAUT}question ardue. Tu m'as fait{SAUT}reconsidérer, fille inférieure!(*RESPONSE*)"
+    "fr": "   Hmmm... L'éveil... Hm.{SAUT}Voilà une question ardue. Tu m'as{SAUT}fait réfléchir, fille inférieure!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0603",

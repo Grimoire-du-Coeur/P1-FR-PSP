@@ -12,7 +12,7 @@
   {
     "id": "KYOUKI.BIN:text:0106",
     "en": "  Hmm, you're crazy to ignore me! You're{SAUT}not afraid of the consequences?[FFFD][5DFF][F500]   Tch, what a snob! You sayin' I'm not{SAUT}even worth negotiating with!?(*RESPONSE*)",
-    "fr": "  Hmm, t'es fou de m'ignorer! T'as pas{SAUT}peur des conséquences?[FFFD][5DFF][F500]Tss, quel snob! Tu dis que j'vaux même{SAUT}pas la peine d'être négocié!?(*RESPONSE*)"
+    "fr": "  Hmm, t'es fou de m'ignorer! T'as pas{SAUT}peur des conséquences?[FFFD][5DFF][F500]Tss, quel snob! Tu dis que{SAUT}j'vaux même pas une négociation!?(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0107",
@@ -27,7 +27,7 @@
   {
     "id": "KYOUKI.BIN:text:0109",
     "en": "  Hmm, you're crazy to ignore me! You're{SAUT}not afraid of the consequences?[FFFD][60FF][F500]   Tch, what a snob! You sayin' I'm not{SAUT}even worth negotiating with!?(*RESPONSE*)",
-    "fr": "  Hmm, t'es fou de m'ignorer! T'as pas{SAUT}peur des conséquences?[FFFD][60FF][F500]Tss, quel snob! Tu dis que j'vaux même{SAUT}pas la peine d'être négocié!?(*RESPONSE*)"
+    "fr": "  Hmm, t'es fou de m'ignorer! T'as pas{SAUT}peur des conséquences?[FFFD][60FF][F500]Tss, quel snob! Tu dis que{SAUT}j'vaux même pas une négociation!?(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0110",
@@ -37,7 +37,7 @@
   {
     "id": "KYOUKI.BIN:text:0111",
     "en": "  Why you so down? I don't know what{SAUT}happened, but cheer up, okay?[FFFD][62FF][F500] Sounds like you're pretty sure of{SAUT}yourself! Better not let it go to your{SAUT}head, or you'll regret it!(*RESPONSE*)",
-    "fr": "  Pourquoi t'es si abattu? J'sais pas{SAUT}ce qui s'est passé, mais courage.[FFFD][62FF][F500]T'as l'air sacrément sûr de toi!{SAUT}Gonfle pas trop la tête, tu vas{SAUT}le regretter!(*RESPONSE*)"
+    "fr": "  Pourquoi t'es si abattu? J'sais pas{SAUT}ce qui s'est passé, mais courage.[FFFD][62FF][F500]T'as l'air sacrément sûr de toi!{SAUT}Prends pas la grosse tête,{SAUT}tu vas le regretter!(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0112",
@@ -493,7 +493,7 @@
   {
     "id": "KYOUKI.BIN:text:0203",
     "en": " ...I know! Take this! That'll make you{SAUT}happy, right? Right? So c'mon, lemme go!(*OPTION*)",
-    "fr": " ...J'sais! Prends ça! Ça te va, hein?{SAUT}Hein? Alors allez, laisse-moi partir!(*OPTION*)"
+    "fr": " ...J'ai trouvé! Prends ça! Ça te va, hein?{SAUT}Hein? Alors allez, laisse-moi partir!(*OPTION*)"
   },
   {
     "id": "KYOUKI.BIN:text:0204",

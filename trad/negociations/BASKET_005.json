@@ -72,7 +72,7 @@
   {
     "id": "BASKET.BIN:text:0439",
     "en": "  There is something, isn't there!? Are{SAUT}my free-throws bad? Do I telegraph my{SAUT}shots!?(*RESPONSE*)",
-    "fr": "  Il y a un truc, hein!? Mes lancers{SAUT}francs sont mauvais? Je télégraphie{SAUT}mes tirs!?(*RESPONSE*)"
+    "fr": "  Il y a un truc, hein!?{SAUT}Mes lancers francs sont mauvais?{SAUT}On voit venir mes tirs!?(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0440",
@@ -208,7 +208,7 @@
   {
     "id": "BASKET.BIN:text:0479",
     "en": " I guess I'm gonna hafta break you off a{SAUT}little sumthin' sumthin'!(*RESPONSE*)",
-    "fr": " Je vais devoir te casser un petit{SAUT}quelque chose!(*RESPONSE*)"
+    "fr": " Bon, je vais te montrer{SAUT}de quoi je suis capable!(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0480",
@@ -287,7 +287,7 @@
   {
     "id": "BASKET.BIN:text:0496",
     "en": " No way...You aren't diggin' me?{SAUT}I didn't know girls like that existed...(*RESPONSE*)",
-    "fr": " Pas possible...Je te plais pas?{SAUT}Je savais pas que ça existait...(*RESPONSE*)"
+    "fr": " Pas possible... Je te plais pas?{SAUT}Je savais pas que ça existait...(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0497",
@@ -373,7 +373,7 @@
   {
     "id": "BASKET.BIN:text:0518",
     "en": "   Do we have really bad chemistry!?(*RESPONSE*)",
-    "fr": "   On a vraiment aucune alchimie!?(*RESPONSE*)"
+    "fr": "   Ça passe vraiment pas entre nous!?(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0519",
@@ -479,7 +479,7 @@
   {
     "id": "BASKET.BIN:text:0540",
     "en": "   But it's all about playin' it cool and{SAUT}kind now... Is it the end of my era?(*RESPONSE*)",
-    "fr": "   Mais maintenant il faut être cool et{SAUT}gentil... C'est la fin de mon ère?(*RESPONSE*)"
+    "fr": "   Mais maintenant il faut être cool et{SAUT}gentil... Mon époque est finie?(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0541",

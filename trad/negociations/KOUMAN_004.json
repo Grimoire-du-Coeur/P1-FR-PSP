@@ -27,7 +27,7 @@
   {
     "id": "KOUMAN.BIN:text:0311",
     "en": "...Ha! I see you have the [FFF4]!{ATTENTE}",
-    "fr": "...Ha! Je vois que tu as le [FFF4]!{ATTENTE}"
+    "fr": "...Ha! Je vois ta gemme: [FFF4]!{ATTENTE}"
   },
   {
     "id": "KOUMAN.BIN:text:0312",
@@ -37,7 +37,7 @@
   {
     "id": "KOUMAN.BIN:text:0313",
     "en": "  Muahaha! So despite being human, you{SAUT}understand power.{ATTENTE}",
-    "fr": "  Muahaha! Ainsi, tout humain que tu es,{SAUT}tu saisis la force.{ATTENTE}"
+    "fr": "  Muahaha! Ainsi, tout humain que tu es,{SAUT}tu comprends la force.{ATTENTE}"
   },
   {
     "id": "KOUMAN.BIN:text:0314",
@@ -47,7 +47,7 @@
   {
     "id": "KOUMAN.BIN:text:0315",
     "en": "You have one, yet you don't? Hmmmm...(*RESPONSE*)",
-    "fr": "Tu en as une, et non? Hmmmm...(*RESPONSE*)"
+    "fr": "Tu en as, sans en avoir? Hmmmm...(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0316",
@@ -92,7 +92,7 @@
   {
     "id": "KOUMAN.BIN:text:0324",
     "en": "{PAGE}Even humans can only be so thoughtless!(*RESPONSE*)",
-    "fr": "{PAGE}Même un humain a des limites d'étourderie!(*RESPONSE*)"
+    "fr": "{PAGE}Même chez un humain, l'étourderie a des limites!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0325",
@@ -112,7 +112,7 @@
   {
     "id": "KOUMAN.BIN:text:0328",
     "en": "{PAGE}All who stand before me are overcome{SAUT}with awe and dread... That question was{SAUT}rather pointless.(*RESPONSE*)",
-    "fr": "{PAGE}Tous ceux devant moi sont saisis de{SAUT}crainte et d'effroi... Cette question{SAUT}était plutôt vaine.(*RESPONSE*)"
+    "fr": "{PAGE}Tous ceux qui me font face sont{SAUT}saisis de crainte et d'effroi...{SAUT}Cette question était plutôt vaine.(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0329",
@@ -132,7 +132,7 @@
   {
     "id": "KOUMAN.BIN:text:0332",
     "en": "  Fool! Don't make me repeat myself!(*RESPONSE*)",
-    "fr": "  Sot! Ne me fais pas me répéter!(*RESPONSE*)"
+    "fr": "  Sot! Ne m'oblige pas à me répéter!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0333",
@@ -213,12 +213,12 @@
   {
     "id": "KOUMAN.BIN:text:0348",
     "en": "Ha... It seems you understand the chain{SAUT}of power.(*RESPONSE*)",
-    "fr": "Ha... Tu sembles saisir la chaîne du{SAUT}pouvoir.(*RESPONSE*)"
+    "fr": "Ha... Tu sembles{SAUT}comprendre la hiérarchie.(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0349",
     "en": "  Ha! I never imagined being called a{SAUT}common demon by your kind!(*RESPONSE*)",
-    "fr": "  Ha! Jamais imaginé être traité de{SAUT}démon ordinaire par ton espèce!(*RESPONSE*)"
+    "fr": "  Ha! Moi, traité de démon{SAUT}ordinaire par ton espèce!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0350",
@@ -243,7 +243,7 @@
   {
     "id": "KOUMAN.BIN:text:0354",
     "en": "  Ha! Who would believe your empty{SAUT}promises!?(*RESPONSE*)",
-    "fr": "  Ha! Qui croirait tes promesses{SAUT}vides!?(*RESPONSE*)"
+    "fr": "  Ha! Qui croirait tes{SAUT}vaines promesses!?(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0355",
@@ -253,7 +253,7 @@
   {
     "id": "KOUMAN.BIN:text:0356",
     "en": " Fool! Utterly inane! You are a cockroach{SAUT}before a lion! Useless!(*RESPONSE*)",
-    "fr": " Sot! D'une inanité! Tu es un cafard{SAUT}devant un lion! Inutile!(*RESPONSE*)"
+    "fr": " Sot! Quelle inanité! Tu es un cafard{SAUT}devant un lion! Inutile!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0357",
@@ -304,7 +304,7 @@
   {
     "id": "KOUMAN.BIN:text:0366",
     "en": " Don't lie! The heavens would never favor{SAUT}such a lowborn with that natural gift!(*RESPONSE*)",
-    "fr": " Ne mens pas! Les cieux n'accorderaient{SAUT}jamais ce don naturel à un si bas né!(*RESPONSE*)"
+    "fr": " Ne mens pas! Les cieux n'accorderaient{SAUT}jamais ce don naturel à un être si vil!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0367",
@@ -339,7 +339,7 @@
   {
     "id": "KOUMAN.BIN:text:0373",
     "en": "Are you ignorant!? Put on the song, you{SAUT}buffoon!(*RESPONSE*)",
-    "fr": "Es-tu ignorant!? Mets le chant, espèce{SAUT}de bouffon!(*RESPONSE*)"
+    "fr": "Es-tu ignorant!? Chante donc,{SAUT}espèce de bouffon!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0374",
@@ -499,6 +499,6 @@
   {
     "id": "KOUMAN.BIN:text:0407",
     "en": "Muahahaha! You win! I didn't imagine{SAUT}you could feign so much ignorance!(*RESPONSE*)",
-    "fr": "Muahahaha! Tu gagnes! Je n'imaginais pas{SAUT}que tu feignes tant l'ignorance!(*RESPONSE*)"
+    "fr": "Muahahaha! Tu gagnes! Je n'imaginais pas{SAUT}qu'on puisse feindre tant d'ignorance!(*RESPONSE*)"
   }
 ]

@@ -57,7 +57,7 @@
   {
     "id": "SLIME.BIN:text:0223",
     "en": "  I want a gem! A [FFF4]!{SAUT}I really really want one!(*OPTION*)",
-    "fr": "Je veux une gemme! Un [FFF4]!{SAUT}J'en veux vraiment vraiment une!(*OPTION*)"
+    "fr": "Je veux une gemme! [FFF4]!{SAUT}J'en veux vraiment vraiment une!(*OPTION*)"
   },
   {
     "id": "SLIME.BIN:text:0224",

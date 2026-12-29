@@ -178,7 +178,7 @@
   {
     "id": "SLIME.BIN:text:0035",
     "en": " You make no sense! But that's why I{SAUT}like ya!(*RESPONSE*)",
-    "fr": "T'as aucun sens! Mais c'est pour ça{SAUT}que je t'aime bien!(*RESPONSE*)"
+    "fr": "C'est n'importe quoi! Mais c'est pour ça{SAUT}que je t'aime bien!(*RESPONSE*)"
   },
   {
     "id": "SLIME.BIN:text:0036",
@@ -258,7 +258,7 @@
   {
     "id": "SLIME.BIN:text:0051",
     "en": "A weird dance like that won't put me in{SAUT}a good mood at all!(*RESPONSE*)",
-    "fr": "Une danse aussi bizarre me mettra pas{SAUT}de bonne humeur, alors!(*RESPONSE*)"
+    "fr": "Une danse aussi bizarre,{SAUT}ça me met pas du tout de bonne humeur!(*RESPONSE*)"
   },
   {
     "id": "SLIME.BIN:text:0052",
@@ -293,7 +293,7 @@
   {
     "id": "SLIME.BIN:text:0062",
     "en": "There're too many things to be scared{SAUT}of! Nothing you can say can change that!(*RESPONSE*)",
-    "fr": "Y a bien trop de trucs effrayants! Rien{SAUT}de ce que tu dis n'y changera rien!(*RESPONSE*)"
+    "fr": "Y a bien trop de trucs effrayants!{SAUT}Quoi que tu dises, ça changera rien!(*RESPONSE*)"
   },
   {
     "id": "SLIME.BIN:text:0063",

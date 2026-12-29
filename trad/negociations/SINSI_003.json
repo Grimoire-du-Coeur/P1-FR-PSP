@@ -12,7 +12,7 @@
   {
     "id": "SINSI.BIN:text:0205",
     "en": "  Urgh, I can not bring myself to care{SAUT}any less! Here is my spell card;{SAUT}do what you will with it!(*OPTION*)",
-    "fr": "  Urgh, je m'en soucie comme de rien!{SAUT}Voici ma carte de sort:{SAUT}faites-en ce que vous voulez!(*OPTION*)"
+    "fr": "  Urgh, tout cela m'est égal!{SAUT}Voici ma carte de sort:{SAUT}faites-en ce que vous voulez!(*OPTION*)"
   },
   {
     "id": "SINSI.BIN:text:0206",
@@ -288,7 +288,7 @@
   {
     "id": "SINSI.BIN:text:0261",
     "en": "  I ask for a [FFF4] of you.{SAUT}That is a gem worthy of me.(*OPTION*)",
-    "fr": "  Je vous demande un [FFF4].{SAUT}Voilà une gemme digne de moi.(*OPTION*)"
+    "fr": "  Je vous demande ceci: [FFF4].{SAUT}Voilà une gemme digne de moi.(*OPTION*)"
   },
   {
     "id": "SINSI.BIN:text:0262",
@@ -522,6 +522,6 @@
   {
     "id": "SINSI.BIN:text:0318",
     "en": " I knew it! You fell for it, you demon{SAUT}murderer! You won't be forgiven!(*RESPONSE*)",
-    "fr": " Je le savais! Vous êtes tombé dedans,{SAUT}tueur de démons! Point de pardon!(*RESPONSE*)"
+    "fr": " Je le savais! Vous voilà pris,{SAUT}tueur de démons! Point de pardon!(*RESPONSE*)"
   }
 ]

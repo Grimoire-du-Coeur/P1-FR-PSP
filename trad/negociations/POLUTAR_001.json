@@ -83,7 +83,7 @@
   {
     "id": "POLUTAR.BIN:text:0016",
     "en": "{PAGE}How do you come up with your jokes?[FFFD][06FF][F500]   There's no way that's true! You must be{SAUT}dumb! Stupidhead!(*RESPONSE*)",
-    "fr": "{PAGE}Comment tu trouves tes blagues?[FFFD][06FF][F500]Ça peut pas être vrai! T'es forcément{SAUT}idiot! Gros bêta!(*RESPONSE*)"
+    "fr": "{PAGE}Comment tu trouves tes blagues?[FFFD][06FF][F500]Ça peut pas être vrai!{SAUT}T'es forcément bête! Gros bêta!(*RESPONSE*)"
   },
   {
     "id": "POLUTAR.BIN:text:0017",
@@ -98,7 +98,7 @@
   {
     "id": "POLUTAR.BIN:text:0019",
     "en": "  Uuuurrrrgh! You're even noisier than me!(*RESPONSE*)",
-    "fr": "Rrraaah! T'es plus bruyant que moi!(*RESPONSE*)"
+    "fr": "Rrraaah! Tu fais plus de bruit que moi!(*RESPONSE*)"
   },
   {
     "id": "POLUTAR.BIN:text:0020",

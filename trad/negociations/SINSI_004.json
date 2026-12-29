@@ -50,7 +50,7 @@
   {
     "id": "SINSI.BIN:text:0340",
     "en": "I am grateful. I will take your words{SAUT}with a grain of salt.(*RESPONSE*)",
-    "fr": "Je vous en remercie. Je prendrai vos{SAUT}mots avec un grain de sel.(*RESPONSE*)"
+    "fr": "Je vous en remercie. Je ne prendrai{SAUT}pas tout au pied de la lettre.(*RESPONSE*)"
   },
   {
     "id": "SINSI.BIN:text:0341",
@@ -237,7 +237,7 @@
   {
     "id": "SINSI.BIN:text:0377",
     "en": "Hm? Your fortune is greater than that!{SAUT}You're holding back!(*RESPONSE*)",
-    "fr": "Hm? Votre fortune passe cela!{SAUT}Vous vous retenez!(*RESPONSE*)"
+    "fr": "Hm? Votre fortune vaut{SAUT}bien plus! Vous trichez!(*RESPONSE*)"
   },
   {
     "id": "SINSI.BIN:text:0378",
@@ -499,7 +499,7 @@
   {
     "id": "SINSI.BIN:text:0460",
     "en": "   Oh, so you understand... That was a{SAUT}bit boring...(*RESPONSE*)",
-    "fr": "   Ah, vous comprenez donc... Voilà{SAUT}un peu ennuyeux...(*RESPONSE*)"
+    "fr": "   Ah, vous comprenez donc...{SAUT}C'était un peu ennuyeux...(*RESPONSE*)"
   },
   {
     "id": "SINSI.BIN:text:0461",

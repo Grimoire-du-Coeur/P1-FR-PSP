@@ -209,7 +209,7 @@
   {
     "id": "E4.BIN:192:0001",
     "en": "{PAGE}> \"Man's deadly sin of Lust is{SAUT}interred here.\"{ATTENTE}",
-    "fr": "{PAGE}> \"Ici gît le péché de Luxure{SAUT}de l'homme.\"{ATTENTE}",
+    "fr": "{PAGE}> \"Ici gît le péché de Luxure{SAUT}des hommes.\"{ATTENTE}",
     "_occurrences": 2
   },
   {
@@ -231,7 +231,7 @@
   {
     "id": "E4.BIN:193:0001",
     "en": "{PAGE}> \"Man's deadly sin of Gluttony is{SAUT}interred here.\"{ATTENTE}",
-    "fr": "{PAGE}> \"Ici gît le péché de Gourmandise{SAUT}de l'homme.\"{ATTENTE}"
+    "fr": "{PAGE}> \"Ici gît le péché de Gourmandise{SAUT}des hommes.\"{ATTENTE}"
   },
   {
     "id": "E4.BIN:193:0003",
@@ -256,7 +256,7 @@
   {
     "id": "E4.BIN:195:0001",
     "en": "{PAGE}> \"Man's deadly sin of Wrath is{SAUT}interred here.\"{ATTENTE}",
-    "fr": "{PAGE}> \"Ici gît le péché de Colère{SAUT}de l'homme.\"{ATTENTE}"
+    "fr": "{PAGE}> \"Ici gît le péché de Colère{SAUT}des hommes.\"{ATTENTE}"
   },
   {
     "id": "E4.BIN:195:0003",
@@ -271,7 +271,7 @@
   {
     "id": "E4.BIN:196:0001",
     "en": "{PAGE}> \"Man's deadly sin of Sloth is{SAUT}interred here.\"{ATTENTE}",
-    "fr": "{PAGE}> \"Ici gît le péché de Paresse{SAUT}de l'homme.\"{ATTENTE}"
+    "fr": "{PAGE}> \"Ici gît le péché de Paresse{SAUT}des hommes.\"{ATTENTE}"
   },
   {
     "id": "E4.BIN:196:0003",
@@ -286,7 +286,7 @@
   {
     "id": "E4.BIN:197:0001",
     "en": "{PAGE}> \"Man's deadly sin of Pride is{SAUT}interred here.\"{ATTENTE}",
-    "fr": "{PAGE}> \"Ici gît le péché d'Orgueil{SAUT}de l'homme.\"{ATTENTE}"
+    "fr": "{PAGE}> \"Ici gît le péché d'Orgueil{SAUT}des hommes.\"{ATTENTE}"
   },
   {
     "id": "E4.BIN:197:0003",
