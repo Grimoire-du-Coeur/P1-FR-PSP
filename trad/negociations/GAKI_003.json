@@ -52,7 +52,7 @@
   {
     "id": "GAKI.BIN:text:0215",
     "en": " What was that, lameass!? You're pissin'{SAUT}me off!(*OPTION*)",
-    "fr": "T'as dit quoi, minable!? Tu{SAUT}m'énerves!(*OPTION*)"
+    "fr": "T'as dit quoi, minable!?{SAUT}Tu m'énerves!(*OPTION*)"
   },
   {
     "id": "GAKI.BIN:text:0216",
@@ -92,12 +92,12 @@
   {
     "id": "GAKI.BIN:text:0223",
     "en": "   I want a gem! Gimme a [FFF4]!(*OPTION*)",
-    "fr": "Je veux une gemme! File un [FFF4]!(*OPTION*)"
+    "fr": "Je veux une gemme! Allez, [FFF4]!(*OPTION*)"
   },
   {
     "id": "GAKI.BIN:text:0224",
     "en": "   Gyahahaha! Gyahahaha!{SAUT}Right on!(*OPTION*)",
-    "fr": "Gyahahaha! Gyahahaha!{SAUT}Voilà!(*OPTION*)"
+    "fr": "Gyahahaha!{SAUT}Gyahahaha! Voilà!(*OPTION*)"
   },
   {
     "id": "GAKI.BIN:text:0225",

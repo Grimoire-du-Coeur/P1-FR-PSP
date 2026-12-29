@@ -67,7 +67,7 @@
     "locuteur": "Brown",
     "en": "No one that pretty can be a crook.{SAUT}True fact!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Une si jolie fille ne peut pas être{SAUT}une escroc!{ATTENTE}"
+    "fr": "Une si jolie fille peut pas être{SAUT}malhonnête!{ATTENTE}"
   },
   {
     "id": "E1.BIN:098:0010",
@@ -88,7 +88,7 @@
     "locuteur": "Ayase",
     "en": "I don't wanna chicken out... Okay, go{SAUT}ahead and tell us what's up!{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Je ne me dégonflerai pas... C'est bon,{SAUT}crache le morceau!{ATTENTE}"
+    "fr": "Je me dégonflerai pas... C'est bon,{SAUT}crache le morceau!{ATTENTE}"
   },
   {
     "id": "E1.BIN:098:0013",
@@ -235,7 +235,7 @@
     "locuteur": "Ayase",
     "en": "I dunno why, but it seems like Yuriko is{SAUT}forcing herself to be like this.{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Je ne sais pas pourquoi, mais on dirait{SAUT}que Yuriko se force à jouer un rôle.{ATTENTE}"
+    "fr": "Je sais pas pourquoi, mais on dirait que{SAUT}Yuriko se force à jouer un rôle.{ATTENTE}"
   },
   {
     "id": "E1.BIN:098:0034",

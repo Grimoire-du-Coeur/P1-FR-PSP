@@ -176,7 +176,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29B508",
     "en": "No gun equipped.{ATTENTE}",
-    "fr": "Aucun flingue.{ATTENTE}",
+    "fr": "Sans arme à feu.{ATTENTE}",
     "max": 16
   },
   {
@@ -548,7 +548,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29C308",
     "en": "Agh! {PAUSE}[1000]Dammit... How dare you!?{ATTENTE}",
-    "fr": "Agh! {PAUSE}[1000]Bon sang... Vous osez!?{ATTENTE}",
+    "fr": "Agh! {PAUSE}[1000]Bon sang... Tu oses!?{ATTENTE}",
     "max": 29
   },
   {

@@ -17,7 +17,7 @@
   {
     "id": "KOUMAN.BIN:text:0105",
     "en": "You're trying to threaten me? Do you{SAUT}know what you're doing, inferior one!?{SAUT}Your only option is an apology![FFFD][56FF][F500]  Y-You dare to speak like that to me...?{SAUT}Have you gone mad?[FFFD][57FF][F500]   You'll pay for speaking to me like{SAUT}this, you insignificant creature...(*RESPONSE*)",
-    "fr": "Tu tentes de me menacer? Sais-tu ce que{SAUT}tu fais, être inférieur!?{SAUT}Ton seul recours est l'excuse![FFFD][56FF][F500]  T-Tu oses me parler ainsi...?{SAUT}As-tu perdu la raison?[FFFD][57FF][F500]   Tu paieras de m'avoir parlé ainsi,{SAUT}créature insignifiante...(*RESPONSE*)"
+    "fr": "Tu tentes de me menacer? Sais-tu ce que{SAUT}tu fais, être inférieur!?{SAUT}T'excuser est ta seule issue![FFFD][56FF][F500]  T-Tu oses me parler ainsi...?{SAUT}As-tu perdu la raison?[FFFD][57FF][F500]   Tu paieras de m'avoir parlé ainsi,{SAUT}créature insignifiante...(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0106",
@@ -37,7 +37,7 @@
   {
     "id": "KOUMAN.BIN:text:0109",
     "en": " So as a woman of strong will... what{SAUT}would you think if I were to mock you?[FFFD][5AFF][F500]  Hm... I'm surprised you have the gall{SAUT}to preach to me. Quite a self-assertive{SAUT}woman...(*RESPONSE*)",
-    "fr": " Alors, femme de forte volonté... que{SAUT}penserais-tu si je me moquais de toi?[FFFD][5AFF][F500]  Hm... Tu as le toupet de me faire la{SAUT}morale. Quelle femme{SAUT}affirmée...(*RESPONSE*)"
+    "fr": " Alors, femme de forte volonté... que{SAUT}penserais-tu si je me moquais de toi?[FFFD][5AFF][F500]  Hm... Tu as le toupet{SAUT}de me faire la morale.{SAUT}Quelle femme sûre d'elle...(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0110",
@@ -67,12 +67,12 @@
   {
     "id": "KOUMAN.BIN:text:0115",
     "en": " ...That spirit... Is it real or not...?{SAUT}Do you fear death?[FFFD][5FFF][F500]   You say that to me...? Are you a fool,{SAUT}or...(*RESPONSE*)",
-    "fr": " ...Cet esprit... Est-il réel ou non...?{SAUT}Crains-tu la mort?[FFFD][5FFF][F500]   Tu me dis cela...? Es-tu un sot,{SAUT}ou...(*RESPONSE*)"
+    "fr": " ...Cet esprit... Est-il réel ou non...?{SAUT}Crains-tu la mort?[FFFD][5FFF][F500]   Tu me dis cela...?{SAUT}Es-tu un sot, ou...(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0116",
     "en": "   Muahaha! I like the way you speak!{SAUT}You're good for your age![FFFD][60FF][F500] Huaha, I know your plan is to try{SAUT}and agitate me.(*RESPONSE*)",
-    "fr": "   Muahaha! J'aime ta façon de parler!{SAUT}Tu es bon pour ton âge![FFFD][60FF][F500] Huaha, je sais que ton plan est{SAUT}d'essayer de m'agiter.(*RESPONSE*)"
+    "fr": "   Muahaha! J'aime ta façon de parler!{SAUT}Tu es bon pour ton âge![FFFD][60FF][F500] Huaha, je sais que ton plan{SAUT}est d'essayer de me troubler.(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0117",
@@ -87,7 +87,7 @@
   {
     "id": "KOUMAN.BIN:text:0119",
     "en": " I see. You truly wish to see my fury?{SAUT}Consider the wish granted!(*RESPONSE*)",
-    "fr": " Je vois. Tu souhaites vraiment voir ma{SAUT}fureur? Considère le souhait exaucé!(*RESPONSE*)"
+    "fr": " Je vois. Tu souhaites vraiment voir{SAUT}ma fureur? Que ton voeu soit exaucé!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0120",
@@ -102,7 +102,7 @@
   {
     "id": "KOUMAN.BIN:text:0122",
     "en": "  Huahaha, don't strain yourself.{SAUT}Your face is tense with fear.[FFFD][64FF][F500]Do you truly wish to see my fury?{SAUT}Consider the wish granted, boy!(*RESPONSE*)",
-    "fr": "  Huahaha, ne te fatigue pas.{SAUT}Ton visage est tendu de peur.[FFFD][64FF][F500]Souhaites-tu vraiment voir ma fureur?{SAUT}Considère le souhait exaucé, garçon!(*RESPONSE*)"
+    "fr": "  Huahaha, ne te fatigue pas.{SAUT}Ton visage est tendu de peur.[FFFD][64FF][F500]Souhaites-tu vraiment voir ma fureur?{SAUT}Que ton voeu soit exaucé, garçon!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0123",
@@ -112,7 +112,7 @@
   {
     "id": "KOUMAN.BIN:text:0124",
     "en": "The weaker the dog, the louder the bark.{SAUT}How fitting. Would you like a bone to{SAUT}chew on?[FFFD][67FF][F500]  Normally, I would have already sent you{SAUT}to hell for that. However, on behalf of{SAUT}your courage, I will forgive you.(*RESPONSE*)",
-    "fr": "Plus le chien est faible, plus il aboie.{SAUT}Comme il sied. Veux-tu un os à{SAUT}ronger?[FFFD][67FF][F500]  Normalement, je t'aurais déjà envoyé en{SAUT}enfer pour cela. Mais au nom de ton{SAUT}courage, je te pardonne.(*RESPONSE*)"
+    "fr": "Plus le chien est faible,{SAUT}plus il aboie. Cela te va bien.{SAUT}Veux-tu un os à ronger?[FFFD][67FF][F500]  Normalement, je t'aurais déjà envoyé en{SAUT}enfer pour cela. Mais au nom de ton{SAUT}courage, je te pardonne.(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0125",
@@ -162,7 +162,7 @@
   {
     "id": "KOUMAN.BIN:text:0134",
     "en": " Hmm... So humans are capable of such{SAUT}speech... Ha... I've learned something.(*RESPONSE*)",
-    "fr": " Hmm... Les humains sont donc capables{SAUT}d'un tel discours... Ha... J'ai appris.(*RESPONSE*)"
+    "fr": " Hmm... Les humains sont donc capables{SAUT}d'un tel discours... Ha... Instructif.(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0135",
@@ -227,7 +227,7 @@
   {
     "id": "KOUMAN.BIN:text:0147",
     "en": " YOU want to use my power!? Enough of{SAUT}your nonsense!(*RESPONSE*)",
-    "fr": " TOI, user de ma force!? Assez de tes{SAUT}absurdités!(*RESPONSE*)"
+    "fr": " TOI, user de ma force!?{SAUT}Assez de tes absurdités!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0148",
@@ -367,7 +367,7 @@
   {
     "id": "KOUMAN.BIN:text:0175",
     "en": " Hmm... So this is how inferior beings{SAUT}are amused. I must claim a watching fee.[FFF1](*RESPONSE*)",
-    "fr": " Hmm... Voilà donc comment les êtres{SAUT}inférieurs s'amusent. Droit d'entrée.[FFF1](*RESPONSE*)"
+    "fr": " Hmm... Voilà donc comment les êtres{SAUT}inférieurs s'amusent. Je réclame mon dû.[FFF1](*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0176",
@@ -382,12 +382,12 @@
   {
     "id": "KOUMAN.BIN:text:0178",
     "en": "Every moment I spend with you is time{SAUT}wasted! Compensate, fool![FFF1](*RESPONSE*)",
-    "fr": "Chaque instant passé avec toi est du{SAUT}temps perdu! Compense, sot![FFF1](*RESPONSE*)"
+    "fr": "Chaque instant passé avec toi{SAUT}est perdu! Dédommage-moi, sot![FFF1](*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0179",
     "en": "   What are you doing...? I don't get{SAUT}humans...(*RESPONSE*)",
-    "fr": "   Que fais-tu...? Je ne comprends pas les{SAUT}humains...(*RESPONSE*)"
+    "fr": "   Que fais-tu...?{SAUT}Je ne comprends pas les humains...(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0180",
@@ -442,7 +442,7 @@
   {
     "id": "KOUMAN.BIN:text:0190",
     "en": "  Wh... Why you... What are you saying...?(*RESPONSE*)",
-    "fr": "  Qu... Pourquoi toi... Que dis-tu...?(*RESPONSE*)"
+    "fr": "  Qu... Espèce de... Que dis-tu...?(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0191",
@@ -477,7 +477,7 @@
   {
     "id": "KOUMAN.BIN:text:0197",
     "en": "You have an honest quality about you.{SAUT}It's important to know your strength.(*RESPONSE*)",
-    "fr": "Tu as une qualité d'honnêteté. Il est{SAUT}important de connaître sa force.(*RESPONSE*)"
+    "fr": "Tu es honnête, au moins. Il est{SAUT}important de connaître sa force.(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0198",

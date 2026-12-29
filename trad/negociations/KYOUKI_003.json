@@ -152,7 +152,7 @@
   {
     "id": "KYOUKI.BIN:text:0235",
     "en": "  [FFED]I'm gonna be king of the world! I'd{SAUT}stay off my bad side if I were you![FFF1](*RESPONSE*)",
-    "fr": "  [FFED]Je serai le roi du monde! À ta place,{SAUT}j'éviterais de me fâcher![FFF1](*RESPONSE*)"
+    "fr": "  [FFED]Je serai le roi du monde!{SAUT}À ta place, je me mettrais pas à dos![FFF1](*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0236",
@@ -277,7 +277,7 @@
   {
     "id": "KYOUKI.BIN:text:0260",
     "en": "[FFF4]...Well damn, it's not like someone's{SAUT}forcing you to give it to me!(*OPTION*)",
-    "fr": "[FFF4]...Bon merde, personne te force{SAUT}à me le donner!(*OPTION*)"
+    "fr": "[FFF4]...Bon merde, personne te force{SAUT}à me donner ça!(*OPTION*)"
   },
   {
     "id": "KYOUKI.BIN:text:0261",
@@ -393,12 +393,12 @@
   {
     "id": "KYOUKI.BIN:text:0281",
     "en": "  Ooh, now we're talking. Why can't kids{SAUT}be more like that?(*RESPONSE*)",
-    "fr": "  Ooh, là on parle. Pourquoi les gamins{SAUT}sont pas plus comme ça?(*RESPONSE*)"
+    "fr": "  Ooh, voilà qui est mieux. Pourquoi{SAUT}les gamins sont pas plus comme ça?(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0282",
     "en": "  Ooh, now we're talking. Makes it easier{SAUT}to kill ya!(*RESPONSE*)",
-    "fr": "  Ooh, là on parle. Ça sera plus facile{SAUT}de te tuer!(*RESPONSE*)",
+    "fr": "  Ooh, voilà qui est mieux.{SAUT}Ça sera plus facile de te tuer!(*RESPONSE*)",
     "_occurrences": 5
   },
   {
@@ -436,7 +436,7 @@
   {
     "id": "KYOUKI.BIN:text:0293",
     "en": "  Huh!? I hope you enjoyed saying that to{SAUT}my face, because after I crush your{SAUT}throat, you won't speak again!(*RESPONSE*)",
-    "fr": "  Hein!? J'espère que ça t'a plu de me{SAUT}dire ça en face, parce qu'après{SAUT}ta gorge, tu parleras plus!(*RESPONSE*)",
+    "fr": "  Hein!? J'espère que ça t'a plu de{SAUT}me dire ça en face, parce que la{SAUT}gorge broyée, tu parleras plus!(*RESPONSE*)",
     "_occurrences": 2
   },
   {

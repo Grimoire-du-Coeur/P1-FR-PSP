@@ -2,7 +2,7 @@
   {
     "id": "KEMONO.BIN:text:0711",
     "en": "   ME ANGRY... STEAM OUT OF EARS... ME AT{SAUT}MAXIMUM ANGER!(*RESPONSE*)",
-    "fr": "   MOI FOU... VAPEUR AUX OREILLES... MOI AU{SAUT}MAXIMUM DE COLÈRE!(*RESPONSE*)"
+    "fr": "   MOI FÂCHÉ... VAPEUR AUX OREILLES... MOI AU{SAUT}MAXIMUM DE COLÈRE!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0712",
@@ -22,7 +22,7 @@
   {
     "id": "KEMONO.BIN:text:0715",
     "en": "AWOOO! YOU ANSWER. THAT ALONE MAKE ME{SAUT}HAPPY.(*RESPONSE*)",
-    "fr": "AWOOO! TOI RÉPONDRE. ÇA SEUL ME REND{SAUT}RAVI.(*RESPONSE*)"
+    "fr": "AWOOO! TOI RÉPONDRE.{SAUT}ÇA SEUL ME REND RAVI.(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0716",
@@ -32,7 +32,7 @@
   {
     "id": "KEMONO.BIN:text:0717",
     "en": "   ME ANGRY... LOUD SOUND... YOU GET EATEN{SAUT}WHOLE TWICE!(*RESPONSE*)",
-    "fr": "   MOI FOU... BRUIT FORT... TOI GOBÉ{SAUT}DEUX FOIS!(*RESPONSE*)"
+    "fr": "   MOI FÂCHÉ... BRUIT FORT... TOI GOBÉ{SAUT}DEUX FOIS!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0718",
@@ -72,7 +72,7 @@
   {
     "id": "KEMONO.BIN:text:0725",
     "en": "WHY ME!? YOU NOT UNDERSTAND! THAT NOT{SAUT}INTENTION!(*RESPONSE*)",
-    "fr": "POURQUOI MOI!? TOI PAS PIGER! ÇA PAS{SAUT}L'IDÉE!(*RESPONSE*)"
+    "fr": "POURQUOI MOI!?{SAUT}TOI PAS PIGER! ÇA PAS L'IDÉE!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0726",
@@ -147,7 +147,7 @@
   {
     "id": "KEMONO.BIN:text:0740",
     "en": "HMM... ME JUST WATCH. THAT OKAY,{SAUT}RIGHT...?(*RESPONSE*)",
-    "fr": "HMM... MOI JUSTE REGARDER. ÇA VA,{SAUT}HEIN...?(*RESPONSE*)"
+    "fr": "HMM... MOI JUSTE REGARDER.{SAUT}ÇA VA, HEIN...?(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0741",
@@ -242,7 +242,7 @@
   {
     "id": "KEMONO.BIN:text:0759",
     "en": "  HMM... WE GET ALONG!(*RESPONSE*)",
-    "fr": "  HMM... NOUS BIEN ALLER!(*RESPONSE*)"
+    "fr": "  HMM... NOUS PAREILS!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0760",
@@ -272,7 +272,7 @@
   {
     "id": "KEMONO.BIN:text:0765",
     "en": "   YOU KNOW THAT, BUT YOU STILL STEP INTO{SAUT}MY TERRITORY... ME HAVE BAD FEELING...(*RESPONSE*)",
-    "fr": "   TOI SAVOIR ÇA, ET TOI ENTRER QUAND MÊME{SAUT}CHEZ MOI... MOI MAUVAIS PRESSENTI...(*RESPONSE*)"
+    "fr": "   TOI SAVOIR ÇA, ET TOI ENTRER QUAND{SAUT}MÊME CHEZ MOI... MOI INQUIET...(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0766",
@@ -287,12 +287,12 @@
   {
     "id": "KEMONO.BIN:text:0768",
     "en": " WE GET ALONG! WE FRIENDS! AWOOO!{SAUT}AWOOO!(*RESPONSE*)",
-    "fr": " NOUS BIEN ALLER! NOUS AMIS! AWOOO!{SAUT}AWOOO!(*RESPONSE*)"
+    "fr": " NOUS PAREILS!{SAUT}NOUS AMIS! AWOOO! AWOOO!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0769",
     "en": "YOU NO GOOD! CIRCLE TASTY! YOU NOT{SAUT}UNDERSTAND!{ATTENTE}",
-    "fr": "TOI PAS BON! ROND BON! TOI PAS{SAUT}PIGER!{ATTENTE}"
+    "fr": "TOI PAS BON! ROND BON!{SAUT}TOI PAS PIGER!{ATTENTE}"
   },
   {
     "id": "KEMONO.BIN:text:0770",
@@ -302,7 +302,7 @@
   {
     "id": "KEMONO.BIN:text:0771",
     "en": " YOU INDECISIVE! ME NOT INTERESTED IN{SAUT}YOU.(*RESPONSE*)",
-    "fr": " TOI INDÉCIS! MOI PAS INTÉRESSÉ PAR{SAUT}TOI.(*RESPONSE*)"
+    "fr": " TOI INDÉCIS!{SAUT}MOI PAS INTÉRESSÉ PAR TOI.(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0772",

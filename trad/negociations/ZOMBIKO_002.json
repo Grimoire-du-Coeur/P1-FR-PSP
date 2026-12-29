@@ -92,7 +92,7 @@
   {
     "id": "ZOMBIKO.BIN:text:0120",
     "en": "   I'll give you this... just don't think{SAUT}badly of me.(*OPTION*)",
-    "fr": "Je te donne ça... pense juste pas{SAUT}du mal de moi.(*OPTION*)"
+    "fr": "Je te donne ça...{SAUT}ne pense pas de mal de moi.(*OPTION*)"
   },
   {
     "id": "ZOMBIKO.BIN:text:0121",
@@ -363,7 +363,7 @@
   {
     "id": "ZOMBIKO.BIN:text:0175",
     "en": " I'll tell you up front: I want a{SAUT}[FFF4].(*OPTION*)",
-    "fr": "Je te le dis franchement: je veux{SAUT}un [FFF4].(*OPTION*)"
+    "fr": "Je te le dis franchement: je veux{SAUT}ça: [FFF4].(*OPTION*)"
   },
   {
     "id": "ZOMBIKO.BIN:text:0176",
@@ -433,7 +433,7 @@
   {
     "id": "ZOMBIKO.BIN:text:0190",
     "en": " I'm just a zombie after all...{SAUT}It's so cold...(*RESPONSE*)",
-    "fr": "Je suis qu'un zombie, après tout...{SAUT}Il fait si froid...(*RESPONSE*)"
+    "fr": "Je suis qu'une zombie, après tout...{SAUT}Il fait si froid...(*RESPONSE*)"
   },
   {
     "id": "ZOMBIKO.BIN:text:0191",

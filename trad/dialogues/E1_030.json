@@ -89,7 +89,7 @@
     "locuteur": "Masked man",
     "en": "Then resume your training.{ATTENTE}",
     "locuteur_fr": "Homme masqué",
-    "fr": "Reprenez l'entraînement.{ATTENTE}"
+    "fr": "Alors, reprenez l'entraînement.{ATTENTE}"
   },
   {
     "id": "E1.BIN:200:0013",
@@ -131,7 +131,7 @@
     "locuteur": "Brown",
     "en": "Mwahahahah! {PAUSE}[1E00]C'mon, let's get to it!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Mouahahahah! {PAUSE}[1E00]Allez, on s'y met!{ATTENTE}"
+    "fr": "Mwahahahah! {PAUSE}[1E00]Allez, on s'y met!{ATTENTE}"
   },
   {
     "id": "E1.BIN:200:0020",
@@ -166,7 +166,7 @@
     "locuteur": "Night Queen's voice",
     "en": "Urgh... I failed... against these youths?{SAUT}How distressing...{ATTENTE}",
     "locuteur_fr": "Voix de la Reine de la Nuit",
-    "fr": "Urgh... J'ai échoué... face à ces jeunes?{SAUT}Quelle déconvenue...{ATTENTE}"
+    "fr": "Urgh... Vaincue... par ces jeunes?{SAUT}C'est navrant...{ATTENTE}"
   },
   {
     "id": "E1.BIN:203:0001",
@@ -180,7 +180,7 @@
     "locuteur": "Night Queen's voice",
     "en": "Eternal night will fall again so long as{SAUT}people seek to turn hope to despair...{ATTENTE}",
     "locuteur_fr": "Voix de la Reine de la Nuit",
-    "fr": "La Nuit Éternelle reviendra tant que des{SAUT}gens voudront tuer l'espoir...{ATTENTE}"
+    "fr": "La Nuit Éternelle reviendra tant qu'on{SAUT}voudra changer l'espoir en désespoir...{ATTENTE}"
   },
   {
     "id": "E1.BIN:203:0003",
@@ -334,7 +334,7 @@
     "locuteur": "Yukino",
     "en": "Oh, we will, don't worry about that!{SAUT}We're your best students, remember?{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Oh, comptez sur nous, pas de souci!{SAUT}On est vos meilleures élèves, non?{ATTENTE}"
+    "fr": "Oh, comptez sur nous, pas de souci!{SAUT}On est vos meilleurs élèves, non?{ATTENTE}"
   },
   {
     "id": "E1.BIN:205:0019",
@@ -418,7 +418,7 @@
     "locuteur": "Elly",
     "en": "The school's returned to normal...{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "L'école est redevenue normale...{ATTENTE}"
+    "fr": "Le lycée est redevenu normal...{ATTENTE}"
   },
   {
     "id": "E1.BIN:205:0032",
@@ -460,7 +460,7 @@
     "locuteur": "Nanjo",
     "en": "Rest assured, Ms. Saeko, we'll find{SAUT}Masao and Maki!{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Sans crainte, Mme Saeko, on trouvera{SAUT}Masao et Maki!{ATTENTE}"
+    "fr": "Sans crainte, Mme Saeko, nous{SAUT}trouverons Masao et Maki!{ATTENTE}"
   },
   {
     "id": "E1.BIN:205:0038",
@@ -509,7 +509,7 @@
     "locuteur": "Yukino",
     "en": "Just you watch! I'll be just as awesome{SAUT}a teacher as you, Ms. Saeko!{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Tu vas voir! Je serai une prof{SAUT}aussi top que vous, Mme Saeko!{ATTENTE}"
+    "fr": "Vous verrez! Je serai une prof{SAUT}aussi top que vous, Mme Saeko!{ATTENTE}"
   },
   {
     "id": "E1.BIN:205:0045",

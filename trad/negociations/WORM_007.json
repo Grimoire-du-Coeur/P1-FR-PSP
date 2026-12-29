@@ -42,7 +42,7 @@
   {
     "id": "WORM.BIN:text:0615",
     "en": " KRRR... SCARY LATER, IF LOVED{SAUT}SO MUCH...(*RESPONSE*)",
-    "fr": " KRRR... PEUR APRÈS, SI TANT{SAUT}AIMÉ...(*RESPONSE*)"
+    "fr": " KRRR... PEUR APRÈS,{SAUT}SI TANT AIMÉ...(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0616",
@@ -72,7 +72,7 @@
   {
     "id": "WORM.BIN:text:0621",
     "en": "YOU KEPT WHAT ME SAID! GOOD JOB,{SAUT}HUMAN!(*RESPONSE*)",
-    "fr": "TOI GARDÉ MON DIRE! BIEN JOUÉ,{SAUT}HUMAIN!(*RESPONSE*)"
+    "fr": "TOI GARDÉ MON DIRE!{SAUT}BIEN JOUÉ, HUMAIN!(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0622",
@@ -153,7 +153,7 @@
   {
     "id": "WORM.BIN:text:0637",
     "en": "{PAGE}HAHHHH! ME THINK ME GET! AWOOOOH!{SAUT}AWOOOOH!(*RESPONSE*)",
-    "fr": "{PAGE}HAHHHH! MOI CROIRE PIGER! AWOOOOH!{SAUT}AWOOOOH!(*RESPONSE*)"
+    "fr": "{PAGE}HAHHHH! MOI CROIRE PIGER!{SAUT}AWOOOOH! AWOOOOH!(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0639",
@@ -178,7 +178,7 @@
   {
     "id": "WORM.BIN:text:0643",
     "en": "   TOO LATE FOR ME... NO USE...{SAUT}KRRR...(*RESPONSE*)",
-    "fr": "   TROP TARD POUR MOI... FINI...{SAUT}KRRR...(*RESPONSE*)"
+    "fr": "   TROP TARD POUR MOI...{SAUT}FINI... KRRR...(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0644",
@@ -248,7 +248,7 @@
   {
     "id": "WORM.BIN:text:0657",
     "en": "   REIJI... YOU KIND OF DANGEROUS...{SAUT}KRRR...(*RESPONSE*)",
-    "fr": "   REIJI... TOI UN PEU DANGEREUX...{SAUT}KRRR...(*RESPONSE*)"
+    "fr": "   REIJI...{SAUT}TOI UN PEU DANGEREUX... KRRR...(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0658",
@@ -288,7 +288,7 @@
   {
     "id": "WORM.BIN:text:0665",
     "en": " YOU KNOW ME. BUT YOU STILL THREATEN.{SAUT}STUPID?{ATTENTE}",
-    "fr": " TOI CONNAÎTRE MOI. MAIS TOI MENACER.{SAUT}BÊTE?{ATTENTE}"
+    "fr": " TOI CONNAÎTRE MOI.{SAUT}MAIS TOI MENACER. BÊTE?{ATTENTE}"
   },
   {
     "id": "WORM.BIN:text:0666",
@@ -308,7 +308,7 @@
   {
     "id": "WORM.BIN:text:0669",
     "en": "  WHY ME!? YOU NOT UNDERSTAND{SAUT}SOMETHING! THAT NOT WHAT ME WANT{SAUT}TO DO...(*RESPONSE*)",
-    "fr": "  POURQUOI MOI!? TOI PAS PIGER{SAUT}UN TRUC! ÇA PAS CE QUE MOI{SAUT}VOULOIR...(*RESPONSE*)"
+    "fr": "  POURQUOI MOI!?{SAUT}TOI PAS PIGER UN TRUC!{SAUT}ÇA PAS CE QUE MOI VOULOIR...(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0670",
@@ -333,7 +333,7 @@
   {
     "id": "WORM.BIN:text:0674",
     "en": "  KRRR... YOU NOISY, BUT ME PUT{SAUT}UP WITH IT...(*RESPONSE*)",
-    "fr": "  KRRR... TOI BRUYANT, MAIS MOI{SAUT}SUPPORTER...(*RESPONSE*)"
+    "fr": "  KRRR... TOI BRUYANT,{SAUT}MAIS MOI SUPPORTER...(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0675",
@@ -343,7 +343,7 @@
   {
     "id": "WORM.BIN:text:0676",
     "en": "   THEN NO YELL! YOU BOTHER PEOPLE{SAUT}AROUND YOU!(*RESPONSE*)",
-    "fr": "   ALORS PAS CRIER! TOI GÊNER GENS{SAUT}AUTOUR!(*RESPONSE*)"
+    "fr": "   ALORS PAS CRIER!{SAUT}TOI GÊNER GENS AUTOUR!(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0677",
@@ -488,7 +488,7 @@
   {
     "id": "WORM.BIN:text:0705",
     "en": "YOU GREEDY... KRRR... HUMANS ALL{SAUT}SELF-CENTERED...(*RESPONSE*)",
-    "fr": "TOI CUPIDE... KRRR... HUMAINS TOUS{SAUT}ÉGOCENTRIQUES...(*RESPONSE*)"
+    "fr": "TOI CUPIDE... KRRR...{SAUT}HUMAINS TOUS ÉGOCENTRIQUES...(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0706",

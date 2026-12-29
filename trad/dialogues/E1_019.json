@@ -194,7 +194,7 @@
     "locuteur": "Michiko",
     "en": "I'll add you to the ranks of those who{SAUT}have betrayed me!{ATTENTE}",
     "locuteur_fr": "Michiko",
-    "fr": "Je vous joindrai au rang de ceux qui{SAUT}m'ont trahie!{ATTENTE}",
+    "fr": "Vous irez grossir les rangs de ceux{SAUT}qui m'ont trahie!{ATTENTE}",
     "_occurrences": 2
   },
   {
@@ -226,7 +226,7 @@
     "locuteur": "Michiko",
     "en": "You'll no doubt make a splendid feast!{ATTENTE}",
     "locuteur_fr": "Michiko",
-    "fr": "Vous ferez sans doute un festin!{ATTENTE}",
+    "fr": "Vous ferez sans doute un beau festin!{ATTENTE}",
     "_occurrences": 2
   },
   {

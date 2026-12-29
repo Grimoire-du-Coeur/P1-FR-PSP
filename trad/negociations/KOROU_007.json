@@ -117,7 +117,7 @@
   {
     "id": "KOROU.BIN:text:0630",
     "en": "  That's right. Now there's a good{SAUT}attitude.(*RESPONSE*)",
-    "fr": "  C'est ça. Voilà une bonne{SAUT}attitude.(*RESPONSE*)"
+    "fr": "  C'est ça.{SAUT}Voilà une bonne attitude.(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0631",
@@ -428,7 +428,7 @@
   {
     "id": "KOROU.BIN:resp:0060",
     "en": "What a funny face.(*RESPONSE*) ",
-    "fr": "Quelle tête drôle.(*RESPONSE*)"
+    "fr": "Drôle de tête.(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:resp:0061",

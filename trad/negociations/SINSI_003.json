@@ -12,7 +12,7 @@
   {
     "id": "SINSI.BIN:text:0205",
     "en": "  Urgh, I can not bring myself to care{SAUT}any less! Here is my spell card;{SAUT}do what you will with it!(*OPTION*)",
-    "fr": "  Urgh, je m'en soucie comme de rien!{SAUT}Voici ma carte de sort:{SAUT}faites-en ce que vous voulez!(*OPTION*)"
+    "fr": "  Urgh, tout cela m'est égal!{SAUT}Voici ma carte de sort:{SAUT}faites-en ce que vous voulez!(*OPTION*)"
   },
   {
     "id": "SINSI.BIN:text:0206",
@@ -192,7 +192,7 @@
   {
     "id": "SINSI.BIN:text:0241",
     "en": " Y-You stand to gain n-nothing from...{SAUT}k-killing me... You are dangerous,{SAUT}human...(*RESPONSE*)",
-    "fr": " V-Vous ne gagnerez r-rien à...{SAUT}me t-tuer... Vous êtes dangereux,{SAUT}humain...(*RESPONSE*)"
+    "fr": " V-Vous ne gagnerez r-rien à...{SAUT}me t-tuer...{SAUT}Vous êtes dangereux, humain...(*RESPONSE*)"
   },
   {
     "id": "SINSI.BIN:text:0242",
@@ -288,7 +288,7 @@
   {
     "id": "SINSI.BIN:text:0261",
     "en": "  I ask for a [FFF4] of you.{SAUT}That is a gem worthy of me.(*OPTION*)",
-    "fr": "  Je vous demande un [FFF4].{SAUT}Voilà une gemme digne de moi.(*OPTION*)"
+    "fr": "  Je vous demande ceci: [FFF4].{SAUT}Voilà une gemme digne de moi.(*OPTION*)"
   },
   {
     "id": "SINSI.BIN:text:0262",
@@ -423,7 +423,7 @@
   {
     "id": "SINSI.BIN:text:0285",
     "en": " You don't care what others think of{SAUT}you...? Is... Is that so...? P-Please,{SAUT}spare my life!(*RESPONSE*)",
-    "fr": " Le regard des autres vous est égal...?{SAUT}Est... Est-ce vrai...? De grâce,{SAUT}épargnez-moi!(*RESPONSE*)",
+    "fr": " Le regard des autres vous est égal...?{SAUT}Est... Est-ce vrai...?{SAUT}De grâce, épargnez-moi!(*RESPONSE*)",
     "_occurrences": 5
   },
   {
@@ -522,6 +522,6 @@
   {
     "id": "SINSI.BIN:text:0318",
     "en": " I knew it! You fell for it, you demon{SAUT}murderer! You won't be forgiven!(*RESPONSE*)",
-    "fr": " Je le savais! Vous êtes tombé dedans,{SAUT}tueur de démons! Point de pardon!(*RESPONSE*)"
+    "fr": " Je le savais! Vous voilà pris,{SAUT}tueur de démons! Point de pardon!(*RESPONSE*)"
   }
 ]

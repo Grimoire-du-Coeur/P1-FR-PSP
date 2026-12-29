@@ -2,7 +2,7 @@
   {
     "id": "KOUMAN.BIN:text:0000",
     "en": "Hmm... Your opinion is foolish, but{SAUT}amusing nonetheless. Consider yourself{SAUT}lucky.{ATTENTE}",
-    "fr": "Hmm... Ton avis est sot, mais amusant{SAUT}malgré tout. Estime-toi{SAUT}chanceux.{ATTENTE}"
+    "fr": "Hmm... Ton avis est sot,{SAUT}mais amusant malgré tout.{SAUT}Estime-toi chanceux.{ATTENTE}"
   },
   {
     "id": "KOUMAN.BIN:text:0001",
@@ -12,7 +12,7 @@
   {
     "id": "KOUMAN.BIN:text:0002",
     "en": "{PAGE}I ask of you: what value do you place{SAUT}on my spell card?[FFFD][04FF][F500]   As I expected! The weaker the being, the{SAUT}more desperate they are for my help!{ATTENTE}",
-    "fr": "{PAGE}Je te le demande : quelle valeur{SAUT}accordes-tu à ma carte de sort?[FFFD][04FF][F500]   Comme prévu! Plus l'être est faible, plus{SAUT}il réclame mon aide avec désespoir!{ATTENTE}"
+    "fr": "{PAGE}Je te le demande: quelle valeur{SAUT}accordes-tu à ma carte de sort?[FFFD][04FF][F500]   Comme prévu! Plus l'être est faible, plus{SAUT}il réclame mon aide avec désespoir!{ATTENTE}"
   },
   {
     "id": "KOUMAN.BIN:text:0003",
@@ -53,7 +53,7 @@
   {
     "id": "KOUMAN.BIN:text:0010",
     "en": " I see... You want my power? I assume{SAUT}there is something in it for me, yes?[FFFD][09FF][F500]   Fool! I don't bother dealing with{SAUT}halfwits such as you!(*RESPONSE*)",
-    "fr": " Je vois... Tu veux ma force? J'imagine{SAUT}qu'il y a quelque chose pour moi, oui?[FFFD][09FF][F500]   Sot! Je ne traite pas avec des{SAUT}demi-portions comme toi!(*RESPONSE*)"
+    "fr": " Je vois... Tu veux ma force? J'imagine{SAUT}qu'il y a quelque chose pour moi, oui?[FFFD][09FF][F500]   Sot! Je ne traite pas avec{SAUT}des demeurés comme toi!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0011",
@@ -79,7 +79,7 @@
   {
     "id": "KOUMAN.BIN:text:0015",
     "en": "Stop it! I denounce your voice! You can{SAUT}be silent now![FFFD][0CFF][F500]   Ugh... It's hard to believe... a being{SAUT}such as you could emit ultrasonic{SAUT}soundwaves...(*RESPONSE*)",
-    "fr": "Arrête! Je dénonce ta voix! Tu peux te{SAUT}taire à présent![FFFD][0CFF][F500]   Ugh... J'ai peine à le croire... qu'un{SAUT}être comme toi puisse émettre des{SAUT}ultrasons...(*RESPONSE*)"
+    "fr": "Arrête! Ta voix est une offense!{SAUT}Tu peux te taire à présent![FFFD][0CFF][F500]   Ugh... J'ai peine à le croire... qu'un{SAUT}être comme toi puisse émettre des{SAUT}ultrasons...(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0016",
@@ -119,7 +119,7 @@
   {
     "id": "KOUMAN.BIN:text:0023",
     "en": "{PAGE}So, tell me... What aspect of mine{SAUT}attracted you to me?[FFFD][17FF][F500]It's fine. I will live up to your{SAUT}expectations. Tell me your desires.[FFFD][18FF][F500]Hmm... Your words are eccentric.{SAUT}Humans may have some merit after all.(*RESPONSE*)",
-    "fr": "{PAGE}Alors dis-moi... Quel aspect de moi{SAUT}t'a attiré vers moi?[FFFD][17FF][F500]C'est bien. Je serai à la hauteur de tes{SAUT}attentes. Dis-moi tes désirs.[FFFD][18FF][F500]Hmm... Tes mots sont excentriques.{SAUT}Les humains ont peut-être du mérite.(*RESPONSE*)"
+    "fr": "{PAGE}Alors dis-moi...{SAUT}Qu'est-ce qui t'a attiré en moi?[FFFD][17FF][F500]C'est bien. Je serai à la hauteur de tes{SAUT}attentes. Dis-moi tes désirs.[FFFD][18FF][F500]Hmm... Tes mots sont excentriques.{SAUT}Les humains ont peut-être du mérite.(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0024",
@@ -169,12 +169,12 @@
   {
     "id": "KOUMAN.BIN:text:0033",
     "en": "{PAGE}You disgust me! Take back your words![FFFD][1FFF][F500]Insolent wretch! Men do not interest me!(*RESPONSE*)",
-    "fr": "{PAGE}Tu me dégoûtes! Reprends tes mots![FFFD][1FFF][F500]Misérable! Les hommes m'intéressent pas!(*RESPONSE*)"
+    "fr": "{PAGE}Tu me dégoûtes! Reprends tes mots![FFFD][1FFF][F500]Rustre! Les hommes ne m'intéressent pas!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0034",
     "en": "   I know humans use so very little of{SAUT}their brains, but do try to think for{SAUT}a moment: I'm a man...[FFFD][20FF][F500] Human boy... Now would be a good time{SAUT}to turn back...(*RESPONSE*)",
-    "fr": "   Je sais que les humains usent bien peu{SAUT}de leur cervelle, mais tente de penser{SAUT}un instant : je suis un homme...[FFFD][20FF][F500] Garçon humain... Ce serait le bon moment{SAUT}pour faire demi-tour...(*RESPONSE*)"
+    "fr": "   Je sais que les humains usent bien{SAUT}peu de leur cervelle, mais tente de{SAUT}penser un instant: je suis un homme...[FFFD][20FF][F500] Garçon humain... Ce serait le bon moment{SAUT}pour faire demi-tour...(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0035",
@@ -279,7 +279,7 @@
   {
     "id": "KOUMAN.BIN:text:0055",
     "en": "  That is your principle? Then answer me{SAUT}this! Are you contented with killing{SAUT}demons?[FFFD][2DFF][F500]  A fool's expression of foolishness!{SAUT}Place a priority on thinking before you{SAUT}open your mouth![FFFD][2EFF][F500] Don't make me laugh! You would be lucky{SAUT}to hold a dead man's attention with{SAUT}such childish preaching!(*RESPONSE*)",
-    "fr": "  C'est là ton principe? Alors réponds à{SAUT}ceci! Te contentes-tu de tuer des{SAUT}démons?[FFFD][2DFF][F500]  L'expression de la sottise par un sot!{SAUT}Donne la priorité à la pensée avant{SAUT}d'ouvrir la bouche![FFFD][2EFF][F500] Ne me fais pas rire! Tu aurais de la{SAUT}chance de retenir l'attention d'un mort{SAUT}avec un prêche si puéril!(*RESPONSE*)"
+    "fr": "  C'est là ton principe?{SAUT}Alors réponds à ceci!{SAUT}Te contentes-tu de tuer des démons?[FFFD][2DFF][F500]  L'expression de la sottise par un sot!{SAUT}Donne la priorité à la pensée avant{SAUT}d'ouvrir la bouche![FFFD][2EFF][F500] Ne me fais pas rire! Tu aurais de la{SAUT}chance de retenir l'attention d'un mort{SAUT}avec un prêche si puéril!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0056",
@@ -289,12 +289,12 @@
   {
     "id": "KOUMAN.BIN:text:0057",
     "en": "   Muahahaha! You say such interesting{SAUT}things. Perhaps you could be groomed{SAUT}into my successor.[FFFD][2FFF][F500]  Huahaha! What a vigorous little human!{SAUT}You'd make an excellent pet.(*RESPONSE*)",
-    "fr": "   Muahahaha! Tu dis des choses si{SAUT}curieuses. Peut-être pourrais-tu être{SAUT}formé comme mon successeur.[FFFD][2FFF][F500]  Huahaha! Quel petit humain vigoureux!{SAUT}Tu ferais un excellent animal.(*RESPONSE*)"
+    "fr": "   Muahahaha! Tu dis des choses si{SAUT}curieuses. Peut-être pourrais-tu être{SAUT}formé comme mon successeur.[FFFD][2FFF][F500]  Huahaha! Quel petit humain vigoureux!{SAUT}Tu ferais un excellent toutou.(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0058",
     "en": "Hm... Do you inferior beings have no{SAUT}sense of fear? What emotions do I stir{SAUT}in you?[FFFD][30FF][F500]  Child! I am the wrong demon for this{SAUT}display of arrogance! Now is your only{SAUT}chance to apologize.[FFFD][31FF][F500] What are you weaklings saying!? I hope{SAUT}you die from hitting your head on the{SAUT}corner of tofu!(*RESPONSE*)",
-    "fr": "Hm... Vous les êtres inférieurs n'avez{SAUT}aucun sens de la peur? Quelles émotions{SAUT}éveille-je en toi?[FFFD][30FF][F500]  Enfant! Je suis le mauvais démon pour{SAUT}cette arrogance! C'est ta seule chance{SAUT}de t'excuser.[FFFD][31FF][F500] Que dites-vous, faibles!? J'espère que{SAUT}tu mourras en te cognant la tête au{SAUT}coin d'un tofu!(*RESPONSE*)"
+    "fr": "Hm... Vous, êtres inférieurs,{SAUT}ignorez-vous la peur?{SAUT}Quelles émotions éveillé-je en toi?[FFFD][30FF][F500]  Enfant! Je suis le mauvais démon pour{SAUT}cette arrogance! C'est ta seule chance{SAUT}de t'excuser.[FFFD][31FF][F500] Que dites-vous, faibles!? J'espère que{SAUT}tu mourras en te cognant la tête au{SAUT}coin d'un tofu!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0059",
@@ -364,7 +364,7 @@
   {
     "id": "KOUMAN.BIN:text:0073",
     "en": "Insolent cur! I can't negotiate with{SAUT}barbarians!(*RESPONSE*)",
-    "fr": "Insolent cuistre! Je ne négocie pas{SAUT}avec les barbares!(*RESPONSE*)"
+    "fr": "Chien insolent! Je ne négocie pas{SAUT}avec les barbares!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0074",
@@ -404,7 +404,7 @@
   {
     "id": "KOUMAN.BIN:text:0081",
     "en": "  Hmm... That is interesting. Do you{SAUT}believe such tales to be true?[FFFD][42FF][F500]Muahaha! Women are such absurd beings{SAUT}to put stock in such fiction!(*RESPONSE*)",
-    "fr": "  Hmm... Voilà qui est curieux. Crois-tu{SAUT}ces contes véridiques?[FFFD][42FF][F500]Muahaha! Les femmes sont des êtres{SAUT}absurdes de croire à telles fictions!(*RESPONSE*)"
+    "fr": "  Hmm... Voilà qui est curieux. Crois-tu{SAUT}ces contes véridiques?[FFFD][42FF][F500]Muahaha! Les femmes sont bien absurdes{SAUT}de croire à pareilles fictions!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0082",
@@ -414,7 +414,7 @@
   {
     "id": "KOUMAN.BIN:text:0083",
     "en": " Hmm... I like your song. Did you write{SAUT}it yourself?[FFFD][44FF][F500]  You can stop that now! Your voice is not{SAUT}something to be endured for this long!(*RESPONSE*)",
-    "fr": " Hmm... J'aime ton chant. L'as-tu écrit{SAUT}toi-même?[FFFD][44FF][F500]  Tu peux arrêter! Ta voix n'est pas{SAUT}une chose à endurer si longtemps!(*RESPONSE*)"
+    "fr": " Hmm... J'aime ton chant.{SAUT}L'as-tu écrit toi-même?[FFFD][44FF][F500]  Tu peux arrêter! Ta voix n'est pas{SAUT}une chose à endurer si longtemps!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0084",
@@ -464,7 +464,7 @@
   {
     "id": "KOUMAN.BIN:text:0094",
     "en": " Conceited women live short lives!{SAUT}Shall I prove this truth to you?[FFFD][4EFF][F500]   How laughable! Huaha, to think that I{SAUT}would be taken by a woman's taunting!(*RESPONSE*)",
-    "fr": " Les femmes vaniteuses vivent peu!{SAUT}Dois-je t'en prouver la vérité?[FFFD][4EFF][F500]   Quel risible! Huaha, penser que je{SAUT}céderais aux railleries d'une femme!(*RESPONSE*)"
+    "fr": " Les femmes vaniteuses vivent peu!{SAUT}Dois-je t'en prouver la vérité?[FFFD][4EFF][F500]   Risible! Huaha, penser que je{SAUT}céderais aux railleries d'une femme!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0095",

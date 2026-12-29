@@ -140,7 +140,7 @@
   {
     "id": "EBOOT.BIN:LE_UI:OFF_1E4EFC",
     "en": "Replay",
-    "fr": "Revoir",
+    "fr": "Idem",
     "max": 6
   },
   {
@@ -524,7 +524,7 @@
   {
     "id": "EBOOT.BIN:LE_UI:OFF_1EED38",
     "en": "Go to the hallway",
-    "fr": "Aller au couloir",
+    "fr": "Vers le couloir",
     "max": 17
   },
   {

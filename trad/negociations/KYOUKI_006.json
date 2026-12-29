@@ -2,7 +2,7 @@
   {
     "id": "KYOUKI.BIN:text:0593",
     "en": "  Oh really... Well... If it's for your{SAUT}sake, I guess...(*RESPONSE*)",
-    "fr": "  Ah ouais... Bon... Si c'est pour toi,{SAUT}j'imagine...(*RESPONSE*)"
+    "fr": "  Ah ouais... Bon...{SAUT}Si c'est pour toi, j'imagine...(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0594",
@@ -67,7 +67,7 @@
   {
     "id": "KYOUKI.BIN:text:0606",
     "en": "  Arrgggh! Wh-What are you doing!? You're{SAUT}inhumane! Ohhh, s-stop it...(*RESPONSE*)",
-    "fr": "  Arrgggh! Q-Que fais-tu!? T'es{SAUT}inhumain! Ohhh, a-arrête...(*RESPONSE*)"
+    "fr": "  Arrgggh! T-Tu fais quoi!?{SAUT}T'es inhumain! Ohhh, a-arrête...(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0607",

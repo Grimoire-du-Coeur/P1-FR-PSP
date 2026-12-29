@@ -7,7 +7,7 @@
   {
     "id": "KEMONO.BIN:text:0610",
     "en": "  AWOOO! ME SHOW TO YOU! THIS KIND OF{SAUT}ADDICTING!(*RESPONSE*)",
-    "fr": "  AWOOO! MOI TE MONTRER! ÇA PLUTÔT{SAUT}GRISANT!(*RESPONSE*)"
+    "fr": "  AWOOO! MOI TE MONTRER!{SAUT}ÇA PLUTÔT GRISANT!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0611",
@@ -67,13 +67,13 @@
   {
     "id": "KEMONO.BIN:text:0622",
     "en": "   ME MAD AT YOU! ME EAT YOU WHOLE!(*RESPONSE*)",
-    "fr": "   MOI FOU CONTRE TOI! MOI TE GOBER!(*RESPONSE*)",
+    "fr": "   MOI FÂCHÉ CONTRE TOI! MOI TE GOBER!(*RESPONSE*)",
     "_occurrences": 2
   },
   {
     "id": "KEMONO.BIN:text:0623",
     "en": "   YOU NOT KNOW TERROR? YOU HUMAN, SO THAT{SAUT}OKAY. GIVE ME SOMETHING AND ME TELL...[FFF1](*RESPONSE*)",
-    "fr": "   TOI PAS SU LA TERREUR? TOI HUMAIN, ÇA{SAUT}VA. DONNE TRUC ET MOI DIRE...[FFF1](*RESPONSE*)",
+    "fr": "   TOI IGNORER LA TERREUR? TOI HUMAIN,{SAUT}ÇA VA. DONNE TRUC ET MOI DIRE...[FFF1](*RESPONSE*)",
     "_occurrences": 2
   },
   {
@@ -84,12 +84,12 @@
   {
     "id": "KEMONO.BIN:text:0625",
     "en": "YOU PRACTICE ON ME! ME MAD!(*RESPONSE*)",
-    "fr": "TOI T'ENTRAÎNER SUR MOI! MOI FOU!(*RESPONSE*)"
+    "fr": "TOI T'ENTRAÎNER SUR MOI! MOI FÂCHÉ!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0626",
     "en": "YOU KNOW ME WEAKNESS... ME CAN NO{SAUT}DEFY...(*RESPONSE*)",
-    "fr": "TOI SAIS MON POINT FAIBLE... MOI PAS{SAUT}DÉFIER...(*RESPONSE*)"
+    "fr": "TOI SAIS MON POINT FAIBLE...{SAUT}MOI PAS DÉFIER...(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0627",
@@ -104,7 +104,7 @@
   {
     "id": "KEMONO.BIN:text:0629",
     "en": "  THAT NOT SCARY! THAT FUNNY! ME{SAUT}INTERESTED!(*RESPONSE*)",
-    "fr": "  ÇA PAS PEUR! ÇA DRÔLE! MOI{SAUT}INTÉRESSÉ!(*RESPONSE*)"
+    "fr": "  ÇA PAS PEUR! ÇA DRÔLE!{SAUT}MOI INTÉRESSÉ!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0630",
@@ -124,7 +124,7 @@
   {
     "id": "KEMONO.BIN:text:0633",
     "en": " ROAAAAAR! HIDING SECRET FROM ME NOT{SAUT}GOOD!(*RESPONSE*)",
-    "fr": " ROAAAAAR! CACHER SECRET À MOI PAS{SAUT}BON!(*RESPONSE*)"
+    "fr": " ROAAAAAR!{SAUT}CACHER SECRET À MOI PAS BON!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0634",
@@ -134,7 +134,7 @@
   {
     "id": "KEMONO.BIN:text:0635",
     "en": "   ME NOT REPEAT! YOU BRING NOTE NEXT TIME!{SAUT}ROAAAAAAAAAR!(*RESPONSE*)",
-    "fr": "   MOI PAS RÉPÉTER! PRENDS NOTE APRÈS!{SAUT}ROAAAAAAAAAR!(*RESPONSE*)"
+    "fr": "   MOI PAS RÉPÉTER!{SAUT}PRENDS NOTE APRÈS! ROAAAAAAAAAR!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0636",
@@ -144,12 +144,12 @@
   {
     "id": "KEMONO.BIN:text:0637",
     "en": "   THAT SONG... NO, ME NOT JUDGE. ME HAVE{SAUT}BAD FEELING...(*RESPONSE*)",
-    "fr": "   CE CHANT... NON, MOI PAS JUGER. MOI{SAUT}MAUVAIS PRESSENTI...(*RESPONSE*)"
+    "fr": "   CE CHANT... NON,{SAUT}MOI PAS JUGER. MOI INQUIET...(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0638",
     "en": "  THAT NOT RIGHT! SONG OF [FFF0]NOT{SAUT}THAT!{ATTENTE}",
-    "fr": "  ÇA PAS BON! CHANT DE [FFF0]PAS{SAUT}ÇA!{ATTENTE}"
+    "fr": "  ÇA PAS BON! CHANT DE [FFF0] PAS{SAUT}ÇA!{ATTENTE}"
   },
   {
     "id": "KEMONO.BIN:text:0639",
@@ -164,7 +164,7 @@
   {
     "id": "KEMONO.BIN:text:0641",
     "en": "HMM... YOU AGGRESSIVE HUMAN! MIGHT NOT{SAUT}BE BAD...(*RESPONSE*)",
-    "fr": "HMM... TOI HUMAIN MORDANT! PEUT-ÊTRE PAS{SAUT}MAL...(*RESPONSE*)"
+    "fr": "HMM... TOI HUMAIN MORDANT!{SAUT}PEUT-ÊTRE PAS MAL...(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0642",
@@ -189,7 +189,7 @@
   {
     "id": "KEMONO.BIN:text:0648",
     "en": "   YOU EAT RICE? ME NOT BIG FAN. MAYBE WE{SAUT}NOT GET ALONG...{ATTENTE}",
-    "fr": "   TOI MANGER RIZ? MOI PAS FAN. PEUT-ÊTRE{SAUT}NOUS PAS ALLER...{ATTENTE}"
+    "fr": "   TOI MANGER RIZ? MOI PAS FAN.{SAUT}PEUT-ÊTRE NOUS PAS PAREILS...{ATTENTE}"
   },
   {
     "id": "KEMONO.BIN:text:0649",
@@ -199,7 +199,7 @@
   {
     "id": "KEMONO.BIN:text:0650",
     "en": "ME LIKE MEAT! WE GET ALONG! WE FRIENDS!(*RESPONSE*)",
-    "fr": "MOI AIMER VIANDE! NOUS ALLER! NOUS AMIS!(*RESPONSE*)"
+    "fr": "VIANDE, BON! NOUS PAREILS! NOUS AMIS!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0651",
@@ -229,7 +229,7 @@
   {
     "id": "KEMONO.BIN:text:0656",
     "en": "YOU MAKE ME MAD! ME UPSET!(*RESPONSE*)",
-    "fr": "TOI ME RENDRE FOU! MOI FÂCHÉ!(*RESPONSE*)"
+    "fr": "TOI ÉNERVER MOI! MOI FÂCHÉ!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0657",
@@ -269,7 +269,7 @@
   {
     "id": "KEMONO.BIN:text:0664",
     "en": "   ROAAAAAR! YOU HURRY AND DECIDE! ME NO{SAUT}APOLOGIZE ANYMORE!(*RESPONSE*)",
-    "fr": "   ROAAAAAR! DÉCIDE VITE! MOI PLUS{SAUT}M'EXCUSER!(*RESPONSE*)"
+    "fr": "   ROAAAAAR! DÉCIDE VITE!{SAUT}MOI PLUS M'EXCUSER!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0665",
@@ -319,7 +319,7 @@
   {
     "id": "KEMONO.BIN:text:0674",
     "en": "{PAGE}HUMAN HAVE NO LOVE!? ME STILL EAT YOU{SAUT}WHOLE!(*RESPONSE*)",
-    "fr": "{PAGE}HUMAIN SANS AMOUR!? MOI TE GOBER QUAND{SAUT}MÊME!(*RESPONSE*)"
+    "fr": "{PAGE}HUMAIN SANS AMOUR!?{SAUT}MOI TE GOBER QUAND MÊME!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0675",
@@ -344,7 +344,7 @@
   {
     "id": "KEMONO.BIN:text:0679",
     "en": " ME SAY TO YOU KINDLY, BUT YOU STILL NOT{SAUT}SATISFIED!?(*RESPONSE*)",
-    "fr": " MOI PARLER GENTIL, ET TOI ENCORE PAS{SAUT}CONTENT!?(*RESPONSE*)"
+    "fr": " MOI PARLER GENTIL,{SAUT}ET TOI ENCORE PAS CONTENT!?(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0680",
@@ -354,7 +354,7 @@
   {
     "id": "KEMONO.BIN:text:0681",
     "en": " WHY YOU SMILE...? ME NO UNDERSTAND{SAUT}HUMAN...(*RESPONSE*)",
-    "fr": " POURQUOI TOI SOURIRE...? MOI PAS PIGER{SAUT}HUMAIN...(*RESPONSE*)"
+    "fr": " POURQUOI TOI SOURIRE...?{SAUT}MOI PAS PIGER HUMAIN...(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0682",
@@ -379,7 +379,7 @@
   {
     "id": "KEMONO.BIN:text:0686",
     "en": " YOU STUDY DEMON BEFORE NEGOTIATION!{SAUT}NOT ALL [FFF0]AS NICE AS ME.(*RESPONSE*)",
-    "fr": " ÉTUDIE DÉMON AVANT NÉGOCE!{SAUT}PAS TOUS [FFF0]GENTILS COMME MOI.(*RESPONSE*)"
+    "fr": " ÉTUDIE DÉMON AVANT NÉGOCE!{SAUT}PAS TOUS [FFF0] GENTILS COMME MOI.(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0687",
@@ -479,7 +479,7 @@
   {
     "id": "KEMONO.BIN:text:0706",
     "en": "  NONE OF THAT! YOU SCOLD, YOU TELL WHAT{SAUT}WRONG!(*RESPONSE*)",
-    "fr": "  RIEN DE ÇA! SI TOI GRONDER, DIS CE QUI{SAUT}CLOCHE!(*RESPONSE*)"
+    "fr": "  RIEN DE ÇA! SI TOI GRONDER,{SAUT}DIS CE QUI CLOCHE!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0707",
@@ -494,7 +494,7 @@
   {
     "id": "KEMONO.BIN:text:0709",
     "en": " AWOOO! YOU ANSWER. THAT ALONE MAKE ME{SAUT}HAPPY.(*RESPONSE*)",
-    "fr": " AWOOO! TOI RÉPONDRE. ÇA SEUL ME REND{SAUT}RAVI.(*RESPONSE*)"
+    "fr": " AWOOO! TOI RÉPONDRE.{SAUT}ÇA SEUL ME REND RAVI.(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0710",

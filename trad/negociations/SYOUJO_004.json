@@ -24,7 +24,7 @@
   {
     "id": "SYOUJO.BIN:text:0318",
     "en": "Ooooh, are you embarrassed? You're so{SAUT}cute, mister!(*RESPONSE*)",
-    "fr": "Ooooh, t'es gêné? T'es trop mignon,{SAUT}monsieur!(*RESPONSE*)"
+    "fr": "Ooooh, t'es gêné?{SAUT}T'es trop mignon, monsieur!(*RESPONSE*)"
   },
   {
     "id": "SYOUJO.BIN:text:0319",
@@ -254,7 +254,7 @@
   {
     "id": "SYOUJO.BIN:text:0372",
     "en": " You're such an idiot! You'll fall{SAUT}for anything!(*RESPONSE*)",
-    "fr": " T'es trop bête! Tu gobes{SAUT}tout!(*RESPONSE*)",
+    "fr": " T'es trop bête!{SAUT}Tu gobes tout!(*RESPONSE*)",
     "_occurrences": 3
   },
   {

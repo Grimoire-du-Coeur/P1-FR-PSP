@@ -255,7 +255,7 @@
     "locuteur": "Yukino",
     "en": "I'm surprised Maki's mom made it to{SAUT}the shrine.{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Ça m'étonne que la mère de Maki soit{SAUT}arrivée jusqu'à l'autel.{ATTENTE}"
+    "fr": "Ça m'étonne que la mère de Maki soit{SAUT}arrivée jusqu'au temple.{ATTENTE}"
   },
   {
     "id": "E2.BIN:054:0007",
@@ -401,7 +401,7 @@
     "locuteur": "Nurse",
     "en": "Hey! You have to wait your turn just{SAUT}like everyone else!{ATTENTE}",
     "locuteur_fr": "Infirmière",
-    "fr": "Eh! Tu dois attendre ton tour comme{SAUT}tout le monde!{ATTENTE}"
+    "fr": "Hé! Attendez votre tour{SAUT}comme tout le monde!{ATTENTE}"
   },
   {
     "id": "E2.BIN:064:0001",
@@ -492,7 +492,7 @@
     "locuteur": "Nurse",
     "en": "Hm? Aren't you Maki Sonomura's friend?{ATTENTE}",
     "locuteur_fr": "Infirmière",
-    "fr": "Eh? T'es pas l'ami de Maki Sonomura?{ATTENTE}"
+    "fr": "Tiens, un ami de Maki Sonomura?{ATTENTE}"
   },
   {
     "id": "E2.BIN:066:0002",
@@ -639,7 +639,7 @@
     "locuteur": "Nurse",
     "en": "Her only daughter is in the hospital and{SAUT}she hasn't visited even once!{ATTENTE}",
     "locuteur_fr": "Infirmière",
-    "fr": "Sa seule fille est à l'hôpital et{SAUT}elle n'est jamais venue voir!{ATTENTE}"
+    "fr": "Sa fille unique est à l'hôpital et{SAUT}elle n'est jamais venue la voir!{ATTENTE}"
   },
   {
     "id": "E2.BIN:068:0009",

@@ -162,7 +162,7 @@
   {
     "id": "SLIME.BIN:text:0144",
     "en": "I bet you were just gonna make fun of{SAUT}me because I'm so low class! What a{SAUT}nasty human!(*RESPONSE*)",
-    "fr": "Je parie que tu allais te moquer de{SAUT}moi parce que je suis si bas! Quel{SAUT}sale humain!(*RESPONSE*)"
+    "fr": "Je parie que tu allais te moquer{SAUT}de moi parce que je suis un{SAUT}moins que rien! Quel sale humain!(*RESPONSE*)"
   },
   {
     "id": "SLIME.BIN:text:0145",
@@ -252,7 +252,7 @@
   {
     "id": "SLIME.BIN:text:0162",
     "en": "  Are you actually weaker than me?{SAUT}You must really suck...(*OPTION*)",
-    "fr": "T'es vraiment plus faible que moi?{SAUT}Tu dois vraiment craindre...(*OPTION*)"
+    "fr": "T'es vraiment plus faible que moi?{SAUT}Tu dois vraiment être nul...(*OPTION*)"
   },
   {
     "id": "SLIME.BIN:text:0163",

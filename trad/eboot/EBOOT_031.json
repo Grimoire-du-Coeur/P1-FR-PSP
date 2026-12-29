@@ -110,7 +110,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2AD866",
     "en": " > Yukino picked on the demon!{FERME}",
-    "fr": " > Yukino a brimé le démon!{FERME}",
+    "fr": " > Yukino a vexé le démon!{FERME}",
     "max": 30
   },
   {
@@ -206,7 +206,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2ADBFE",
     "en": " Nanjo tried bribing the demon with{SAUT}",
-    "fr": "Nanjo a voulu acheter le démon d'un{SAUT}",
+    "fr": "Nanjo soudoie le démon avec un{SAUT}",
     "max": 35
   },
   {
@@ -350,13 +350,13 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2B4C6A",
     "en": "                     Class 2-3{FERME}",
-    "fr": "                    Classe 2-3{FERME}",
+    "fr": "                    Salle 2-3{FERME}",
     "max": 30
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2B4CA8",
     "en": "              1F Room{FERME}",
-    "fr": "             RC Salle{FERME}",
+    "fr": "             Salle RC{FERME}",
     "max": 21
   },
   {
@@ -410,7 +410,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2B4EB8",
     "en": "              Cafeteria{FERME}",
-    "fr": "              Cantine{FERME}",
+    "fr": "              Cafétéria{FERME}",
     "max": 23,
     "_occurrences": 2
   },
@@ -443,45 +443,45 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2B530A",
     "en": "             3F Classroom{FERME}",
-    "fr": "             2e Salle{FERME}",
+    "fr": "             Salle 2e{FERME}",
     "max": 25
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2B533E",
     "en": "           3F Warehouse{FERME}",
-    "fr": "           2e Entrepôt{FERME}",
+    "fr": "           Entrepôt 2e{FERME}",
     "max": 23
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2B536E",
     "en": "           3F Classroom{FERME}",
-    "fr": "           2e Salle{FERME}",
+    "fr": "           Salle 2e{FERME}",
     "max": 23
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2B539E",
     "en": "           4F Classroom{FERME}",
-    "fr": "           3e Salle{FERME}",
+    "fr": "           Salle 3e{FERME}",
     "max": 23
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2B53CE",
     "en": "           5F Classroom{FERME}",
-    "fr": "           4e Salle{FERME}",
+    "fr": "           Salle 4e{FERME}",
     "max": 23,
     "_occurrences": 3
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2B545E",
     "en": "           8F Classroom{FERME}",
-    "fr": "           7e Salle{FERME}",
+    "fr": "           Salle 7e{FERME}",
     "max": 23,
     "_occurrences": 2
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2B54BE",
     "en": "           9F Classroom{FERME}",
-    "fr": "           8e Salle{FERME}",
+    "fr": "           Salle 8e{FERME}",
     "max": 23
   },
   {
@@ -554,19 +554,19 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2B647E",
     "en": "           1F Passageway{FERME}",
-    "fr": "           RC Couloir{FERME}",
+    "fr": "           Couloir RC{FERME}",
     "max": 24
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2B64B0",
     "en": "          Class 2-4{FERME}",
-    "fr": "         Classe 2-4{FERME}",
+    "fr": "         Salle 2-4{FERME}",
     "max": 19
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2B64D8",
     "en": "              Class 1-4{FERME}",
-    "fr": "             Classe 1-4{FERME}",
+    "fr": "             Salle 1-4{FERME}",
     "max": 23
   },
   {
@@ -578,19 +578,19 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2B653E",
     "en": "           Cafeteria{FERME}",
-    "fr": "           Cantine{FERME}",
+    "fr": "           Cafétéria{FERME}",
     "max": 20
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2B6568",
     "en": "              Class 3-1{FERME}",
-    "fr": "             Classe 3-1{FERME}",
+    "fr": "             Salle 3-1{FERME}",
     "max": 23
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2B6598",
     "en": "              Class 2-5{FERME}",
-    "fr": "             Classe 2-5{FERME}",
+    "fr": "             Salle 2-5{FERME}",
     "max": 23,
     "_occurrences": 2
   },
@@ -604,20 +604,20 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2B65FE",
     "en": "           Class 1-3{FERME}",
-    "fr": "          Classe 1-3{FERME}",
+    "fr": "          Salle 1-3{FERME}",
     "max": 20,
     "_occurrences": 2
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2B6628",
     "en": "              Class 3-6{FERME}",
-    "fr": "             Classe 3-6{FERME}",
+    "fr": "             Salle 3-6{FERME}",
     "max": 23
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2B6658",
     "en": "              Class 3-7{FERME}",
-    "fr": "             Classe 3-7{FERME}",
+    "fr": "             Salle 3-7{FERME}",
     "max": 23,
     "_occurrences": 2
   }

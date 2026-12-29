@@ -381,7 +381,7 @@
     "locuteur": "Elly",
     "en": "I'm sorry...{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Désolé...{ATTENTE}"
+    "fr": "Désolée...{ATTENTE}"
   },
   {
     "id": "E1.BIN:066:0055",
@@ -493,7 +493,7 @@
     "locuteur": "Yukino",
     "en": "Heh... {PAUSE}[1E00]Don't worry, you can hold us{SAUT}to it!{PAUSE}[1E00] All of us!{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Hé... {PAUSE}[1E00]T'inquiétez pas, on y sera!{SAUT}{PAUSE}[1E00] Tous!{ATTENTE}"
+    "fr": "Heh... {PAUSE}[1E00]Vous inquiétez pas, on y sera!{SAUT}{PAUSE}[1E00]Tous!{ATTENTE}"
   },
   {
     "id": "E1.BIN:066:0071",

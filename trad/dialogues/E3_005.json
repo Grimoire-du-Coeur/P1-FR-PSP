@@ -73,7 +73,7 @@
     "locuteur": "Ayase",
     "en": "Y'think they'd melt if I cast Agi on 'em?{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Ils fondraient si je lance Agi sur eux?{ATTENTE}",
+    "fr": "Ils fondraient si je lançais Agi sur eux?{ATTENTE}",
     "_occurrences": 2
   },
   {
@@ -144,14 +144,14 @@
     "locuteur": "Brown",
     "en": "I-I-Is it a 10,000-yen bill!? 'Cause if{SAUT}it is, dibs!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "C-C-C'est un billet de 10 000 yens!?{SAUT}Parce que si oui, je prems!{ATTENTE}"
+    "fr": "C-C-C'est un billet de 10 000 yens!?{SAUT}Parce que si oui, prems!{ATTENTE}"
   },
   {
     "id": "E3.BIN:036:0027",
     "locuteur": "Brown",
     "en": "Dibs, you hear me!? I saw it first!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "C'est à moi!? Je l'ai vu avant!{ATTENTE}"
+    "fr": "Prems, t'as entendu!? Je l'ai vu avant!{ATTENTE}"
   },
   {
     "id": "E3.BIN:036:0028",
@@ -172,7 +172,7 @@
     "locuteur": "Brown",
     "en": "I would never steal money like that.{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Jamais je ne volerais ainsi.{ATTENTE}"
+    "fr": "Voler de l'argent, moi? Jamais.{ATTENTE}"
   },
   {
     "id": "E3.BIN:036:0031",

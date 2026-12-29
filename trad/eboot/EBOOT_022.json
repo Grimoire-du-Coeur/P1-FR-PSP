@@ -296,7 +296,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_289716",
     "en": " > The school gates are tightly closed...{ATTENTE}",
-    "fr": " > Les grilles du lycée sont closes...{ATTENTE}",
+    "fr": " > Le portail du lycée est fermé...{ATTENTE}",
     "max": 41
   },
   {
@@ -344,7 +344,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_289926",
     "en": " > The Himeno residence seems to be{SAUT}",
-    "fr": " > Le manoir Himeno semble fermé{SAUT}",
+    "fr": " > La maison Himeno semble fermée{SAUT}",
     "max": 35
   },
   {
@@ -368,7 +368,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2899F4",
     "en": "leave town!?{ATTENTE}",
-    "fr": "reste ici!?{ATTENTE}",
+    "fr": "suis bloqué!?{ATTENTE}",
     "max": 12
   },
   {

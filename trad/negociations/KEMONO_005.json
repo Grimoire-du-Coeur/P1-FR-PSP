@@ -2,17 +2,17 @@
   {
     "id": "KEMONO.BIN:text:0408",
     "en": " RAAAAAAAR! ME EAT YOU WHOLE! MAXIMUM{SAUT}MAD!(*OPTION*)",
-    "fr": " RAAAAAAAR! MOI MANGER TOI CRU! FOU{SAUT}À FOND!(*OPTION*)"
+    "fr": " RAAAAAAAR! MOI MANGER TOI CRU! FÂCHÉ{SAUT}À FOND!(*OPTION*)"
   },
   {
     "id": "KEMONO.BIN:text:0409",
     "en": "  ＊whimper＊ ME SCARED... WORLD IS{SAUT}ENDING...(*OPTION*)",
-    "fr": "  ＊gémit＊ MOI PEUR... MONDE QUI{SAUT}FINIT...(*OPTION*)"
+    "fr": "  ＊gémit＊ MOI PEUR...{SAUT}MONDE QUI FINIT...(*OPTION*)"
   },
   {
     "id": "KEMONO.BIN:text:0410",
     "en": "  AWOOOO! ME REAL FUN! ME REALLY REALLY{SAUT}FUN!(*OPTION*)",
-    "fr": "  AWOOOO! MOI VRAI MARRANT! MOI VRAIMENT{SAUT}MARRANT!(*OPTION*)"
+    "fr": "  AWOOOO! MOI BIEN AMUSÉ!{SAUT}MOI VRAIMENT AMUSÉ!(*OPTION*)"
   },
   {
     "id": "KEMONO.BIN:text:0411",
@@ -32,7 +32,7 @@
   {
     "id": "KEMONO.BIN:text:0414",
     "en": "YOU INTERESTING! ME REALLY FUN!{SAUT}WE BEST FRIENDS!{ATTENTE}",
-    "fr": "TOI INTÉRESSANT! MOI VRAI MARRANT!{SAUT}NOUS GRANDS AMIS!{ATTENTE}"
+    "fr": "TOI INTÉRESSANT! MOI BIEN AMUSÉ!{SAUT}NOUS GRANDS AMIS!{ATTENTE}"
   },
   {
     "id": "KEMONO.BIN:text:0415",
@@ -52,7 +52,7 @@
   {
     "id": "KEMONO.BIN:text:0418",
     "en": " YOU REAL COOL, HUMAN. INCREDIBLE! ME{SAUT}LISTEN TO YOU!(*OPTION*)",
-    "fr": " TOI VRAI COOL, HUMAIN. INCROYABLE! MOI{SAUT}T'ÉCOUTER!(*OPTION*)"
+    "fr": " TOI VRAI COOL, HUMAIN.{SAUT}INCROYABLE! MOI T'ÉCOUTER!(*OPTION*)"
   },
   {
     "id": "KEMONO.BIN:text:0419",
@@ -198,7 +198,7 @@
   {
     "id": "KEMONO.BIN:text:0448",
     "en": " ME LIKE STRONG GUYS! ME GLAD TO{SAUT}NEGOTIATE!(*RESPONSE*)",
-    "fr": " MOI AIMER LES FORTS! MOI RAVI DE{SAUT}NÉGOCIER!(*RESPONSE*)"
+    "fr": " MOI AIMER LES FORTS!{SAUT}MOI RAVI DE NÉGOCIER!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0449",
@@ -288,12 +288,12 @@
   {
     "id": "KEMONO.BIN:text:0466",
     "en": "YOU NO GOOD WITH ANY SONG! ME HEAD{SAUT}HURT!(*RESPONSE*)",
-    "fr": "TOI NUL AVEC TOUT CHANT! MOI TÊTE{SAUT}MAL!(*RESPONSE*)"
+    "fr": "TOI NUL AVEC TOUT CHANT!{SAUT}MOI TÊTE MAL!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0467",
     "en": "   THAT SONG... NO. ME NOT JUDGE. ME HAVE{SAUT}BAD FEELING.(*RESPONSE*)",
-    "fr": "   CE CHANT... NON. MOI PAS JUGER. MOI{SAUT}MAUVAIS PRESSENTI.(*RESPONSE*)"
+    "fr": "   CE CHANT... NON.{SAUT}MOI PAS JUGER. MOI INQUIET.(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0468",
@@ -333,12 +333,12 @@
   {
     "id": "KEMONO.BIN:text:0475",
     "en": "  HUMANS, GREEDY. NOT CHANGED FROM OLD{SAUT}TIMES...(*RESPONSE*)",
-    "fr": "  HUMAINS, CUPIDES. PAS CHANGÉ DEPUIS LE{SAUT}TEMPS...(*RESPONSE*)"
+    "fr": "  HUMAINS, CUPIDES.{SAUT}PAS CHANGÉ DEPUIS LE TEMPS...(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0476",
     "en": "  REALLY? HAVE NO REASON? ME WONDER ABOUT{SAUT}THAT...(*RESPONSE*)",
-    "fr": "  VRAIMENT? AUCUNE RAISON? MOI SONGER À{SAUT}ÇA...(*RESPONSE*)"
+    "fr": "  VRAIMENT? AUCUNE RAISON?{SAUT}MOI SONGER À ÇA...(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0477",
@@ -373,17 +373,17 @@
   {
     "id": "KEMONO.BIN:text:0483",
     "en": " ME LIKE SUSHI! WE GET ALONG!(*RESPONSE*)",
-    "fr": " MOI AIMER SUSHI! NOUS BIEN VA!(*RESPONSE*)"
+    "fr": " MOI AIMER SUSHI! NOUS PAREILS!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0484",
     "en": "   ME LIKE HAMBURGER! WE GET ALONG!(*RESPONSE*)",
-    "fr": "   MOI AIMER HAMBURGER! NOUS BIEN VA!(*RESPONSE*)"
+    "fr": "   MOI AIMER HAMBURGER! NOUS PAREILS!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0485",
     "en": "   ME LIKE FRIED RICE! WE GET ALONG!(*RESPONSE*)",
-    "fr": "   MOI AIMER RIZ FRIT! NOUS BIEN ALLER!(*RESPONSE*)"
+    "fr": "   MOI AIMER RIZ FRIT! NOUS PAREILS!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0486",
@@ -394,7 +394,7 @@
   {
     "id": "KEMONO.BIN:text:0487",
     "en": "  ME HAPPY, BUT YOU OVERREACT... THAT{SAUT}WORRY ME...(*RESPONSE*)",
-    "fr": "  MOI CONTENT, MAIS TOI EXAGÉRER... ÇA{SAUT}M'INQUIÈTE...(*RESPONSE*)"
+    "fr": "  MOI CONTENT, MAIS TOI EXAGÉRER...{SAUT}ÇA M'INQUIÈTE...(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0488",
@@ -490,7 +490,7 @@
   {
     "id": "KEMONO.BIN:text:0506",
     "en": " YOU SUSPICIOUS... ME NO WANT ANYTHING{SAUT}FUNNY...(*RESPONSE*)",
-    "fr": " TOI LOUCHE... MOI PAS VOULOIR DE TRUC{SAUT}BIZARRE...(*RESPONSE*)"
+    "fr": " TOI LOUCHE...{SAUT}MOI PAS VOULOIR DE TRUC BIZARRE...(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0507",

@@ -68,7 +68,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D16A0",
     "en": "Very[0000]powerful[0000]Personas[0000]that[0000]can[0000]only{SAUT}",
-    "fr": "Des[0000]Personae[0000]très[0000]puissants[0000]qu'on{SAUT}",
+    "fr": "Des[0000]Personae[0000]très[0000]fortes[0000]qu'on{SAUT}",
     "max": 31
   },
   {
@@ -80,7 +80,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D1720",
     "en": "In[0000]order[0000]to[0000]create[0000]the[0000]strongest{SAUT}",
-    "fr": "Pour[0000]créer[0000]les[0000]plus[0000]forts{SAUT}",
+    "fr": "Pour[0000]créer[0000]les[0000]plus[0000]fortes{SAUT}",
     "max": 27
   },
   {
@@ -128,7 +128,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D1948",
     "en": "Persona[0000]will[0000]enhance[0000]its[0000]abilities...{ATTENTE}",
-    "fr": "n'améliore[0000]pas[0000]un[0000]Persona...{ATTENTE}",
+    "fr": "n'améliore[0000]pas[0000]une[0000]Persona...{ATTENTE}",
     "max": 33
   },
   {
@@ -152,7 +152,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D1A9E",
     "en": "higher[0000]or[0000]lower[0000]Personas[0000]within[0000]an[0000]order.{ATTENTE}",
-    "fr": "des[0000]Personae[0000]haut[0000]ou[0000]bas[0000]dans[0000]l'ordre.{ATTENTE}",
+    "fr": "des[0000]Personae[0000]d'ordre[0000]haut[0000]ou[0000]bas.{ATTENTE}",
     "max": 35
   },
   {
@@ -260,7 +260,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D1F78",
     "en": "and[0000]make[0000]them[0000](*TEXTBOX_PARAM*)[0700]eager(*TEXTBOX_PARAM*)[0000][0000]to[0000]know[0000]you.{ATTENTE}",
-    "fr": "donner[0000]envie[0000]de[0000]vous[0000]suivre.(*TEXTBOX_PARAM*)[0700](*TEXTBOX_PARAM*){ATTENTE}",
+    "fr": "donner[0000](*TEXTBOX_PARAM*)[0700]envie(*TEXTBOX_PARAM*)[0000][0000]de[0000]vous[0000]suivre.{ATTENTE}",
     "max": 26
   },
   {
@@ -296,7 +296,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D213E",
     "en": "to[0000]create[0000]even[0000]stronger[0000]Personas...{ATTENTE}",
-    "fr": "pour[0000]des[0000]Personae[0000]plus[0000]forts...{ATTENTE}",
+    "fr": "pour[0000]de[0000]plus[0000]fortes[0000]Personae...{ATTENTE}",
     "max": 31
   },
   {
@@ -320,7 +320,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D2244",
     "en": "They[0000]are[0000]displayed[0000]when[0000]the[0000]Persona-user{SAUT}",
-    "fr": "Il[0000]se[0000]montre[0000]quand[0000]le[0000]porteur[0000]du[0000]Persona{SAUT}",
+    "fr": "Il[0000]se[0000]montre[0000]quand[0000]le[0000]porteur{SAUT}",
     "max": 35
   },
   {
@@ -332,7 +332,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D22DC",
     "en": "At[0000]these[0000]times,[0000]they[0000]will[0000]interrupt[0000]the{SAUT}",
-    "fr": "Alors[0000]ils[0000]coupent[0000]la[0000]parole[0000]à[0000]leur{SAUT}",
+    "fr": "Elles[0000]coupent[0000]la[0000]parole[0000]à[0000]leur{SAUT}",
     "max": 33
   },
   {
@@ -386,19 +386,19 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D2584",
     "en": "may[0000]take[0000]on[0000]a[0000]Persona...{ATTENTE}",
-    "fr": "un[0000]Persona...{ATTENTE}",
+    "fr": "une[0000]Persona...{ATTENTE}",
     "max": 20
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2D25C4",
     "en": "It[0000]also[0000]determines[0000]whether[0000]or[0000]not[0000]that{SAUT}",
-    "fr": "Elle[0000]dit[0000]aussi[0000]si[0000]le[0000]potentiel[0000]de[0000]ce{SAUT}",
+    "fr": "Elle[0000]dit[0000]aussi[0000]si[0000]son[0000]potentiel{SAUT}",
     "max": 32
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2D2612",
     "en": "Persona's[0000]potential[0000]may[0000]be[0000]invoked.{ATTENTE}",
-    "fr": "Persona[0000]peut[0000]s'éveiller.{ATTENTE}",
+    "fr": "peut[0000]s'éveiller.{ATTENTE}",
     "max": 31
   },
   {
@@ -434,7 +434,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D27CE",
     "en": "But[0000]each[0000]time[0000]you[0000]invoke[0000]a[0000]Persona,{SAUT}",
-    "fr": "Mais[0000]invoquer[0000]un[0000]Persona[0000]fait{SAUT}",
+    "fr": "Mais[0000]invoquer[0000]la[0000]Persona[0000]fait{SAUT}",
     "max": 29
   },
   {
@@ -446,7 +446,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D2862",
     "en": "In[0000]other[0000]words,[0000]you[0000]could[0000]say[0000]that[0000]they{SAUT}",
-    "fr": "On[0000]pourrait[0000]dire[0000]qu'ils[0000]grandissent,{SAUT}",
+    "fr": "C'est[0000]dire[0000]qu'elles[0000]grandissent,{SAUT}",
     "max": 32
   },
   {
@@ -482,13 +482,13 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D2A36",
     "en": "Every[0000]Persona[0000]will[0000]grow[0000]seven[0000]times.[0000]If{SAUT}",
-    "fr": "Tout[0000]Persona[0000]grandit[0000]sept[0000]fois.[0000]Du[0000]rang{SAUT}",
+    "fr": "Elle[0000]grandit[0000]sept[0000]fois.[0000]Du[0000]rang{SAUT}",
     "max": 33
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2D2A86",
     "en": "it[0000]starts[0000]at[0000]rank[0000]1,[0000]it[0000]will[0000]rise[0000]to[0000]8.{ATTENTE}",
-    "fr": "1,[0000]il[0000]monte[0000]au[0000]rang[0000]8.{ATTENTE}",
+    "fr": "1,[0000]elle[0000]monte[0000]au[0000]rang[0000]8.{ATTENTE}",
     "max": 30
   },
   {
@@ -518,7 +518,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D2C26",
     "en": "[0000]Persona[0000]growth{FERME}",
-    "fr": "Rang[0000]du[0000]Persona{FERME}",
+    "fr": "Rang[0000]Persona{FERME}",
     "max": 13
   },
   {
@@ -542,7 +542,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D2D4E",
     "en": "A[0000]Persona's[0000]order[0000]will[0000]affect[0000]you,{SAUT}",
-    "fr": "L'ordre[0000]d'un[0000]Persona[0000]agit[0000]sur{SAUT}",
+    "fr": "Leur[0000]ordre[0000]agit[0000]sur{SAUT}",
     "max": 29
   },
   {
@@ -572,7 +572,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D2E84",
     "en": "To[0000]take[0000]on[0000]a[0000]Persona[0000]is[0000]to[0000]prepare[0000]one{SAUT}",
-    "fr": "Endosser[0000]un[0000]Persona,[0000]c'est[0000]le{SAUT}",
+    "fr": "Endosser[0000]une[0000]Persona,[0000]c'est[0000]la{SAUT}",
     "max": 30
   },
   {
@@ -584,13 +584,13 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D2F2E",
     "en": "Those[0000]Personas[0000]you[0000]have[0000]taken[0000]on[0000]can[0000]be{SAUT}",
-    "fr": "Les[0000]Personae[0000]endossés[0000]peuvent[0000]être{SAUT}",
+    "fr": "Une[0000]Persona[0000]endossée[0000]peut[0000]être{SAUT}",
     "max": 32
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2D2F7E",
     "en": "actively[0000]assumed[0000]elsewhere.{ATTENTE}",
-    "fr": "pris[0000]ailleurs.{ATTENTE}",
+    "fr": "prise[0000]ailleurs.{ATTENTE}",
     "max": 25
   },
   {

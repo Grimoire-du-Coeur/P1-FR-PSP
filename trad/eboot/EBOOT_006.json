@@ -509,7 +509,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2CCE26",
     "en": "{PAGE}(*TEXTBOX_PARAM*)[0700]【Before[0000]normal[0000]play】(*TEXTBOX_PARAM*)[0000]{SAUT}",
-    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【Avant[0000]le[0000]jeu】(*TEXTBOX_PARAM*){SAUT}",
+    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【Avant[0000]le[0000]jeu】(*TEXTBOX_PARAM*)[0000]{SAUT}",
     "max": 18,
     "_occurrences": 7
   },
@@ -522,7 +522,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2CCF30",
     "en": "{PAGE}(*TEXTBOX_PARAM*)[0700]【After[0000]winning[0000]hand】(*TEXTBOX_PARAM*)[0000]{SAUT}",
-    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【Après[0000]un[0000]gain】(*TEXTBOX_PARAM*){SAUT}",
+    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【Après[0000]un[0000]gain】(*TEXTBOX_PARAM*)[0000]{SAUT}",
     "max": 18,
     "_occurrences": 7
   },
@@ -536,14 +536,14 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2CCF9C",
     "en": "{PAGE}(*TEXTBOX_PARAM*)[0700]【During[0000]Extra[0000]Game】(*TEXTBOX_PARAM*)[0000]{SAUT}",
-    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【En[0000]partie[0000]bonus】(*TEXTBOX_PARAM*){SAUT}",
+    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【En[0000]partie[0000]bonus】(*TEXTBOX_PARAM*)[0000]{SAUT}",
     "max": 17,
     "_occurrences": 7
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2CCFE2",
     "en": "{PAGE}(*TEXTBOX_PARAM*)[0700]【After[0000]winning[0000]Extra[0000]Game】(*TEXTBOX_PARAM*)[0000]{SAUT}",
-    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【Après[0000]le[0000]bonus[0000]gagné】(*TEXTBOX_PARAM*){SAUT}",
+    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【Après[0000]le[0000]bonus[0000]gagné】(*TEXTBOX_PARAM*)[0000]{SAUT}",
     "max": 23,
     "_occurrences": 7
   },

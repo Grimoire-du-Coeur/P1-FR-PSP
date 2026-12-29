@@ -88,7 +88,7 @@
     "locuteur": "Yuriko",
     "en": "Why didn't I understand something{SAUT}so easy...?{ATTENTE}",
     "locuteur_fr": "Yuriko",
-    "fr": "Pourquoi n'ai-je jamais réalisé{SAUT}une telle évidence...?{ATTENTE}"
+    "fr": "Pourquoi n'ai-je jamais compris{SAUT}une telle évidence...?{ATTENTE}"
   },
   {
     "id": "E1.BIN:129:0013",
@@ -200,21 +200,21 @@
     "locuteur": "Ayase",
     "en": "Can't you tell!? Ugh, no wonder you still{SAUT}don't have a girlfriend!{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Tu ne vois pas!? Pas étonnant que tu{SAUT}n'aies toujours pas de copine!{ATTENTE}"
+    "fr": "Tu vois pas!? Pas étonnant que t'aies{SAUT}toujours pas de copine!{ATTENTE}"
   },
   {
     "id": "E1.BIN:129:0029",
     "locuteur": "Ayase",
     "en": "You don't understand girls at all!{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Tu ne comprends rien aux filles!{ATTENTE}"
+    "fr": "Tu comprends rien aux filles!{ATTENTE}"
   },
   {
     "id": "E1.BIN:129:0030",
     "locuteur": "Ayase",
     "en": "And c'mon, Yukino, don't be so hard on{SAUT}her! Give her a chance.{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Et toi, Yukino, ne sois pas si dure avec{SAUT}elle! Laisse-lui une chance.{ATTENTE}"
+    "fr": "Et toi, Yukino, sois pas si dure avec{SAUT}elle! Laisse-lui une chance.{ATTENTE}"
   },
   {
     "id": "E1.BIN:129:0031",
@@ -459,7 +459,7 @@
     "locuteur": "Nanjo",
     "en": "What a fine mess it created! Though...{SAUT}I suppose it's understandable.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Ça a causé bien du bazar! Mais...{SAUT}J'imagine que c'est compréhensible.{ATTENTE}"
+    "fr": "Quel beau gâchis! Enfin... J'imagine{SAUT}que c'est compréhensible.{ATTENTE}"
   },
   {
     "id": "E1.BIN:129:0066",
@@ -593,6 +593,6 @@
   {
     "id": "E1.BIN:129:0087",
     "en": "{FERME}  > You have conquered Thanatos Tower!{ATTENTE}",
-    "fr": "{FERME}  > Vous avez vaincu la Tour Thanatos!{ATTENTE}"
+    "fr": "{FERME}  > Vous avez conquis la Tour Thanatos!{ATTENTE}"
   }
 ]

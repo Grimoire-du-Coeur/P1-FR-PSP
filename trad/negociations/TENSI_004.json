@@ -373,7 +373,7 @@
   {
     "id": "TENSI.BIN:text:0426",
     "en": " I was merely jesting! You seem somewhat{SAUT}naive...(*RESPONSE*)",
-    "fr": " Je plaisantais! Vous êtes un peu{SAUT}naïf...(*RESPONSE*)",
+    "fr": " Je plaisantais!{SAUT}Vous êtes un peu naïf...(*RESPONSE*)",
     "_occurrences": 2
   },
   {
@@ -580,7 +580,7 @@
   {
     "id": "TENSI.BIN:text:0489",
     "en": " Why is the whisper of evil so sweet...!?(*RESPONSE*)",
-    "fr": " Que le murmure du mal est doux...!?(*RESPONSE*)",
+    "fr": " Pourquoi le mal est-il si tentant...!?(*RESPONSE*)",
     "_occurrences": 2
   },
   {

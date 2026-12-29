@@ -52,7 +52,7 @@
   {
     "id": "POLUTAR.BIN:text:0210",
     "en": "   Yaaaaay! I got a life stone!{SAUT}Hooray!(*RESPONSE*)",
-    "fr": "Youpiii! J'ai une pierre de vie!{SAUT}Hourra!(*RESPONSE*)"
+    "fr": "Youpiii!{SAUT}J'ai une pierre de vie! Hourra!(*RESPONSE*)"
   },
   {
     "id": "POLUTAR.BIN:text:0211",
@@ -67,7 +67,7 @@
   {
     "id": "POLUTAR.BIN:text:0213",
     "en": "I know you'll probably say no...{SAUT}but I want a [FFF4]...(*OPTION*)",
-    "fr": "Tu vas sûrement dire non...{SAUT}mais je veux un [FFF4]...(*OPTION*)"
+    "fr": "Tu vas sûrement dire non...{SAUT}mais je veux ça: [FFF4]...(*OPTION*)"
   },
   {
     "id": "POLUTAR.BIN:text:0214",
@@ -163,7 +163,7 @@
   {
     "id": "POLUTAR.BIN:text:0233",
     "en": " That place is s-s-scary... I-It's a{SAUT}scary place... eep...(*RESPONSE*)",
-    "fr": "Cet endroit fait p-p-peur... C-C'est un{SAUT}endroit qui fait peur... iiik...(*RESPONSE*)"
+    "fr": "Cet endroit fait p-p-peur... C-C'est{SAUT}effrayant, là-bas... iiik...(*RESPONSE*)"
   },
   {
     "id": "POLUTAR.BIN:text:0234",
@@ -213,7 +213,7 @@
   {
     "id": "POLUTAR.BIN:text:0243",
     "en": "{PAGE}I'm not allowed to do it... but it{SAUT}would be fun if I could!(*RESPONSE*)",
-    "fr": "{PAGE}J'ai pas le droit de le faire... mais{SAUT}ce serait trop drôle si je pouvais!(*RESPONSE*)"
+    "fr": "{PAGE}J'ai pas le droit de le faire... mais{SAUT}ce serait trop drôle!(*RESPONSE*)"
   },
   {
     "id": "POLUTAR.BIN:text:0244",
@@ -223,7 +223,7 @@
   {
     "id": "POLUTAR.BIN:text:0245",
     "en": "Awww, really...? Now I'm curious...{SAUT}Hmm... what could it be?(*RESPONSE*)",
-    "fr": "Ooh, vraiment...? Là, je suis curieux...{SAUT}Hmm... qu'est-ce que ça peut être?(*RESPONSE*)"
+    "fr": "Ooh, vraiment...? Ça m'intrigue...{SAUT}Hmm... c'est quoi?(*RESPONSE*)"
   },
   {
     "id": "POLUTAR.BIN:text:0246",

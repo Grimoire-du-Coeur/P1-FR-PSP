@@ -27,7 +27,7 @@
   {
     "id": "HIHO.BIN:text:0615",
     "en": " Wh-Why...? It's between humans and{SAUT}demons...(*RESPONSE*)",
-    "fr": "P-Pourquoi...? C'est entre humains et{SAUT}démons...(*RESPONSE*)"
+    "fr": "P-Pourquoi...?{SAUT}C'est entre humains et démons...(*RESPONSE*)"
   },
   {
     "id": "HIHO.BIN:text:0616",
@@ -288,7 +288,7 @@
   {
     "id": "HIHO.BIN:resp:0095",
     "en": "Wow, that's rude!(*RESPONSE*)  ",
-    "fr": "Ouah, c'est rude!(*RESPONSE*)"
+    "fr": "Ouah, malpoli!(*RESPONSE*)"
   },
   {
     "id": "HIHO.BIN:resp:0097",
@@ -394,7 +394,7 @@
   {
     "id": "HIHO.BIN:resp:0128",
     "en": "I hate liars.(*RESPONSE*)  ",
-    "fr": "Je hais mentir.(*RESPONSE*)"
+    "fr": "Je hais les menteurs.(*RESPONSE*)"
   },
   {
     "id": "HIHO.BIN:resp:0129",

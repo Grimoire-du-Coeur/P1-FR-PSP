@@ -4,7 +4,7 @@
     "locuteur": "Maki",
     "en": "It's nice coming here. I feel like I'm{SAUT}back to being a normal high schooler.{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "C'est agréable de venir ici. J'ai{SAUT}l'impression d'être une lycéenne.{ATTENTE}"
+    "fr": "C'est agréable, ici. Je me sens{SAUT}redevenir une lycéenne normale.{ATTENTE}"
   },
   {
     "id": "E2.BIN:188:0001",
@@ -25,7 +25,7 @@
     "locuteur": "Nanjo",
     "en": "It won't do to be too hasty. In the end,{SAUT}going one step at a time is quickest.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Trop de hâte ne vaut rien. Au final,{SAUT}pas à pas est le plus rapide.{ATTENTE}"
+    "fr": "Trop de hâte ne vaut rien. Au final,{SAUT}c'est pas à pas qu'on va le plus vite.{ATTENTE}"
   },
   {
     "id": "E2.BIN:188:0004",
@@ -74,7 +74,7 @@
     "locuteur": "Elly",
     "en": "Let's go to the shrine.{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Allons au sanctuaire.{ATTENTE}"
+    "fr": "Allons au temple.{ATTENTE}"
   },
   {
     "id": "E2.BIN:188:0011",
@@ -102,7 +102,7 @@
     "locuteur": "Brown",
     "en": "It's about time we went to check out{SAUT}that shrine.{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Il est temps d'aller jeter un oeil à{SAUT}ce sanctuaire.{ATTENTE}"
+    "fr": "Il est temps d'aller jeter un oeil à{SAUT}ce temple.{ATTENTE}"
   },
   {
     "id": "E2.BIN:188:0015",
@@ -116,7 +116,7 @@
     "locuteur": "Ayase",
     "en": "C'mon, let's go to the shrine.{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Allez, on va au sanctuaire.{ATTENTE}"
+    "fr": "Allez, on va au temple.{ATTENTE}"
   },
   {
     "id": "E2.BIN:188:0017",
@@ -137,7 +137,7 @@
     "locuteur": "Reiji",
     "en": "Aren't we going to the shrine?{SAUT}That Tsutomu guy ain't lying.{ATTENTE}",
     "locuteur_fr": "Reiji",
-    "fr": "On va pas au sanctuaire?{SAUT}Ce Tsutomu ment pas.{ATTENTE}"
+    "fr": "On va pas au temple?{SAUT}Ce Tsutomu ment pas.{ATTENTE}"
   },
   {
     "id": "E2.BIN:188:0020",
@@ -342,21 +342,21 @@
     "id": "E2.BIN:190:0007",
     "locuteur": "Clerk",
     "en": "Hi! How's everyone doing? Welcome to{SAUT}Yin&Yan!{ATTENTE}",
-    "locuteur_fr": "Vendeur",
+    "locuteur_fr": "Vendeuse",
     "fr": "Salut! Ça va? Bienvenue{SAUT}chez Yin&Yan!{ATTENTE}"
   },
   {
     "id": "E2.BIN:190:0008",
     "locuteur": "Clerk",
     "en": "Wanna buy something?{ATTENTE}",
-    "locuteur_fr": "Vendeur",
+    "locuteur_fr": "Vendeuse",
     "fr": "Envie d'acheter?{ATTENTE}"
   },
   {
     "id": "E2.BIN:190:0009",
     "locuteur": "Clerk",
     "en": "Uh-oh... You're not a robber, are you?{SAUT}I don't like bad boys, heehee.{ATTENTE}",
-    "locuteur_fr": "Vendeur",
+    "locuteur_fr": "Vendeuse",
     "fr": "Oh oh... Vous êtes pas un voleur,{SAUT}dites? J'aime pas les méchants, hihi.{ATTENTE}"
   },
   {
@@ -392,7 +392,7 @@
     "locuteur": "Maki",
     "en": "We're going to see this Queen, huh?{SAUT}I hope she's not too scary...{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "On va voir cette Reine, hein?{SAUT}J'espère qu'elle fait pas trop peur...{ATTENTE}"
+    "fr": "On va voir cette Reine, hein? J'espère{SAUT}qu'elle ne fait pas trop peur...{ATTENTE}"
   },
   {
     "id": "E2.BIN:191:0001",

@@ -2,7 +2,7 @@
   {
     "id": "KOROU.BIN:text:0101",
     "en": "  Ho, ho! Makes me feel like we're in{SAUT}school or somethin'.[FFFD][63FF][F500] You, with the short hair... Chat with{SAUT}this old man for just a bit, Missy.(*RESPONSE*)",
-    "fr": "  Ho, ho! On se croirait à l'école ou{SAUT}quelque chose.[FFFD][63FF][F500] Toi, aux cheveux courts... Cause un peu{SAUT}avec ce vieux, fillette.(*RESPONSE*)"
+    "fr": "  Ho, ho! On se croirait{SAUT}presque à l'école.[FFFD][63FF][F500] Toi, aux cheveux courts... Cause un peu{SAUT}avec ce vieux, fillette.(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0102",
@@ -37,12 +37,12 @@
   {
     "id": "KOROU.BIN:text:0108",
     "en": " Argh! You tryin' to put the pressure on{SAUT}me!? You're a little uppity for my{SAUT}tastes!(*RESPONSE*)",
-    "fr": " Argh! Tu essaies de me mettre la{SAUT}pression!? Tu es un peu trop insolent{SAUT}à mon goût!(*RESPONSE*)"
+    "fr": " Argh! Tu essaies de me mettre{SAUT}la pression!? Tu me manques{SAUT}un peu trop de respect!(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0109",
     "en": " Argh! I've got my pride to consider!{SAUT}I won't lose to a young'un like you![FFFD][6BFF][F500]Wh-What...? I'm just an old man who's{SAUT}about outta fuel...(*RESPONSE*)",
-    "fr": " Argh! J'ai ma fierté à considérer!{SAUT}Je perdrai pas contre un jeune![FFFD][6BFF][F500]Qu-Quoi...? Je suis juste un vieux{SAUT}qui n'a presque plus de carburant...(*RESPONSE*)"
+    "fr": " Argh! J'ai ma fierté, moi!{SAUT}Je perdrai pas contre un jeune![FFFD][6BFF][F500]Qu-Quoi...? Je suis juste un vieux{SAUT}qui n'a presque plus de carburant...(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0110",
@@ -72,7 +72,7 @@
   {
     "id": "KOROU.BIN:text:0115",
     "en": "  Wh-What the!? You're tryin' to shake me{SAUT}down...[FFFD][71FF][F500]  Hohoho! Thanks for takin' the time to{SAUT}entertain an old man.[FFFD][72FF][F500]  You're an excellent magician! You should{SAUT}come down to my retirement home, they'd{SAUT}love ya there!(*RESPONSE*)",
-    "fr": "  Qu-Quoi donc!? Tu essaies de me{SAUT}secouer...[FFFD][71FF][F500]  Hohoho! Merci d'avoir pris le temps{SAUT}de distraire un vieux.[FFFD][72FF][F500]  Tu es un excellent magicien! Tu devrais{SAUT}passer à ma maison de retraite, ils{SAUT}t'adoreraient là-bas!(*RESPONSE*)"
+    "fr": "  Qu-Quoi donc!?{SAUT}Tu veux me racketter...[FFFD][71FF][F500]  Hohoho! Merci d'avoir pris le temps{SAUT}de distraire un vieux.[FFFD][72FF][F500]  Tu es un excellent magicien! Tu devrais{SAUT}passer à ma maison de retraite, ils{SAUT}t'adoreraient là-bas!(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0116",
@@ -92,7 +92,7 @@
   {
     "id": "KOROU.BIN:text:0119",
     "en": "   Argh! Hush up! I ain't interested in{SAUT}that!(*RESPONSE*)",
-    "fr": "   Argh! Silence! Ça ne m'intéresse{SAUT}pas!(*RESPONSE*)"
+    "fr": "   Argh! Silence!{SAUT}Ça ne m'intéresse pas!(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0120",
@@ -260,7 +260,7 @@
   {
     "id": "KOROU.BIN:text:0153",
     "en": "   Kids these days are frightful... Just{SAUT}what do you think of the elderly?(*RESPONSE*)",
-    "fr": "   Les gamins font peur aujourd'hui...{SAUT}Que pensez-vous donc des vieux?(*RESPONSE*)"
+    "fr": "   Les gamins font peur aujourd'hui...{SAUT}Tu penses quoi des vieux, au juste?(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0154",
@@ -335,7 +335,7 @@
   {
     "id": "KOROU.BIN:text:0170",
     "en": "Meddle not in the affairs of crazy{SAUT}people... Boy, too scary...(*RESPONSE*)",
-    "fr": "Ne te mêle pas des affaires des fous...{SAUT}Mon gars, ça fait trop peur...(*RESPONSE*)"
+    "fr": "Ne te mêle pas des affaires des fous...{SAUT}Eh ben, ça fait trop peur...(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0171",
@@ -375,7 +375,7 @@
   {
     "id": "KOROU.BIN:text:0178",
     "en": "  I ain't got no interest in tasteless{SAUT}crap like that! Go talk to some other{SAUT}demon!(*RESPONSE*)",
-    "fr": "  Ces saletés sans goût ne m'intéressent{SAUT}pas! Va parler à un autre{SAUT}démon!(*RESPONSE*)"
+    "fr": "  Ces saletés sans goût?{SAUT}Ça ne m'intéresse pas!{SAUT}Va parler à un autre démon!(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0179",
@@ -405,7 +405,7 @@
   {
     "id": "KOROU.BIN:text:0184",
     "en": "  I ain't worthy of techniques like that.{SAUT}But I'm happy ya used it...(*RESPONSE*)",
-    "fr": "  Je mérite pas de telles techniques.{SAUT}Mais je suis content que tu l'uses...(*RESPONSE*)"
+    "fr": "  Je mérite pas de telles techniques.{SAUT}Mais ça me fait plaisir...(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0185",

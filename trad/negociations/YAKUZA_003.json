@@ -17,7 +17,7 @@
   {
     "id": "YAKUZA.BIN:text:0212",
     "en": "  I like gems. I'll take a [FFF4].(*OPTION*)",
-    "fr": "J'aime les gemmes. Je prends un [FFF4].(*OPTION*)"
+    "fr": "J'aime les gemmes. Je prends ça: [FFF4].(*OPTION*)"
   },
   {
     "id": "YAKUZA.BIN:text:0213",
@@ -67,7 +67,7 @@
   {
     "id": "YAKUZA.BIN:text:0222",
     "en": "  That's pretty weak stuff. But I guess{SAUT}building a foundation is important, so{SAUT}keep at it.(*RESPONSE*)",
-    "fr": "C'est plutôt faible. Mais bâtir des{SAUT}bases, c'est important, alors{SAUT}continue.(*RESPONSE*)"
+    "fr": "C'est plutôt faible.{SAUT}Mais bâtir des bases,{SAUT}c'est important, alors continue.(*RESPONSE*)"
   },
   {
     "id": "YAKUZA.BIN:text:0223",
@@ -128,7 +128,7 @@
   {
     "id": "YAKUZA.BIN:text:0234",
     "en": " If you think you're bein' cool, think{SAUT}again! I'm that demon!(*RESPONSE*)",
-    "fr": "Si tu crois être cool, réfléchis{SAUT}encore! Le démon, c'est moi!(*RESPONSE*)"
+    "fr": "Si tu te crois cool,{SAUT}tu te trompes! Le démon, c'est moi!(*RESPONSE*)"
   },
   {
     "id": "YAKUZA.BIN:text:0235",
@@ -203,7 +203,7 @@
   {
     "id": "YAKUZA.BIN:text:0250",
     "en": "  I thought you were dead... This ain't{SAUT}real...(*RESPONSE*)",
-    "fr": "Je te croyais mort... C'est pas{SAUT}réel...(*RESPONSE*)",
+    "fr": "Je te croyais mort...{SAUT}C'est pas réel...(*RESPONSE*)",
     "_occurrences": 2
   },
   {
@@ -231,7 +231,7 @@
   {
     "id": "YAKUZA.BIN:resp:0004",
     "en": "Don't crush.(*RESPONSE*)   ",
-    "fr": "Pas écraser.(*RESPONSE*)"
+    "fr": "Écrase pas.(*RESPONSE*)"
   },
   {
     "id": "YAKUZA.BIN:resp:0005",
@@ -286,7 +286,7 @@
   {
     "id": "YAKUZA.BIN:resp:0024",
     "en": "Me me a yakuza.(*RESPONSE*)",
-    "fr": "Moi moi un yakuza.(*RESPONSE*)"
+    "fr": "Fais de moi un yakuza.(*RESPONSE*)"
   },
   {
     "id": "YAKUZA.BIN:resp:0025",

@@ -77,17 +77,17 @@
   {
     "id": "BASKET.BIN:text:0116",
     "en": "  You the fool tryin' to step to a baller{SAUT}with crazy dunk action?[FFFD][64FF][F500]  I just like shootin' hoops... I don't{SAUT}know why you'd be after me...(*RESPONSE*)",
-    "fr": "  C'est toi le sot qui défie un basketteur{SAUT}au dunk de fou?[FFFD][64FF][F500]  J'aime juste jouer au panier... Je sais{SAUT}pas pourquoi tu m'en veux...(*RESPONSE*)"
+    "fr": "  C'est toi l'idiot qui défie{SAUT}un basketteur au dunk de fou?[FFFD][64FF][F500]  J'aime juste tirer au panier...{SAUT}Je sais pas pourquoi tu m'en veux...(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0117",
     "en": "Why...? Why would I need you to tell{SAUT}me that?[FFFD][65FF][F500]Stop yelling! You'll get a personal foul!(*RESPONSE*)",
-    "fr": "Pourquoi...? Pourquoi tu me dis{SAUT}ça?[FFFD][65FF][F500]Arrête de crier! Faute personnelle!(*RESPONSE*)"
+    "fr": "Pourquoi...?{SAUT}Pourquoi tu me dis ça?[FFFD][65FF][F500]Arrête de crier! Faute personnelle!(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0118",
     "en": "  You got a screw loose or somethin'!?[FFFD][66FF][F500] This guy's dangerous...(*RESPONSE*)",
-    "fr": "  Tu as un boulon qui manque ou quoi!?[FFFD][66FF][F500] Ce type est dangereux...(*RESPONSE*)"
+    "fr": "  Il te manque une case ou quoi!?[FFFD][66FF][F500] Ce type est dangereux...(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0119",
@@ -107,7 +107,7 @@
   {
     "id": "BASKET.BIN:text:0122",
     "en": "   Can you use magic to change the score?[FFFD][6AFF][F500]   THAT was your trick? Hahaha! That was{SAUT}hilarious!(*RESPONSE*)",
-    "fr": "   Ta magie peut changer le score?[FFFD][6AFF][F500]   C'était ÇA, ton tour? Hahaha! C'était{SAUT}tordant!(*RESPONSE*)"
+    "fr": "   Ta magie peut changer le score?[FFFD][6AFF][F500]   C'était ÇA, ton tour?{SAUT}Hahaha! C'était tordant!(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0123",
@@ -382,7 +382,7 @@
   {
     "id": "BASKET.BIN:text:0177",
     "en": "{PAGE}But I feel sorry for you, so I'll hear{SAUT}you out!(*RESPONSE*)",
-    "fr": "{PAGE}Mais tu me fais pitié, alors je{SAUT}t'écoute!(*RESPONSE*)"
+    "fr": "{PAGE}Mais tu me fais pitié,{SAUT}alors je t'écoute!(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0178",

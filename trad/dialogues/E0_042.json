@@ -74,7 +74,7 @@
     "locuteur": "Mark",
     "en": "Same to you, lady! Why're YOU here?{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "Pareil, Madame! Pourquoi VOUS ici?{ATTENTE}"
+    "fr": "Et vous, alors! Vous faites quoi là?{ATTENTE}"
   },
   {
     "id": "E0.BIN:160:0011",
@@ -368,7 +368,7 @@
     "locuteur": "Reiji",
     "en": "How long do you intend to stand around{SAUT}here? Aren't we going to the shrine?{ATTENTE}",
     "locuteur_fr": "Reiji",
-    "fr": "Combien de temps tu comptes rester{SAUT}planté là? On va pas au sanctuaire?{ATTENTE}"
+    "fr": "Combien de temps tu comptes rester{SAUT}planté là? On va pas au temple?{ATTENTE}"
   },
   {
     "id": "E0.BIN:160:0053",
@@ -410,14 +410,14 @@
     "locuteur": "Elly",
     "en": "Quickly! We must hurry and get to{SAUT}the shrine!{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Vite! Nous devons nous hâter jusqu'au{SAUT}sanctuaire!{ATTENTE}"
+    "fr": "Vite! Nous devons nous hâter jusqu'au{SAUT}temple!{ATTENTE}"
   },
   {
     "id": "E0.BIN:160:0059",
     "locuteur": "Elly",
     "en": "Hurry up! We need to move it and get{SAUT}to the shrine!{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Dépêche-toi! Il faut y aller, direction{SAUT}le sanctuaire!{ATTENTE}"
+    "fr": "Dépêche-toi! Il faut y aller, direction{SAUT}le temple!{ATTENTE}"
   },
   {
     "id": "E0.BIN:160:0060",
@@ -445,7 +445,7 @@
     "locuteur": "Brown",
     "en": "We're going to the shrine next, right?{SAUT}Well, \"more haste, less speed\"!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "On va au sanctuaire après, pas vrai?{SAUT}Bon, \"rien ne sert de courir\"!{ATTENTE}"
+    "fr": "On va au temple après, pas vrai?{SAUT}Bon, \"rien ne sert de courir\"!{ATTENTE}"
   },
   {
     "id": "E0.BIN:160:0064",
@@ -494,7 +494,7 @@
     "locuteur": "Ayase",
     "en": "We're going to the shrine, right?{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "On va au sanctuaire, non?{ATTENTE}"
+    "fr": "On va au temple, non?{ATTENTE}"
   },
   {
     "id": "E0.BIN:160:0071",

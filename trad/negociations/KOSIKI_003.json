@@ -17,7 +17,7 @@
   {
     "id": "KOSIKI.BIN:text:0203",
     "en": " No... I must find a way to survive...(*OPTION*)",
-    "fr": " Non... Je dois trouver à survivre...(*OPTION*)"
+    "fr": " Non... Il me faut survivre à tout prix...(*OPTION*)"
   },
   {
     "id": "KOSIKI.BIN:text:0204",
@@ -252,7 +252,7 @@
   {
     "id": "KOSIKI.BIN:text:0250",
     "en": "Then I shall have a [FFF4]!(*OPTION*)",
-    "fr": "Alors je prendrai un [FFF4]!(*OPTION*)"
+    "fr": "Alors je prendrai ceci: [FFF4]!(*OPTION*)"
   },
   {
     "id": "KOSIKI.BIN:text:0251",
@@ -337,7 +337,7 @@
   {
     "id": "KOSIKI.BIN:text:0266",
     "en": "Oh, is that the truth of it? ...Cursed{SAUT}human!(*RESPONSE*)",
-    "fr": "Oh, est-ce là la vérité? ...Maudit{SAUT}humain!(*RESPONSE*)",
+    "fr": "Oh, est-ce là la vérité?{SAUT}...Maudit humain!(*RESPONSE*)",
     "_occurrences": 7
   },
   {

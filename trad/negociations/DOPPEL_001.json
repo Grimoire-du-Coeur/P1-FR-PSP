@@ -2,29 +2,29 @@
   {
     "id": "DOPPEL.BIN:text:0000",
     "en": "> [FFF3] persuaded you.(*RESPONSE*)",
-    "fr": "> [FFF3] t'a persuadé.(*RESPONSE*)"
+    "fr": "> [FFF3] vous a persuadé.(*RESPONSE*)"
   },
   {
     "id": "DOPPEL.BIN:text:0001",
     "en": " > [FFF3] persuaded you.(*RESPONSE*)",
-    "fr": " > [FFF3] t'a persuadé.(*RESPONSE*)",
+    "fr": " > [FFF3] vous a persuadé.(*RESPONSE*)",
     "_occurrences": 2
   },
   {
     "id": "DOPPEL.BIN:text:0003",
     "en": " > [FFF3] taunted you.(*RESPONSE*)",
-    "fr": " > [FFF3] t'a raillé.(*RESPONSE*)"
+    "fr": " > [FFF3] vous a raillé.(*RESPONSE*)"
   },
   {
     "id": "DOPPEL.BIN:text:0004",
     "en": "   > [FFF3] taunted you.(*RESPONSE*)",
-    "fr": "   > [FFF3] t'a raillé.(*RESPONSE*)",
+    "fr": "   > [FFF3] vous a raillé.(*RESPONSE*)",
     "_occurrences": 2
   },
   {
     "id": "DOPPEL.BIN:text:0006",
     "en": "   > [FFF3] invited you.(*RESPONSE*)",
-    "fr": "   > [FFF3] t'a invité.(*RESPONSE*)",
+    "fr": "   > [FFF3] vous a invité.(*RESPONSE*)",
     "_occurrences": 3
   },
   {
@@ -41,7 +41,7 @@
   {
     "id": "DOPPEL.BIN:text:0013",
     "en": "Humans live the way they want, right?{SAUT}It would be nice if you could put aside{SAUT}our differences and help me out.(*RESPONSE*)",
-    "fr": "Les humains vivent comme ils veulent,{SAUT}non? Mettons nos différences de côté{SAUT}et aidez-moi un peu.(*RESPONSE*)"
+    "fr": "Les humains vivent comme ils veulent,{SAUT}non? Mettons nos différences{SAUT}de côté et aide-moi un peu.(*RESPONSE*)"
   },
   {
     "id": "DOPPEL.BIN:text:0014",
@@ -376,7 +376,7 @@
   {
     "id": "DOPPEL.BIN:text:0080",
     "en": "My daddy was abducted by a UFO... My mom{SAUT}joined an evil cult...Now I've been taken{SAUT}apart and put back together as a cyborg...(*RESPONSE*)",
-    "fr": "Papa a été enlevé par un OVNI... Maman{SAUT}a rejoint une secte... Et moi, on m'a{SAUT}démonté et remonté en cyborg...(*RESPONSE*)"
+    "fr": "Papa a été enlevé par un OVNI... Maman{SAUT}a rejoint une secte... Et moi, on m'a{SAUT}démontée et remontée en cyborg...(*RESPONSE*)"
   },
   {
     "id": "DOPPEL.BIN:text:0081",
@@ -386,7 +386,7 @@
   {
     "id": "DOPPEL.BIN:text:0082",
     "en": " I'm the oldest of 23 brothers and{SAUT}sisters... I have to eat them all...(*RESPONSE*)",
-    "fr": " Je suis l'aîné de 23 frères et{SAUT}soeurs... Je dois tous les manger...(*RESPONSE*)"
+    "fr": " Je suis l'aînée de 23 frères et{SAUT}soeurs... Je dois tous les manger...(*RESPONSE*)"
   },
   {
     "id": "DOPPEL.BIN:text:0083",

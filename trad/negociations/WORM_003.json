@@ -22,7 +22,7 @@
   {
     "id": "WORM.BIN:text:0206",
     "en": "GWAOHHHH! ME NOT CARE ABOUT STORY!{SAUT}SHUT UP!(*RESPONSE*)",
-    "fr": "GWAOHHHH! MOI PAS INTÉRÊT CONTE!{SAUT}SILENCE!(*RESPONSE*)"
+    "fr": "GWAOHHHH!{SAUT}MOI PAS INTÉRÊT CONTE! SILENCE!(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0207",
@@ -52,7 +52,7 @@
   {
     "id": "WORM.BIN:text:0212",
     "en": " AWOOOOH! ME HAPPY! YOU STORY{SAUT}INTERESTING!(*RESPONSE*)",
-    "fr": " AWOOOOH! MOI CONTENT! TON CONTE{SAUT}INTÉRESSANT!(*RESPONSE*)"
+    "fr": " AWOOOOH! MOI CONTENT!{SAUT}TON CONTE INTÉRESSANT!(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0213",
@@ -102,7 +102,7 @@
   {
     "id": "WORM.BIN:text:0222",
     "en": " KRRR... ME AFRAID... THIS MIGHT{SAUT}BE TRAP...(*RESPONSE*)",
-    "fr": " KRRR... MOI PEUR... ÇA PEUT-ÊTRE{SAUT}PIÈGE...(*RESPONSE*)"
+    "fr": " KRRR... MOI PEUR...{SAUT}ÇA PEUT-ÊTRE PIÈGE...(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0223",
@@ -167,7 +167,7 @@
   {
     "id": "WORM.BIN:text:0235",
     "en": "  GWAOHHHH! ME REAL MAD! YOU GIVE{SAUT}SOMETHING![FFF1](*RESPONSE*)",
-    "fr": "  GWAOHHHH! MOI VRAI FOU! TOI{SAUT}DONNE TRUC![FFF1](*RESPONSE*)"
+    "fr": "  GWAOHHHH! MOI VRAI FÂCHÉ! TOI{SAUT}DONNE TRUC![FFF1](*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0236",
@@ -262,7 +262,7 @@
   {
     "id": "WORM.BIN:text:0254",
     "en": "KRRR... YOU SHADY. ME SCARED OF{SAUT}ENTERTAINERS...(*RESPONSE*)",
-    "fr": "KRRR... TOI LOUCHE. MOI PEUR DES{SAUT}AMUSEURS...(*RESPONSE*)"
+    "fr": "KRRR... TOI LOUCHE.{SAUT}MOI PEUR DES AMUSEURS...(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0255",
@@ -292,7 +292,7 @@
   {
     "id": "WORM.BIN:text:0260",
     "en": "{PAGE}HAHHHH! ME IN A FIX. YOU PRETTY{SAUT}CHARMING...(*RESPONSE*)",
-    "fr": "{PAGE}HAHHHH! MOI EMBÊTÉ. TOI ASSEZ{SAUT}CHARMANT...(*RESPONSE*)"
+    "fr": "{PAGE}HAHHHH! MOI EMBÊTÉ.{SAUT}TOI ASSEZ CHARMANT...(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0261",
@@ -452,7 +452,7 @@
   {
     "id": "WORM.BIN:text:0292",
     "en": "  AWOOOOH! KRRR... GWAOHHHH!{SAUT}HAHHHHH!(*OPTION*)",
-    "fr": "  AWOOOOH! KRRR... GWAOHHHH!{SAUT}HAHHHHH!(*OPTION*)"
+    "fr": "  AWOOOOH! KRRR...{SAUT}GWAOHHHH! HAHHHHH!(*OPTION*)"
   },
   {
     "id": "WORM.BIN:text:0293",

@@ -193,21 +193,21 @@
     "locuteur": "Yuriko",
     "en": "You see those two candles? One to the{SAUT}right of the door, one to the left?{ATTENTE}",
     "locuteur_fr": "Yuriko",
-    "fr": "Tu vois ces deux bougies? Une à{SAUT}droite de la porte, une à gauche?{ATTENTE}"
+    "fr": "Vous voyez ces deux bougies? Une à{SAUT}droite de la porte, une à gauche?{ATTENTE}"
   },
   {
     "id": "E1.BIN:096:0028",
     "locuteur": "Yuriko",
     "en": "Good! All you have to do is blow one{SAUT}out, and poof! Door's open!{ATTENTE}",
     "locuteur_fr": "Yuriko",
-    "fr": "Bien! Souffle-en une, et pouf!{SAUT}La porte s'ouvre!{ATTENTE}"
+    "fr": "Bien! Soufflez-en une, et pouf!{SAUT}La porte s'ouvre!{ATTENTE}"
   },
   {
     "id": "E1.BIN:096:0029",
     "locuteur": "Yuriko",
     "en": "Okey-dokey! I hope you try 200% to get{SAUT}to me! Bye-bye!{ATTENTE}",
     "locuteur_fr": "Yuriko",
-    "fr": "D'accodac! Fais 200% d'efforts pour{SAUT}venir! Bye-bye!{ATTENTE}"
+    "fr": "D'accodac! Donnez 200% pour{SAUT}venir! Bye-bye!{ATTENTE}"
   },
   {
     "id": "E1.BIN:096:0030",
@@ -354,7 +354,7 @@
     "locuteur": "Yuriko",
     "en": "Did you really think you could get past{SAUT}here for free? Silly billies!{ATTENTE}",
     "locuteur_fr": "Yuriko",
-    "fr": "Tu croyais vraiment passer ici{SAUT}gratuitement? Petits bêtas!{ATTENTE}",
+    "fr": "Vous pensiez vraiment passer{SAUT}ici gratuitement? Petits bêtas!{ATTENTE}",
     "_occurrences": 2
   },
   {
@@ -426,7 +426,7 @@
   {
     "id": "E1.BIN:096:0068",
     "en": "{FERME}   > You decide not to blow out the candle.{ATTENTE}",
-    "fr": "{FERME}   > Tu décides de ne pas souffler.{ATTENTE}"
+    "fr": "{FERME}   > Vous décidez de ne pas souffler.{ATTENTE}"
   },
   {
     "id": "E1.BIN:096:0069",

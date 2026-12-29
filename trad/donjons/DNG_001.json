@@ -25,7 +25,7 @@
   {
     "id": "DNG:d00/d00.bin:0004",
     "en": " < The door was locked again before you{SAUT}knew it...{ATTENTE}",
-    "fr": " < La porte s'est reverrouillée{SAUT}dans ton dos...{ATTENTE}"
+    "fr": " < La porte s'est reverrouillée{SAUT}dans votre dos...{ATTENTE}"
   },
   {
     "id": "DNG:d00/d00.bin:0005",
@@ -385,7 +385,7 @@
   {
     "id": "DNG:d0e/d0e.bin:0000",
     "en": " < An invisible wall blocks your way,{SAUT}forcing you back...{ATTENTE}",
-    "fr": " < Un mur invisible barre le passage{SAUT}et te repousse...{ATTENTE}",
+    "fr": " < Un mur invisible barre le passage{SAUT}et vous repousse...{ATTENTE}",
     "_occurrences": 6
   },
   {
@@ -423,7 +423,7 @@
   {
     "id": "DNG:d13/d13.bin:0001",
     "en": "NWoman's voice{SAUT}&sob& &sob& I told her so many times not{SAUT}to come here... she'll get lost...{ATTENTE}",
-    "fr": "NVoix de femme{SAUT}&snif& &snif& Je lui ai dit cent fois{SAUT}de pas venir... elle va s'égarer...{ATTENTE}"
+    "fr": "NVoix de femme{SAUT}&snif& &snif& Je lui ai dit cent fois{SAUT}de ne pas venir... Elle va se perdre{ATTENTE}"
   },
   {
     "id": "DNG:d13/d13.bin:0002",

@@ -92,14 +92,14 @@
   {
     "id": "E3.BIN:010:0014",
     "en": "{FERME}> Obtained (*TEXTBOX_STYLE*)[0700](*TEXTBOX_PARAM,0500*)Phurba Dagger(*TEXTBOX_PARAM,0000*).{ATTENTE}",
-    "fr": "{FERME}> (*TEXTBOX_STYLE*)[0700](*TEXTBOX_PARAM,0500*)Dague phurba(*TEXTBOX_PARAM,0000*) obtenu.{ATTENTE}"
+    "fr": "{FERME}> (*TEXTBOX_STYLE*)[0700](*TEXTBOX_PARAM,0500*)Dague phurba(*TEXTBOX_PARAM,0000*) obtenue.{ATTENTE}"
   },
   {
     "id": "E3.BIN:010:0015",
     "locuteur": "Nanjo",
     "en": "Apparently, if you touch this, you'll be{SAUT}teleported elsewhere.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Paraît qu'en touchant ceci, on est{SAUT}téléporté ailleurs.{ATTENTE}"
+    "fr": "Il paraît que toucher ceci{SAUT}nous téléporterait ailleurs.{ATTENTE}"
   },
   {
     "id": "E3.BIN:010:0016",
@@ -384,7 +384,7 @@
     "locuteur": "Nanjo",
     "en": "Masao, Maki, wait for us. Once we defeat{SAUT}the Snow Queen, we'll come for you!{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Masao, Maki, attendez. Une fois{SAUT}la Reine des Neiges vaincue, on vient!{ATTENTE}"
+    "fr": "Masao, Maki, attendez. Une fois la{SAUT}Reine des Neiges vaincue, nous venons!{ATTENTE}"
   },
   {
     "id": "E3.BIN:011:0027",

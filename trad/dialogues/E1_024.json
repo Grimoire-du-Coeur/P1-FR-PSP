@@ -39,7 +39,7 @@
     "locuteur": "Nanjo",
     "en": "Who is that girl? She doesn't appear to{SAUT}be from our school.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Qui est cette fille? Elle ne vient pas{SAUT}de notre école.{ATTENTE}"
+    "fr": "Qui est cette fille? Elle ne vient pas{SAUT}de notre lycée.{ATTENTE}"
   },
   {
     "id": "E1.BIN:119:0006",
@@ -609,7 +609,7 @@
     "locuteur": "Yuriko",
     "en": "You have no idea how strong I am! Beg for{SAUT}your life if you want--I won't listen!{ATTENTE}",
     "locuteur_fr": "Yuriko",
-    "fr": "Vous imaginez pas ma force! Suppliez{SAUT}si vous voulez--j'écouterai pas!{ATTENTE}"
+    "fr": "Vous imaginez pas ma force! Suppliez{SAUT}si vous voulez, j'écouterai pas!{ATTENTE}"
   },
   {
     "id": "E1.BIN:128:0056",

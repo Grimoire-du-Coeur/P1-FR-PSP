@@ -59,7 +59,7 @@
   {
     "id": "HIHO.BIN:text:0337",
     "en": "  Huh!? You're okay with just tea, ho!?{SAUT}I was a fool for hee-hoping... This sucks,{SAUT}ho!(*RESPONSE*)",
-    "fr": "Hein!? Juste un thé, ça te va, ho!?{SAUT}J'ai été bête d'hi-espérer... C'est nul,{SAUT}ho!(*RESPONSE*)"
+    "fr": "Hein!? Juste un thé, ça te va, ho!?{SAUT}J'ai été bête d'hi-espérer...{SAUT}C'est nul, ho!(*RESPONSE*)"
   },
   {
     "id": "HIHO.BIN:text:0338",
@@ -196,7 +196,7 @@
   {
     "id": "HIHO.BIN:text:0364",
     "en": "I don't believe you, hee-ho. That's{SAUT}boring.(*RESPONSE*)",
-    "fr": "Je te crois pas, hi-ho. C'est{SAUT}barbant.(*RESPONSE*)"
+    "fr": "Je te crois pas, hi-ho.{SAUT}C'est barbant.(*RESPONSE*)"
   },
   {
     "id": "HIHO.BIN:text:0365",
@@ -206,7 +206,7 @@
   {
     "id": "HIHO.BIN:text:0366",
     "en": " Huh? What is it? I really wanna know,{SAUT}hee-ho!(*RESPONSE*)",
-    "fr": "Hein? C'est quoi? Je veux savoir,{SAUT}hi-ho!(*RESPONSE*)"
+    "fr": "Hein? C'est quoi?{SAUT}Je veux savoir, hi-ho!(*RESPONSE*)"
   },
   {
     "id": "HIHO.BIN:text:0367",
@@ -302,7 +302,7 @@
   {
     "id": "HIHO.BIN:text:0402",
     "en": " Urgh! I-It's true, ho... I-I'm not{SAUT}lying...(*RESPONSE*)",
-    "fr": "Argh! C-C'est vrai, ho... J-Je mens{SAUT}pas...(*RESPONSE*)"
+    "fr": "Argh! C-C'est vrai, ho...{SAUT}J-Je mens pas...(*RESPONSE*)"
   },
   {
     "id": "HIHO.BIN:text:0403",
@@ -503,6 +503,6 @@
   {
     "id": "HIHO.BIN:text:0460",
     "en": "   Oh, I'm sorry, ho. Did I mispronounce{SAUT}it...?(*RESPONSE*)",
-    "fr": "Oh, pardon, ho. J'ai mal{SAUT}prononcé...?(*RESPONSE*)"
+    "fr": "Oh, pardon, ho.{SAUT}J'ai mal prononcé...?(*RESPONSE*)"
   }
 ]

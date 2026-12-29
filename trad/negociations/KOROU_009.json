@@ -39,17 +39,17 @@
   {
     "id": "KOROU.BIN:resp:0241",
     "en": "Use a microwave.(*RESPONSE*)   ",
-    "fr": "Prends un four.(*RESPONSE*)"
+    "fr": "Un micro-ondes.(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:resp:0242",
     "en": "Because I'm cute?(*RESPONSE*)  ",
-    "fr": "Parce que mignon?(*RESPONSE*)"
+    "fr": "Parce que mignonne?(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:resp:0243",
     "en": "Because I'm small?(*RESPONSE*) ",
-    "fr": "Parce que petit?(*RESPONSE*)",
+    "fr": "Parce que petite?(*RESPONSE*)",
     "_occurrences": 2
   },
   {

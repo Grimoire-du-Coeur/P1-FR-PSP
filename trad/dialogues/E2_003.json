@@ -4,7 +4,7 @@
     "locuteur": "Nanjo",
     "en": "The historical society seems to be past{SAUT}here. Are we going inside?{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "La société historique semble être juste{SAUT}après. On entre?{ATTENTE}"
+    "fr": "La société d'histoire semble être juste{SAUT}après. Entrons-nous?{ATTENTE}"
   },
   {
     "id": "E2.BIN:037:0001",
@@ -32,7 +32,7 @@
     "locuteur": "Receptionist",
     "en": "Welcome to the Mikage Historical Society!{ATTENTE}",
     "locuteur_fr": "Réceptionniste",
-    "fr": "Bienvenue à la société historique!{ATTENTE}"
+    "fr": "Bienvenue à la société d'histoire!{ATTENTE}"
   },
   {
     "id": "E2.BIN:037:0005",
@@ -269,7 +269,7 @@
     "id": "E2.BIN:041:0000",
     "locuteur": "Clerk",
     "en": "Oh, you're early, Yukino. Doesn't your{SAUT}shift start later? Do you need something?{ATTENTE}",
-    "locuteur_fr": "Vendeur",
+    "locuteur_fr": "Vendeuse",
     "fr": "Oh, tu es en avance, Yukino. Ton service{SAUT}commence plus tard, non? Tu as besoin?{ATTENTE}"
   },
   {
@@ -283,8 +283,8 @@
     "id": "E2.BIN:041:0002",
     "locuteur": "Clerk",
     "en": "Oh, okay. You're a real go-getter, y'know{SAUT}that? I guess you have a reason to work.{ATTENTE}",
-    "locuteur_fr": "Vendeur",
-    "fr": "Ah, d'accord. Tu es une vraie battante,{SAUT}tu sais? Tu dois avoir tes raisons.{ATTENTE}"
+    "locuteur_fr": "Vendeuse",
+    "fr": "Ah, d'accord. T'es une vraie battante,{SAUT}tu sais? Tu dois avoir tes raisons.{ATTENTE}"
   },
   {
     "id": "E2.BIN:041:0003",
@@ -328,14 +328,14 @@
     "locuteur": "Yukino",
     "en": "I wonder if I should've said that...{SAUT}I can't guarantee they won't come in.{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Je me demande si j'aurais dû dire ça...{SAUT}Je garantis pas qu'ils entreront pas.{ATTENTE}"
+    "fr": "Je me demande si j'aurais dû dire ça...{SAUT}Je peux rien garantir, en fait.{ATTENTE}"
   },
   {
     "id": "E2.BIN:041:0009",
     "locuteur": "Clerk",
     "en": "Welcome! What would you like?{ATTENTE}",
-    "locuteur_fr": "Vendeur",
-    "fr": "Bienvenue! Que désirez-vous?{ATTENTE}"
+    "locuteur_fr": "Vendeuse",
+    "fr": "Bonjour! Que désirez-vous?{ATTENTE}"
   },
   {
     "id": "E2.BIN:041:0010",
@@ -349,7 +349,7 @@
     "id": "E2.BIN:041:0011",
     "locuteur": "Clerk",
     "en": "Y-Yukino! Some monsters showed up!{SAUT}Um, could you please stay with me here?{ATTENTE}",
-    "locuteur_fr": "Vendeur",
+    "locuteur_fr": "Vendeuse",
     "fr": "Y-Yukino! Des monstres sont apparus!{SAUT}Euh, tu pourrais rester avec moi ici?{ATTENTE}"
   },
   {
@@ -370,7 +370,7 @@
     "id": "E2.BIN:041:0014",
     "locuteur": "Clerk",
     "en": "I'll be okay if I'm here... Gotta keep{SAUT}the store open... We never close...{ATTENTE}",
-    "locuteur_fr": "Vendeur",
+    "locuteur_fr": "Vendeuse",
     "fr": "Ça ira si je reste ici... Rester{SAUT}ouvert... On ne ferme jamais...{ATTENTE}",
     "_occurrences": 2
   },
@@ -533,7 +533,7 @@
     "locuteur": "Nanjo",
     "en": "True, we could get checked out here...{SAUT}But aren't we on the way to the hospital?{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "C'est vrai, on pourrait se faire voir{SAUT}ici... Mais on allait à l'hôpital?{ATTENTE}"
+    "fr": "C'est vrai, on nous soignerait ici...{SAUT}Mais n'allions-nous pas à l'hôpital?{ATTENTE}"
   },
   {
     "id": "E2.BIN:045:0001",
@@ -555,7 +555,7 @@
     "locuteur": "Mark",
     "en": "Maki's mom is at the shrine, right?{SAUT}We should hurry and go get her.{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "La mère de Maki est au sanctuaire, non?{SAUT}On devrait vite aller la chercher.{ATTENTE}"
+    "fr": "La mère de Maki est au temple, non?{SAUT}On devrait vite aller la chercher.{ATTENTE}"
   },
   {
     "id": "E2.BIN:045:0004",
@@ -629,7 +629,7 @@
     "locuteur": "Doctor",
     "en": "Now, what can I do for you?{ATTENTE}",
     "locuteur_fr": "Docteur",
-    "fr": "Alors je fais quoi?{ATTENTE}",
+    "fr": "Qu'est-ce qui t'amène?{ATTENTE}",
     "_occurrences": 9
   },
   {

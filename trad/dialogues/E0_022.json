@@ -67,7 +67,7 @@
     "locuteur": "Brown",
     "en": "Mwahahah! No need to thank me!{SAUT}Just doin' what's right.{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Mouahaha! Pas besoin de me remercier!{SAUT}Je fais ce qu'il faut, c'est tout.{ATTENTE}"
+    "fr": "Mwahaha! Pas besoin de me remercier!{SAUT}Je fais ce qu'il faut, c'est tout.{ATTENTE}"
   },
   {
     "id": "E0.BIN:069:0010",
@@ -242,7 +242,7 @@
     "locuteur": "Nanjo",
     "en": "This is the first I've heard of him{SAUT}having a daughter.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "C'est la première fois que j'entends{SAUT}parler d'une fille.{ATTENTE}"
+    "fr": "C'est bien la première fois que{SAUT}j'apprends qu'il a une fille.{ATTENTE}"
   },
   {
     "id": "E0.BIN:069:0036",

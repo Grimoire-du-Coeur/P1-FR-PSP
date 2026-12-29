@@ -7,7 +7,7 @@
   {
     "id": "KOSIKI.BIN:text:0450",
     "en": "   ...Why dost thou laugh? I do not{SAUT}understand...(*RESPONSE*)",
-    "fr": "   ...Pourquoi ris-tu? Je ne comprends{SAUT}point...(*RESPONSE*)"
+    "fr": "   ...Pourquoi ris-tu?{SAUT}Je ne comprends point...(*RESPONSE*)"
   },
   {
     "id": "KOSIKI.BIN:text:0451",
@@ -290,7 +290,7 @@
   {
     "id": "KOSIKI.BIN:text:0558",
     "en": " If I disappear... what shall become of{SAUT}me?(*RESPONSE*)",
-    "fr": " Si je disparais... que{SAUT}deviendrai-je?(*RESPONSE*)"
+    "fr": " Si je disparais...{SAUT}que deviendrai-je?(*RESPONSE*)"
   },
   {
     "id": "KOSIKI.BIN:text:0559",
@@ -365,7 +365,7 @@
   {
     "id": "KOSIKI.BIN:text:0573",
     "en": " Thy fortitude is thine only trait to be{SAUT}proud of.(*RESPONSE*)",
-    "fr": " Ta constance est ton seul mérite dont{SAUT}tirer fierté.(*RESPONSE*)"
+    "fr": " Ta constance est le seul mérite{SAUT}dont tu puisses être fier.(*RESPONSE*)"
   },
   {
     "id": "KOSIKI.BIN:text:0574",
@@ -455,7 +455,7 @@
   {
     "id": "KOSIKI.BIN:text:0592",
     "en": "   Use a dictionary if thou must know!(*RESPONSE*)",
-    "fr": "   Prends un dictionnaire, tiens!(*RESPONSE*)"
+    "fr": "   Consulte donc un dictionnaire!(*RESPONSE*)"
   },
   {
     "id": "KOSIKI.BIN:text:0593",

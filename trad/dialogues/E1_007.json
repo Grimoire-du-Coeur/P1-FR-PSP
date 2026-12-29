@@ -25,7 +25,7 @@
     "locuteur": "Nanjo",
     "en": "It's clear now that something is causing{SAUT}people in the school to fall asleep.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Il est clair que quelque chose endort{SAUT}les gens dans cette école.{ATTENTE}"
+    "fr": "Il est clair que quelque chose endort{SAUT}les gens dans ce lycée.{ATTENTE}"
   },
   {
     "id": "E1.BIN:034:0004",
@@ -151,7 +151,7 @@
     "locuteur": "Nanjo",
     "en": "Remind me why we entered the tower...{SAUT}To escape the school, correct?{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Rappelez-moi pourquoi nous sommes{SAUT}entrés ici... Pour fuir l'école, non?{ATTENTE}"
+    "fr": "Rappelez-moi pourquoi nous sommes{SAUT}ici... Pour fuir le lycée, non?{ATTENTE}"
   },
   {
     "id": "E1.BIN:034:0022",
@@ -525,7 +525,7 @@
     "locuteur": "Principal Hanya",
     "en": "S-Silence! What's wrong with coming up{SAUT}with school rules!?{ATTENTE}",
     "locuteur_fr": "Proviseur Hanya",
-    "fr": "S-Silence! Qu'y a-t-il de mal à pondre{SAUT}des règles pour l'école!?{ATTENTE}"
+    "fr": "S-Silence! Qu'y a-t-il de mal à pondre{SAUT}des règles pour le lycée!?{ATTENTE}"
   },
   {
     "id": "E1.BIN:048:0025",

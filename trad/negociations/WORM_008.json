@@ -129,7 +129,7 @@
   {
     "id": "WORM.BIN:resp:0022",
     "en": "Stop singing(*RESPONSE*)   ",
-    "fr": "Chante plus(*RESPONSE*)"
+    "fr": "Arrêter de chanter(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:resp:0026",

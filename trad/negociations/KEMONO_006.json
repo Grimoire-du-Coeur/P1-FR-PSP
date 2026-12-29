@@ -12,7 +12,7 @@
   {
     "id": "KEMONO.BIN:text:0511",
     "en": " ROAAAR! NOT WHAT ME ASKED! YOU WEIRD!(*RESPONSE*)",
-    "fr": " ROAAAR! PAS CE QUE MOI DEMANDÉ! TOI DRÔLE(*RESPONSE*)"
+    "fr": " ROAAAR! PAS CE QUE MOI DEMANDÉ! TOI DRÔLE!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0512",
@@ -42,7 +42,7 @@
   {
     "id": "KEMONO.BIN:text:0517",
     "en": "ME NO GET STORY! SO LONG!(*RESPONSE*)",
-    "fr": "MOI PAS PIGER CONTE! TROP LONG(*RESPONSE*)"
+    "fr": "MOI PAS PIGER CONTE! TROP LONG!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0518",
@@ -72,7 +72,7 @@
   {
     "id": "KEMONO.BIN:text:0523",
     "en": "ME JUST CALLED BORING GAG BORING...(*RESPONSE*)",
-    "fr": "MOI JUSTE DIT QUE BLAGUE ENNUI ÉTAIT ENNUI(*RESPONSE*)"
+    "fr": "MOI JUSTE DIT BLAGUE NULLE EST NULLE...(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0524",
@@ -137,12 +137,12 @@
   {
     "id": "KEMONO.BIN:text:0536",
     "en": "  YOU CALCULATING... ME NOT THINK THAT{SAUT}BAD.(*RESPONSE*)",
-    "fr": "  TOI CALCULATEUR... MOI PAS TROUVER ÇA{SAUT}MAL.(*RESPONSE*)"
+    "fr": "  TOI CALCULATEUR...{SAUT}MOI PAS TROUVER ÇA MAL.(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0537",
     "en": "  YOU BORING! HUMAN NO FIGHT! ME CAN EAT{SAUT}YOU WHOLE, NO WORRY!(*RESPONSE*)",
-    "fr": "  TOI ENNUI! HUMAIN PAS BATTRE! MOI TE{SAUT}MANGER CRU SANS SOUCI!(*RESPONSE*)"
+    "fr": "  TOI ENNUYEUX! HUMAIN PAS BATTRE! MOI TE{SAUT}MANGER CRU SANS SOUCI!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0538",
@@ -162,7 +162,7 @@
   {
     "id": "KEMONO.BIN:text:0541",
     "en": " ROAAAAAR! YOU UNDERESTIME ME! ME MAD{SAUT}BEYOND MAD!(*RESPONSE*)",
-    "fr": " ROAAAAAR! TOI SOUS-ESTIMER MOI! MOI FOU{SAUT}DE CHEZ FOU!(*RESPONSE*)"
+    "fr": " ROAAAAAR! TOI SOUS-ESTIMER MOI! MOI FÂCHÉ{SAUT}PLUS QUE FÂCHÉ!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0542",
@@ -202,7 +202,7 @@
   {
     "id": "KEMONO.BIN:text:0549",
     "en": " SO IT REAL? BUT YOU SMIRK. ME IRKED.(*RESPONSE*)",
-    "fr": " ALORS ÇA VRAI? MAIS TOI RICANER. MOI AGACÉ(*RESPONSE*)"
+    "fr": " ALORS ÇA VRAI? MAIS TOI RICANER. MOI AGACÉ.(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0550",
@@ -217,12 +217,12 @@
   {
     "id": "KEMONO.BIN:text:0552",
     "en": "  YOU MAKE ME MAD! FURY!(*RESPONSE*)",
-    "fr": "  TOI ME RENDRE FOU! FUREUR!(*RESPONSE*)"
+    "fr": "  TOI ÉNERVER MOI! FUREUR!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0553",
     "en": " ROAAAAAAR! ME NO RACOOONY! YOU RUDE!(*RESPONSE*)",
-    "fr": " ROAAAAAAR! MOI PAS RATON! TOI RUDE!(*RESPONSE*)"
+    "fr": " ROAAAAAAR! MOI PAS RATON! TOI MALPOLI!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0554",
@@ -257,7 +257,7 @@
   {
     "id": "KEMONO.BIN:text:0560",
     "en": "  ME NO GET IT! IN END, ME HATE YOU!(*RESPONSE*)",
-    "fr": "  MOI PAS PIGER! AU FINAL, MOI HAÏR TOI(*RESPONSE*)"
+    "fr": "  MOI PAS PIGER! AU FINAL, MOI HAÏR TOI!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0561",
@@ -332,7 +332,7 @@
   {
     "id": "KEMONO.BIN:text:0575",
     "en": "YOU LIED... ME MAD.(*RESPONSE*)",
-    "fr": "TOI MENTI... MOI FOU.(*RESPONSE*)"
+    "fr": "TOI MENTI... MOI FÂCHÉ.(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0576",
@@ -362,7 +362,7 @@
   {
     "id": "KEMONO.BIN:text:0581",
     "en": "   YOU BORING! ME MAD!(*RESPONSE*)",
-    "fr": "   TOI ENNUI! MOI FOU!(*RESPONSE*)"
+    "fr": "   TOI ENNUYEUX! MOI FÂCHÉ!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0582",
@@ -377,7 +377,7 @@
   {
     "id": "KEMONO.BIN:text:0584",
     "en": "   HMM... ME POOR... MONEY MAKE WORLD{SAUT}MOVE...(*RESPONSE*)",
-    "fr": "   HMM... MOI PAUVRE... ARGENT FAIT{SAUT}TOURNER MONDE(*RESPONSE*)"
+    "fr": "   HMM... MOI PAUVRE...{SAUT}ARGENT FAIT TOURNER MONDE...(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0585",
@@ -407,7 +407,7 @@
   {
     "id": "KEMONO.BIN:text:0590",
     "en": "  ME HAPPY! IT LOOK FUN WITH YOU!(*RESPONSE*)",
-    "fr": "  MOI CONTENT! ÇA AIR MARRANT AVEC TOI(*RESPONSE*)"
+    "fr": "  MOI CONTENT! ÇA AIR MARRANT AVEC TOI!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0591",
@@ -417,7 +417,7 @@
   {
     "id": "KEMONO.BIN:text:0592",
     "en": "  HMM... YOU HAVE EXPERIENCE...YOU NOT{SAUT}UNDERESTIMATE...{ATTENTE}",
-    "fr": "  HMM... TOI DE L'EXPÉRIENCE...TOI PAS{SAUT}SOUS-ESTIMER...{ATTENTE}"
+    "fr": "  HMM... TOI DE L'EXPÉRIENCE...{SAUT}TOI PAS SOUS-ESTIMER...{ATTENTE}"
   },
   {
     "id": "KEMONO.BIN:text:0593",
@@ -462,7 +462,7 @@
   {
     "id": "KEMONO.BIN:text:0601",
     "en": " ME NO TAKE THIS! ROAAAAAAAR!(*RESPONSE*)",
-    "fr": " MOI PAS ACCEPTER ÇA! ROAAAAAAAR(*RESPONSE*)"
+    "fr": " MOI PAS ACCEPTER ÇA! ROAAAAAAAR!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0602",
@@ -472,12 +472,12 @@
   {
     "id": "KEMONO.BIN:text:0603",
     "en": "ME SERIOUS! RUDE TO LAUGH! ME MAD AT{SAUT}YOU!(*RESPONSE*)",
-    "fr": "MOI SÉRIEUX! RUDE DE RIRE! MOI FOU{SAUT}CONTRE TOI!(*RESPONSE*)"
+    "fr": "MOI SÉRIEUX! MALPOLI DE RIRE! MOI FÂCHÉ{SAUT}CONTRE TOI!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0604",
     "en": "  YOU MEAN... ME AT END OF WITS! ME LIKE{SAUT}YOU!(*RESPONSE*)",
-    "fr": "  TOI MÉCHANT... MOI À BOUT! MOI AIMER{SAUT}TOI!(*RESPONSE*)"
+    "fr": "  TOI MÉCHANT...{SAUT}MOI À BOUT! MOI AIMER TOI!(*RESPONSE*)"
   },
   {
     "id": "KEMONO.BIN:text:0605",
@@ -497,6 +497,6 @@
   {
     "id": "KEMONO.BIN:text:0608",
     "en": " YOU ULTIMATE RUDE! ME AN EXPLODING{SAUT}ANGER BALL! ME EAT YOU WHOLE!(*RESPONSE*)",
-    "fr": " TOI RUDE AU SUPRÊME! MOI BOULE DE COLÈRE{SAUT}QUI ÉCLATE! MOI TE MANGER!(*RESPONSE*)"
+    "fr": " TOI MALPOLI AU SUPRÊME! MOI BOULE DE COLÈRE{SAUT}QUI ÉCLATE! MOI TE MANGER!(*RESPONSE*)"
   }
 ]

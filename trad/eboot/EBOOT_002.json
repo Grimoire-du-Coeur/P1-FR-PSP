@@ -2,7 +2,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2BB5BE",
     "en": "[0000][0000][0000]Ice[0000]Castle[0000]Classroom{FERME}",
-    "fr": "Salle[0000]Château[0000]Glace{FERME}",
+    "fr": "Salle[0000]du[0000]château{FERME}",
     "max": 18,
     "_occurrences": 2
   },
@@ -21,38 +21,38 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2BB748",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]Ice[0000]Castle{FERME}",
-    "fr": "Glace{FERME}",
+    "fr": "Château[0000]de[0000]Glace{FERME}",
     "max": 9
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2BB78A",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]Ice[0000]Castle{FERME}",
-    "fr": "Glace{FERME}",
+    "fr": "Château[0000]de[0000]Glace{FERME}",
     "max": 9
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2BB7EE",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]1F[0000]Entrance[0000]Hall{FERME}",
-    "fr": "RC[0000]Hall[0000]d'entrée{FERME}",
+    "fr": "Hall[0000]d'entrée[0000]RC{FERME}",
     "max": 14,
     "_occurrences": 2
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2BB84E",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]St.[0000]Hermelin[0000]Gates{FERME}",
-    "fr": "Grilles[0000]Hermelin{FERME}",
+    "fr": "Portail[0000]Hermelin{FERME}",
     "max": 16
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2BB8D8",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]1F[0000]Passageway{FERME}",
-    "fr": "RC[0000]Couloir{FERME}",
+    "fr": "Couloir[0000]RC{FERME}",
     "max": 12
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2BBB7E",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]1F[0000]Empty[0000]Classroom{FERME}",
-    "fr": "RC[0000]Salle[0000]vide{FERME}",
+    "fr": "Salle[0000]vide[0000]RC{FERME}",
     "max": 16
   },
   {
@@ -77,7 +77,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2BBD36",
     "en": "[0000][0000][0000][0000][0000][0000][0000]2F[0000]Empty[0000]Classroom{FERME}",
-    "fr": "1e[0000]Salle[0000]vide{FERME}",
+    "fr": "Salle[0000]vide[0000]1e{FERME}",
     "max": 16
   },
   {
@@ -89,7 +89,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2BBD88",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]St.[0000]Hermelin[0000]Gates{FERME}",
-    "fr": "Grilles[0000]Hermelin{FERME}",
+    "fr": "Portail[0000]Hermelin{FERME}",
     "max": 16
   },
   {
@@ -150,13 +150,13 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2BBF9C",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]2F[0000]Lobby{FERME}",
-    "fr": "1e[0000]Hall{FERME}",
+    "fr": "Hall[0000]1e{FERME}",
     "max": 7
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2BBFC6",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]2F[0000]Lobby{FERME}",
-    "fr": "1e[0000]Hall{FERME}",
+    "fr": "Hall[0000]1e{FERME}",
     "max": 7
   },
   {
@@ -193,7 +193,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2BC17E",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]School[0000]Gates{FERME}",
-    "fr": "Grilles{FERME}",
+    "fr": "Portail{FERME}",
     "max": 11
   },
   {
@@ -223,13 +223,13 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2BC32C",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]1F[0000]Passageway{FERME}",
-    "fr": "RC[0000]Couloir{FERME}",
+    "fr": "Couloir[0000]RC{FERME}",
     "max": 12
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2BC360",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]1F[0000]Passageway{FERME}",
-    "fr": "RC[0000]Couloir{FERME}",
+    "fr": "Couloir[0000]RC{FERME}",
     "max": 12
   },
   {
@@ -346,7 +346,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2BCDDC",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]Queen's[0000]Chamber{FERME}",
-    "fr": "Salle[0000]Reine{FERME}",
+    "fr": "Salle[0000]de[0000]la[0000]Reine{FERME}",
     "max": 14,
     "_occurrences": 2
   },
@@ -359,19 +359,19 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2BCE74",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000]Queen's[0000]Chamber{FERME}",
-    "fr": "Salle[0000]Reine{FERME}",
+    "fr": "Salle[0000]de[0000]la[0000]Reine{FERME}",
     "max": 14
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2BD12A",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]Mana[0000]Castle{FERME}",
-    "fr": "Mana{FERME}",
+    "fr": "Château[0000]Mana{FERME}",
     "max": 10
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2BD16C",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]Lost[0000]Forest{FERME}",
-    "fr": "Forêt{FERME}",
+    "fr": "Forêt[0000]perdue{FERME}",
     "max": 10
   },
   {
@@ -390,14 +390,14 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2BD37E",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]Mana[0000]Castle{FERME}",
-    "fr": "Mana{FERME}",
+    "fr": "Château[0000]Mana{FERME}",
     "max": 10,
     "_occurrences": 2
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2BD49C",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]Mana[0000]Castle{FERME}",
-    "fr": "Mana{FERME}",
+    "fr": "Château[0000]Mana{FERME}",
     "max": 10,
     "_occurrences": 2
   },
@@ -435,13 +435,13 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2BD97E",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]Lost[0000]Forest{FERME}",
-    "fr": "Forêt{FERME}",
+    "fr": "Forêt[0000]perdue{FERME}",
     "max": 10
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2BD9E8",
     "en": "[0000][0000][0000][0000][0000][0000]Lost[0000]Forest{FERME}",
-    "fr": "Forêt{FERME}",
+    "fr": "Forêt[0000]perdue{FERME}",
     "max": 10
   },
   {
@@ -459,7 +459,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2BDD7C",
     "en": "[0000][0000][0000][0000]Queen's[0000]Chamber{FERME}",
-    "fr": "Salle[0000]Reine{FERME}",
+    "fr": "Salle[0000]de[0000]la[0000]Reine{FERME}",
     "max": 14
   },
   {
@@ -471,7 +471,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2BDDF8",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]Lost[0000]Forest{FERME}",
-    "fr": "Forêt{FERME}",
+    "fr": "Forêt[0000]perdue{FERME}",
     "max": 10
   },
   {
@@ -484,7 +484,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2BE33C",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]1F[0000]Entrance[0000]Hall{FERME}",
-    "fr": "RC[0000]Hall[0000]d'entrée{FERME}",
+    "fr": "Hall[0000]d'entrée[0000]RC{FERME}",
     "max": 14
   },
   {
@@ -514,7 +514,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2BE5A0",
     "en": "The[0000]resulting[0000]Persona[0000]is...{SAUT}",
-    "fr": "Le[0000]Persona[0000]obtenu[0000]est...{SAUT}",
+    "fr": "Persona[0000]obtenue...{SAUT}",
     "max": 24
   },
   {
@@ -551,7 +551,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2BFBD0",
     "en": ">[0000]The[0000]treasure[0000]box's[0000]trap[0000]sprung!{ATTENTE}",
-    "fr": ">[0000]Le[0000]piège[0000]du[0000]coffre[0000]a[0000]sauté!{ATTENTE}",
+    "fr": ">[0000]Le[0000]coffre[0000]était[0000]piégé!{ATTENTE}",
     "max": 28,
     "_occurrences": 3
   },
@@ -565,7 +565,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2BFC42",
     "en": "[0000]>[0000]The[0000]treasure[0000]box's[0000]trap[0000]sprung!{ATTENTE}",
-    "fr": ">[0000]Le[0000]piège[0000]du[0000]coffre[0000]a[0000]sauté!{ATTENTE}",
+    "fr": ">[0000]Le[0000]coffre[0000]était[0000]piégé!{ATTENTE}",
     "max": 28,
     "_occurrences": 5
   },
@@ -584,13 +584,13 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2BFE5C",
     "en": "{PAGE}>[0000][FF15][0000]and[0000]the[0000]others[0000]receive{SAUT}",
-    "fr": "{PAGE}>[0000][FF15][0000]et[0000]les[0000]autres:{SAUT}",
+    "fr": "{PAGE}>[0000][FF15][0000]et[0000]les[0000]autres[0000]sont{SAUT}",
     "max": 20
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2BFE94",
     "en": "damage!{ATTENTE}",
-    "fr": "dégâts!{ATTENTE}",
+    "fr": "blessés!{ATTENTE}",
     "max": 7
   },
   {

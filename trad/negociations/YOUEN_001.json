@@ -197,7 +197,7 @@
   {
     "id": "YOUEN.BIN:text:0039",
     "en": "  I won't do anything, okay? Relax...[FFFD][24FF][F500]  Is that a present for me? Oooh, hurry up{SAUT}and hand it over!(*RESPONSE*)",
-    "fr": "Je ne ferai rien, promis. Détends-toi...[FFFD][24FF][F500]C'est un cadeau pour moi? Oooh, vite,{SAUT}donne-le-moi!(*RESPONSE*)"
+    "fr": "Je ne ferai rien, promis. Détends-toi...[FFFD][24FF][F500]C'est un cadeau pour moi?{SAUT}Oooh, vite, donne-le-moi!(*RESPONSE*)"
   },
   {
     "id": "YOUEN.BIN:text:0040",
@@ -302,7 +302,7 @@
   {
     "id": "YOUEN.BIN:text:0060",
     "en": "  What's the matter? Have you never seen{SAUT}anyone so radiant as myself?[FFFD][39FF][F500]  Was that a lie? Nah... didn't seem{SAUT}like it...(*RESPONSE*)",
-    "fr": "Qu'y a-t-il? Tu n'as jamais vu{SAUT}une femme aussi radieuse que moi?[FFFD][39FF][F500]C'était un mensonge? Nan... on dirait{SAUT}pas...(*RESPONSE*)"
+    "fr": "Qu'y a-t-il? Tu n'as jamais vu{SAUT}une femme aussi radieuse que moi?[FFFD][39FF][F500]C'était un mensonge?{SAUT}Nan... on dirait pas...(*RESPONSE*)"
   },
   {
     "id": "YOUEN.BIN:text:0061",

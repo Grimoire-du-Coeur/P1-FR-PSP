@@ -4,7 +4,7 @@
     "locuteur": "Maki",
     "en": "I've never really been to a place like{SAUT}this. Huh... it's pretty fun!{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "J'étais jamais venue dans un endroit{SAUT}comme ça. Hm... c'est plutôt marrant!{ATTENTE}"
+    "fr": "Je n'étais jamais venue dans ce genre{SAUT}d'endroit. Hm... c'est marrant!{ATTENTE}"
   },
   {
     "id": "E2.BIN:108:0001",
@@ -79,7 +79,7 @@
     "locuteur": "Mark",
     "en": "It did seem like there was something{SAUT}between them...{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "On avait vraiment l'impression qu'il y{SAUT}avait un truc entre elles...{ATTENTE}"
+    "fr": "On aurait vraiment dit qu'il y{SAUT}avait un truc entre elles...{ATTENTE}"
   },
   {
     "id": "E2.BIN:109:0004",
@@ -142,7 +142,7 @@
     "locuteur": "Maki",
     "en": "I really don't want to stay here long.{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "J'ai pas envie de rester ici longtemps.{ATTENTE}"
+    "fr": "Je ne veux pas rester ici longtemps.{ATTENTE}"
   },
   {
     "id": "E2.BIN:110:0001",
@@ -200,7 +200,7 @@
     "locuteur": "Maki",
     "en": "Is it a company? I don't remember there{SAUT}being anything like that...{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "C'est une entreprise? Je me rappelle{SAUT}pas qu'il y ait eu un truc pareil...{ATTENTE}"
+    "fr": "C'est une entreprise? Je ne me{SAUT}rappelle pas ce truc...{ATTENTE}"
   },
   {
     "id": "E2.BIN:111:0003",
@@ -277,7 +277,7 @@
     "locuteur": "Maki",
     "en": "Are TVs and radios that important?{SAUT}I've never thought they were necessary.{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "Les télés et les radios comptent tant?{SAUT}Je les ai jamais trouvées utiles.{ATTENTE}"
+    "fr": "Les télés et les radios comptent tant?{SAUT}Je ne les ai jamais trouvées utiles.{ATTENTE}"
   },
   {
     "id": "E2.BIN:112:0003",
@@ -354,7 +354,7 @@
     "locuteur": "Teacher",
     "en": "Oh, it's you, (*APELLIDO_HEROE*). Hey, go{SAUT}patrol around the school!{ATTENTE}",
     "locuteur_fr": "Professeur",
-    "fr": "Oh, c'est toi, (*APELLIDO_HEROE*). Va{SAUT}patrouiller dans l'école!{ATTENTE}"
+    "fr": "Oh, c'est toi, (*APELLIDO_HEROE*). Va{SAUT}patrouiller dans le lycée!{ATTENTE}"
   },
   {
     "id": "E2.BIN:128:0001",
@@ -415,7 +415,7 @@
     "locuteur": "Short-haired girl",
     "en": "Hey, the principal was right after all{SAUT}about the guardian of this school!{ATTENTE}",
     "locuteur_fr": "Fille coupe courte",
-    "fr": "Hé, la proviseure avait raison, après{SAUT}tout, sur le gardien de cette école!{ATTENTE}"
+    "fr": "Hé, la proviseure avait raison, après{SAUT}tout, sur le gardien de ce lycée!{ATTENTE}"
   },
   {
     "id": "E2.BIN:131:0001",
@@ -558,7 +558,7 @@
   {
     "id": "E2.BIN:132:0019",
     "en": "{FERME}  > Obtained (*TEXTBOX_STYLE*)[0700](*TEXTBOX_PARAM,0500*)Rapier{ATTENTE}",
-    "fr": "{FERME}  > Obtenu : (*TEXTBOX_STYLE*)[0700](*TEXTBOX_PARAM,0500*)Rapière{ATTENTE}"
+    "fr": "{FERME}  > Obtenu: (*TEXTBOX_STYLE*)[0700](*TEXTBOX_PARAM,0500*)Rapière{ATTENTE}"
   },
   {
     "id": "E2.BIN:133:0000",

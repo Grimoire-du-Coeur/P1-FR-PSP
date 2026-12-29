@@ -143,7 +143,7 @@
   {
     "id": "BASKET.BIN:text:0028",
     "en": " You're not pretending to be scared, are{SAUT}ya? You must be a rival team's spy![FFFD][16FF][F500]  Hahaha! Am I really that incredible?{SAUT}Man, I'm a total sensation!(*RESPONSE*)",
-    "fr": " Tu fais pas semblant d'avoir peur, si?{SAUT}Tu dois être l'espionne d'une rivale![FFFD][16FF][F500]  Hahaha! Je suis si incroyable?{SAUT}Mec, je suis une vraie sensation!(*RESPONSE*)"
+    "fr": " Tu fais pas semblant d'avoir peur, si?{SAUT}Tu dois être une espionne adverse![FFFD][16FF][F500]  Hahaha! Je suis si incroyable?{SAUT}Mec, je suis une vraie sensation!(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0029",
@@ -168,12 +168,12 @@
   {
     "id": "BASKET.BIN:text:0033",
     "en": "   Shut up! Say another word, and I'll{SAUT}crush you![FFFD][18FF][F500]   Hey, that's a foul. Even if you're{SAUT}joking, this--Uh oh, you're serious, huh?(*RESPONSE*)",
-    "fr": "   Tais-toi! Un mot de plus et je{SAUT}t'écrase![FFFD][18FF][F500]   Hé, c'est une faute. Même pour{SAUT}blaguer, ça--Oh oh, tu es sérieux, hein?(*RESPONSE*)"
+    "fr": "   Tais-toi!{SAUT}Un mot de plus et je t'écrase![FFFD][18FF][F500]   Hé, c'est une faute. Même pour{SAUT}blaguer, ça--Oh oh, tu es sérieux, hein?(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0034",
     "en": "   I-I'm a guy... Want me to prove it?[FFFD][19FF][F500]  You? My fan? Hahaha! It ain't easy{SAUT}bein' a genius on the court!(*RESPONSE*)",
-    "fr": "   J-Je suis un mec... Je te le prouve?[FFFD][19FF][F500]  Toi? Ma fan? Hahaha! C'est dur d'être{SAUT}un génie sur le terrain!(*RESPONSE*)"
+    "fr": "   J-Je suis un mec... Je te le prouve?[FFFD][19FF][F500]  Toi? Un fan? Hahaha! C'est dur d'être{SAUT}un génie sur le terrain!(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0035",
@@ -223,7 +223,7 @@
   {
     "id": "BASKET.BIN:text:0044",
     "en": "  You got a few screws loose or{SAUT}somethin'!?[FFFD][23FF][F500]...Don't scare me like that...(*RESPONSE*)",
-    "fr": "  Tu as un boulon qui manque ou{SAUT}quoi!?[FFFD][23FF][F500]...Me fais pas peur comme ça...(*RESPONSE*)"
+    "fr": "  Il te manque une{SAUT}case ou quoi!?[FFFD][23FF][F500]...Me fais pas peur comme ça...(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0045",
@@ -268,7 +268,7 @@
   {
     "id": "BASKET.BIN:text:0053",
     "en": "You the fool tryin' to step to a baller{SAUT}with crazy dunk action?[FFFD][2CFF][F500]  Don't say such scary things... I'm sorry{SAUT}about that last foul, so c'mon...(*RESPONSE*)",
-    "fr": "C'est toi le sot qui défie un basketteur{SAUT}au dunk de fou?[FFFD][2CFF][F500]  Dis pas des trucs aussi flippants...{SAUT}Désolé pour la dernière faute, allez...(*RESPONSE*)"
+    "fr": "C'est toi l'idiot qui défie{SAUT}un basketteur au dunk de fou?[FFFD][2CFF][F500]  Dis pas des trucs aussi flippants...{SAUT}Désolé pour la dernière faute, allez...(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0054",
@@ -318,7 +318,7 @@
   {
     "id": "BASKET.BIN:text:0063",
     "en": "You the fool tryin' to step to a baller{SAUT}with crazy dunk action?[FFFD][35FF][F500]  Don't say such scary things... I'm sorry{SAUT}about that last foul, so c'mon...(*RESPONSE*)",
-    "fr": "C'est toi le sot qui défie un basketteur{SAUT}au dunk de fou?[FFFD][35FF][F500]  Dis pas des trucs aussi flippants...{SAUT}Désolé pour la dernière faute, allez...(*RESPONSE*)"
+    "fr": "C'est toi l'idiot qui défie{SAUT}un basketteur au dunk de fou?[FFFD][35FF][F500]  Dis pas des trucs aussi flippants...{SAUT}Désolé pour la dernière faute, allez...(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0064",
@@ -338,7 +338,7 @@
   {
     "id": "BASKET.BIN:text:0067",
     "en": "   What...? You got a problem with me!?[FFFD][38FF][F500] Whoa man! Hahaha! Such a passionate{SAUT}gaze!(*RESPONSE*)",
-    "fr": "   Quoi...? T'as un problème avec moi!?[FFFD][38FF][F500] Ouah mec! Hahaha! Quel regard{SAUT}passionné!(*RESPONSE*)"
+    "fr": "   Quoi...? T'as un problème avec moi!?[FFFD][38FF][F500] Ouah mec! Hahaha!{SAUT}Quel regard passionné!(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0068",
@@ -368,7 +368,7 @@
   {
     "id": "BASKET.BIN:text:0074",
     "en": "  I could tell a scarier story than that!{SAUT}The heroine killed by a demon will be{SAUT}played by you![FFFD][3DFF][F500] That's really depressing... I shoulda{SAUT}tuned you out...(*RESPONSE*)",
-    "fr": "  J'ai des histoires plus flippantes!{SAUT}L'héroïne tuée par un démon, ce sera{SAUT}toi![FFFD][3DFF][F500] C'est vraiment déprimant... J'aurais dû{SAUT}t'ignorer...(*RESPONSE*)"
+    "fr": "  J'ai des histoires plus flippantes!{SAUT}L'héroïne tuée par un démon, ce sera{SAUT}toi![FFFD][3DFF][F500] C'est vraiment déprimant...{SAUT}J'aurais dû t'ignorer...(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0075",
@@ -433,12 +433,12 @@
   {
     "id": "BASKET.BIN:text:0087",
     "en": "  You the dumb girl tryin' to step to my{SAUT}ballin' skills?[FFFD][4AFF][F500]   What the heck are you? Talkin' like that{SAUT}to a god among ballers...(*RESPONSE*)",
-    "fr": "  C'est toi la sotte qui défie mon{SAUT}talent au basket?[FFFD][4AFF][F500]   Tu es quoi, toi? Parler comme ça{SAUT}à un dieu du basket...(*RESPONSE*)"
+    "fr": "  C'est toi l'idiote qui défie mon{SAUT}talent au basket?[FFFD][4AFF][F500]   Tu es quoi, toi? Parler comme ça{SAUT}à un dieu du basket...(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0088",
     "en": " Why...? Why would I need you to tell{SAUT}me that?[FFFD][4BFF][F500]I always fall for the seductive types...{SAUT}I'll give it some thought.(*RESPONSE*)",
-    "fr": " Pourquoi...? Pourquoi tu me dis{SAUT}ça?[FFFD][4BFF][F500]Je craque toujours pour les séductrices...{SAUT}Je vais y réfléchir.(*RESPONSE*)"
+    "fr": " Pourquoi...?{SAUT}Pourquoi tu me dis ça?[FFFD][4BFF][F500]Je craque toujours pour les séductrices...{SAUT}Je vais y réfléchir.(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0089",
@@ -483,12 +483,12 @@
   {
     "id": "BASKET.BIN:text:0097",
     "en": "  You the dumb girl makin' threats to a{SAUT}demon baller like me?[FFFD][52FF][F500]  I just like shootin' hoops... I don't{SAUT}know why you'd be after me...(*RESPONSE*)",
-    "fr": "  C'est toi la sotte qui menace un démon{SAUT}basketteur comme moi?[FFFD][52FF][F500]  J'aime juste jouer au panier... Je sais{SAUT}pas pourquoi tu m'en veux...(*RESPONSE*)"
+    "fr": "  C'est toi l'idiote qui menace un démon{SAUT}basketteur comme moi?[FFFD][52FF][F500]  J'aime juste tirer au panier...{SAUT}Je sais pas pourquoi tu m'en veux...(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0098",
     "en": "Why...? Why would I need you to tell{SAUT}me that?[FFFD][53FF][F500]Did you think I'd be happy bein' picked{SAUT}on by you!? If you did, you're an idiot!(*RESPONSE*)",
-    "fr": "Pourquoi...? Pourquoi tu me dis{SAUT}ça?[FFFD][53FF][F500]Tu croyais que ça me plairait d'être{SAUT}harcelé par toi!? Alors tu es un idiot!(*RESPONSE*)"
+    "fr": "Pourquoi...?{SAUT}Pourquoi tu me dis ça?[FFFD][53FF][F500]Tu croyais que ça me plairait d'être{SAUT}harcelé par toi!? Alors tu es un idiot!(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0099",
@@ -498,6 +498,6 @@
   {
     "id": "BASKET.BIN:text:0100",
     "en": " Why...? Why would I need you to tell{SAUT}me that?[FFFD][55FF][F500]Hahaha! You may be interested, but{SAUT}I sure as hell ain't!(*RESPONSE*)",
-    "fr": " Pourquoi...? Pourquoi tu me dis{SAUT}ça?[FFFD][55FF][F500]Hahaha! Ça t'intéresse peut-être, mais{SAUT}moi pas du tout!(*RESPONSE*)"
+    "fr": " Pourquoi...?{SAUT}Pourquoi tu me dis ça?[FFFD][55FF][F500]Hahaha! Ça t'intéresse peut-être, mais{SAUT}moi pas du tout!(*RESPONSE*)"
   }
 ]

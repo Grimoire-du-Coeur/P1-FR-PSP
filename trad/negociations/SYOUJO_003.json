@@ -101,7 +101,7 @@
   {
     "id": "SYOUJO.BIN:text:0222",
     "en": "  [FFEC]Um... if you don't really have any{SAUT}business with me, I wanna go home.[FFFD][6AFF][F500]   [FFEE]Do you have real business with Mistress{SAUT}[FFF3] of the [FFF0]?{SAUT}I don't want any trouble, okay?(*RESPONSE*)",
-    "fr": "  [FFEC]Euh... si t'as rien à me demander,{SAUT}j'aimerais rentrer.[FFFD][6AFF][F500][FFEE]T'as vraiment affaire à Dame{SAUT}[FFF3]de la[FFF0]?{SAUT}Je veux pas d'ennuis, d'accord?(*RESPONSE*)"
+    "fr": "  [FFEC]Euh... si t'as rien à me demander,{SAUT}j'aimerais rentrer.[FFFD][6AFF][F500][FFEE]T'as vraiment affaire à Dame{SAUT}[FFF3] de la [FFF0]?{SAUT}Je veux pas d'ennuis, d'accord?(*RESPONSE*)"
   },
   {
     "id": "SYOUJO.BIN:text:0223",
@@ -150,7 +150,7 @@
   {
     "id": "SYOUJO.BIN:text:0231",
     "en": " [FFEC]I don't think I can resist any more...{SAUT}I want you to make me your pussycat!(*RESPONSE*)",
-    "fr": " [FFEC]Je crois que je peux plus résister...{SAUT}Fais de moi ta petite chatte!(*RESPONSE*)",
+    "fr": " [FFEC]Je crois que je peux plus résister...{SAUT}Fais de moi ton chaton!(*RESPONSE*)",
     "_occurrences": 2
   },
   {
@@ -228,7 +228,7 @@
   {
     "id": "SYOUJO.BIN:text:0244",
     "en": "  You're terrible! If you don't have money,{SAUT}you might as well be dead!(*RESPONSE*)",
-    "fr": "  T'es nul! Sans argent, autant être{SAUT}mort!(*RESPONSE*)",
+    "fr": "  T'es nul! Sans argent,{SAUT}autant être mort!(*RESPONSE*)",
     "_occurrences": 2
   },
   {
@@ -286,7 +286,7 @@
   {
     "id": "SYOUJO.BIN:text:0254",
     "en": "  I want a [FFF4], darling!(*OPTION*)",
-    "fr": "  Je veux une[FFF4], mon chou!(*OPTION*)",
+    "fr": "  Je veux ça, mon chou: [FFF4]!(*OPTION*)",
     "_occurrences": 2
   },
   {
@@ -388,7 +388,7 @@
   {
     "id": "SYOUJO.BIN:text:0272",
     "en": " Oh, is that so!? Then why don't we test{SAUT}it out?(*RESPONSE*)",
-    "fr": " Ah bon!? Alors on{SAUT}essaie?(*RESPONSE*)",
+    "fr": " Ah bon!?{SAUT}Alors on essaie?(*RESPONSE*)",
     "_occurrences": 5
   },
   {
@@ -424,7 +424,7 @@
   {
     "id": "SYOUJO.BIN:text:0278",
     "en": "   You're such an idiot! You'll fall{SAUT}for anything!(*RESPONSE*)",
-    "fr": "   T'es trop bête! Tu gobes{SAUT}tout!(*RESPONSE*)",
+    "fr": "   T'es trop bête!{SAUT}Tu gobes tout!(*RESPONSE*)",
     "_occurrences": 7
   },
   {
@@ -462,7 +462,7 @@
   {
     "id": "SYOUJO.BIN:text:0285",
     "en": "   What's up with that!? You're just a kid{SAUT}yourself!(*RESPONSE*)",
-    "fr": "   C'est quoi ça!? T'es un gamin{SAUT}toi-même!(*RESPONSE*)"
+    "fr": "   C'est quoi ça!?{SAUT}T'es un gamin toi-même!(*RESPONSE*)"
   },
   {
     "id": "SYOUJO.BIN:text:0286",
@@ -539,7 +539,7 @@
   {
     "id": "SYOUJO.BIN:text:0301",
     "en": "   Hmm... You know, you're kind of cute,{SAUT}Maki!(*RESPONSE*)",
-    "fr": "   Hmm... Tu sais, t'es plutôt mignonne,{SAUT}Maki!(*RESPONSE*)",
+    "fr": "   Hmm... Tu sais,{SAUT}t'es plutôt mignonne, Maki!(*RESPONSE*)",
     "_occurrences": 2
   },
   {

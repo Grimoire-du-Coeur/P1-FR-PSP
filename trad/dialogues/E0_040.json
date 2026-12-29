@@ -18,7 +18,7 @@
     "locuteur": "Maki",
     "en": "Don't you know what you did!?{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "Tu sais pas ce que tu as fait!?{ATTENTE}"
+    "fr": "Tu ne sais pas ce que tu as fait!?{ATTENTE}"
   },
   {
     "id": "E0.BIN:149:0003",
@@ -32,7 +32,7 @@
     "locuteur": "Maki",
     "en": "This is me...? No... I made everyone{SAUT}suffer...?{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "C'est moi...? Non... j'ai fait{SAUT}souffrir tout le monde...?{ATTENTE}"
+    "fr": "C'est moi? Non... j'ai fait{SAUT}souffrir tout le monde?{ATTENTE}"
   },
   {
     "id": "E0.BIN:149:0005",
@@ -165,7 +165,7 @@
     "locuteur": "Maki",
     "en": "I was jealous of everyone...{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "J'étais jalouse d'eux tous...{ATTENTE}"
+    "fr": "J'étais jalouse de tout le monde...{ATTENTE}"
   },
   {
     "id": "E0.BIN:149:0025",
@@ -362,7 +362,7 @@
     "locuteur": "Maki",
     "en": "I... I can't be with you all anymore...{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "Je... Je peux plus rester avec vous...{ATTENTE}"
+    "fr": "Je... Je ne peux plus rester avec vous...{ATTENTE}"
   },
   {
     "id": "E0.BIN:149:0054",
@@ -376,7 +376,7 @@
     "locuteur": "Mark",
     "en": "You... you idiot! Why, dammit!?{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "Toi... idiote! Pourquoi, zut!?{ATTENTE}"
+    "fr": "T'es idiote! Pourquoi, bon sang!?{ATTENTE}"
   },
   {
     "id": "E0.BIN:149:0057",
@@ -425,7 +425,7 @@
     "locuteur": "Mark",
     "en": "Y-You asshole... How can you talk that{SAUT}way about a friend!?{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "E-Espèce de salaud... Comment tu peux{SAUT}parler comme ça d'une amie!?{ATTENTE}"
+    "fr": "E-Espèce de salaud... Comment tu peux{SAUT}dire ça d'une amie!?{ATTENTE}"
   },
   {
     "id": "E0.BIN:149:0064",

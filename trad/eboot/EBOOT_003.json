@@ -258,7 +258,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2C0B92",
     "en": "[0000]Fight Hariti{SAUT}",
-    "fr": "Battre Hariti{SAUT}",
+    "fr": "[0000]Battre Hariti{SAUT}",
     "max": 12
   },
   {
@@ -270,7 +270,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2C0BD4",
     "en": "Heal us, please.{SAUT}",
-    "fr": "Soigne-nous.{SAUT}",
+    "fr": "Soignez-nous.{SAUT}",
     "max": 16
   },
   {
@@ -300,7 +300,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2C0C9E",
     "en": "To find my reason.{SAUT}",
-    "fr": "Trouver ma raison.{SAUT}",
+    "fr": "Pour le découvrir.{SAUT}",
     "max": 18
   },
   {
@@ -324,7 +324,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2C0D20",
     "en": "That's how it went.{SAUT}",
-    "fr": "Voilà, c'est ça.{SAUT}",
+    "fr": "Ça s'est fait ainsi.{SAUT}",
     "max": 19
   },
   {

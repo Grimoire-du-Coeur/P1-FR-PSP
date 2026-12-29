@@ -58,12 +58,12 @@
   {
     "id": "POLUTAR.BIN:text:0011",
     "en": "You need me? Really? Yaaaaaay!{SAUT}I'm so happy!(*RESPONSE*)",
-    "fr": "T'as besoin de moi? Vrai? Youpiii!{SAUT}Je suis trop content!(*RESPONSE*)"
+    "fr": "T'as besoin de moi? Vrai? Youpiii!{SAUT}Trop content!(*RESPONSE*)"
   },
   {
     "id": "POLUTAR.BIN:text:0012",
     "en": "   Uuuurrrgh! I won't fall for your{SAUT}sweet talk, lady!(*RESPONSE*)",
-    "fr": "Rrraaah! Je me laisserai pas avoir par{SAUT}tes belles paroles, madame!(*RESPONSE*)"
+    "fr": "Rrraaah! Je tomberai pas dans{SAUT}ton piège, madame!(*RESPONSE*)"
   },
   {
     "id": "POLUTAR.BIN:text:0013",
@@ -83,7 +83,7 @@
   {
     "id": "POLUTAR.BIN:text:0016",
     "en": "{PAGE}How do you come up with your jokes?[FFFD][06FF][F500]   There's no way that's true! You must be{SAUT}dumb! Stupidhead!(*RESPONSE*)",
-    "fr": "{PAGE}Comment tu trouves tes blagues?[FFFD][06FF][F500]Ça peut pas être vrai! T'es forcément{SAUT}idiot! Gros bêta!(*RESPONSE*)"
+    "fr": "{PAGE}Comment tu trouves tes blagues?[FFFD][06FF][F500]Ça peut pas être vrai!{SAUT}T'es forcément bête! Gros bêta!(*RESPONSE*)"
   },
   {
     "id": "POLUTAR.BIN:text:0017",
@@ -98,12 +98,12 @@
   {
     "id": "POLUTAR.BIN:text:0019",
     "en": "  Uuuurrrrgh! You're even noisier than me!(*RESPONSE*)",
-    "fr": "Rrraaah! T'es plus bruyant que moi!(*RESPONSE*)"
+    "fr": "Rrraaah! Tu fais plus de bruit que moi!(*RESPONSE*)"
   },
   {
     "id": "POLUTAR.BIN:text:0020",
     "en": "   Ooohehehe! I'm scary! Rarrr!{SAUT}Oooheeheeheeee!(*RESPONSE*)",
-    "fr": "Ooohéhéhé! Je fais peur! Bouh!{SAUT}Ooohihihiii!(*RESPONSE*)"
+    "fr": "Ooohéhéhé! Je fais peur!{SAUT}Bouh! Ooohihihiii!(*RESPONSE*)"
   },
   {
     "id": "POLUTAR.BIN:text:0021",
@@ -168,7 +168,7 @@
   {
     "id": "POLUTAR.BIN:text:0033",
     "en": " Uuuurrrgh! What was that for, you brown-{SAUT}haired meanie!?(*RESPONSE*)",
-    "fr": "Rrraaah! Pourquoi tu fais ça, espèce{SAUT}de méchant aux cheveux bruns!?(*RESPONSE*)"
+    "fr": "Rrraaah! Pourquoi tu fais ça,{SAUT}méchant aux cheveux bruns!?(*RESPONSE*)"
   },
   {
     "id": "POLUTAR.BIN:text:0034",
@@ -203,7 +203,7 @@
   {
     "id": "POLUTAR.BIN:text:0040",
     "en": "  Don't make fun of me you rich jerk!{SAUT}You're the one people should be making{SAUT}fun of!(*RESPONSE*)",
-    "fr": "Te moque pas de moi, espèce de richard!{SAUT}C'est de toi qu'on devrait se{SAUT}moquer!(*RESPONSE*)"
+    "fr": "Te moque pas de moi,{SAUT}espèce de richard!{SAUT}C'est de toi qu'on devrait se moquer!(*RESPONSE*)"
   },
   {
     "id": "POLUTAR.BIN:text:0041",
@@ -308,7 +308,7 @@
   {
     "id": "POLUTAR.BIN:text:0061",
     "en": "  Ooohehehe! I guess I'm still useful!{SAUT}Ooohehehehehehe!(*RESPONSE*)",
-    "fr": "Ooohéhéhé! Je suis encore utile, alors!{SAUT}Ooohéhéhéhéhéhé!(*RESPONSE*)"
+    "fr": "Ooohéhéhé! Je suis encore utile,{SAUT}alors! Ooohéhéhéhéhéhé!(*RESPONSE*)"
   },
   {
     "id": "POLUTAR.BIN:text:0062",
@@ -413,7 +413,7 @@
   {
     "id": "POLUTAR.BIN:text:0082",
     "en": "   Ooohehehehe! I mean, I'm not even out{SAUT}of preschool yet!(*RESPONSE*)",
-    "fr": "Ooohéhéhéhé! Normal, je suis même pas{SAUT}encore sorti de la maternelle!(*RESPONSE*)"
+    "fr": "Ooohéhéhéhé! Normal, je suis{SAUT}encore à la maternelle!(*RESPONSE*)"
   },
   {
     "id": "POLUTAR.BIN:text:0083",
@@ -493,7 +493,7 @@
   {
     "id": "POLUTAR.BIN:text:0098",
     "en": " Hyuk hyuk! Human stories are so{SAUT}interesting...{ATTENTE}",
-    "fr": "Hyuk hyuk! Les histoires d'humains{SAUT}sont trop intéressantes...{ATTENTE}"
+    "fr": "Hyuk hyuk! C'est trop bien,{SAUT}les histoires d'humains...{ATTENTE}"
   },
   {
     "id": "POLUTAR.BIN:text:0099",

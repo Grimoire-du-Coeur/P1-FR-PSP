@@ -57,7 +57,7 @@
   {
     "id": "SINSI.BIN:text:0011",
     "en": " Is your strategy to destroy my ears...?{SAUT}Ugh... How cowardly...[FFFD][0AFF][F500]   Hmmm... Hmmmmmm... Yes, I like it!{SAUT}Keep it up!(*RESPONSE*)",
-    "fr": " Votre plan est-il de me crever les{SAUT}oreilles...? Ugh... Quelle lâcheté...[FFFD][0AFF][F500]Hmmm... Hmmmmmm... Oui, cela me plaît!{SAUT}Continuez!(*RESPONSE*)"
+    "fr": " Votre plan est-il de me crever les{SAUT}oreilles...? Ugh... Quelle lâcheté...[FFFD][0AFF][F500]Hmmm... Hmmmmmm... Oui,{SAUT}cela me plaît! Continuez!(*RESPONSE*)"
   },
   {
     "id": "SINSI.BIN:text:0012",
@@ -349,7 +349,7 @@
   {
     "id": "SINSI.BIN:text:0070",
     "en": "{PAGE}You've piqued my curiosity. Tell me why{SAUT}this is.[FFFD][3FFF][F500] Hm, quite beautiful. Surely, your voice{SAUT}matches your face.(*RESPONSE*)",
-    "fr": "{PAGE}Vous éveillez ma curiosité. Dites-moi{SAUT}pourquoi.[FFFD][3FFF][F500]Hm, fort belle. Votre voix s'accorde{SAUT}sûrement à votre visage.(*RESPONSE*)"
+    "fr": "{PAGE}Vous éveillez ma curiosité.{SAUT}Dites-moi pourquoi.[FFFD][3FFF][F500]Hm, fort belle. Votre voix s'accorde{SAUT}sûrement à votre visage.(*RESPONSE*)"
   },
   {
     "id": "SINSI.BIN:text:0071",
@@ -359,7 +359,7 @@
   {
     "id": "SINSI.BIN:text:0072",
     "en": "  You thought to gain my interest with{SAUT}such an amateur voice!? How absurd!{SAUT}I recommend voice lessons![FFFD][41FF][F500]  Hmmm... Hmmmmmm... Yes, I like it!{SAUT}Keep it up!(*RESPONSE*)",
-    "fr": "  Vous croyiez m'intéresser avec une{SAUT}voix d'amateur!? Quelle absurdité!{SAUT}Prenez donc des cours de chant.[FFFD][41FF][F500]Hmmm... Hmmmmmm... Oui, cela me plaît!{SAUT}Continuez!(*RESPONSE*)"
+    "fr": "  Vous croyiez m'intéresser avec une{SAUT}voix d'amateur!? Quelle absurdité!{SAUT}Prenez donc des cours de chant.[FFFD][41FF][F500]Hmmm... Hmmmmmm... Oui,{SAUT}cela me plaît! Continuez!(*RESPONSE*)"
   },
   {
     "id": "SINSI.BIN:text:0073",
@@ -409,7 +409,7 @@
   {
     "id": "SINSI.BIN:text:0083",
     "en": " You are surprisingly rude! Were you{SAUT}raised correctly?[FFFD][4AFF][F500]Ahh... Ahh... I can't stand it any{SAUT}longer!(*RESPONSE*)",
-    "fr": " Quelle impolitesse! Avez-vous{SAUT}reçu quelque éducation?[FFFD][4AFF][F500]Ahh... Ahh... Je n'en puis{SAUT}plus!(*RESPONSE*)"
+    "fr": " Quelle impolitesse! Avez-vous{SAUT}reçu quelque éducation?[FFFD][4AFF][F500]Ahh... Ahh...{SAUT}Je n'en puis plus!(*RESPONSE*)"
   },
   {
     "id": "SINSI.BIN:text:0084",

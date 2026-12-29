@@ -330,7 +330,7 @@
   {
     "id": "TENSI.BIN:text:0264",
     "en": "   You carry a [FFF4], do you not?{SAUT}You should give it to me.(*OPTION*)",
-    "fr": "   Vous portez un(e) [FFF4], non?{SAUT}Vous devriez me le donner.(*OPTION*)",
+    "fr": "   Vous portez ceci, non? [FFF4].{SAUT}Vous devriez me le donner.(*OPTION*)",
     "_occurrences": 2
   },
   {

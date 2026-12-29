@@ -75,14 +75,14 @@
     "locuteur": "Yukino",
     "en": "Huh? But you are Saeko!{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Hein? Mais tu es Saeko!{ATTENTE}"
+    "fr": "Hein? Mais vous êtes Mme Saeko!{ATTENTE}"
   },
   {
     "id": "E1.BIN:001:0011",
     "locuteur": "Yukino",
     "en": "Are you okay!? Did you trip and hit{SAUT}your head or something?{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Ça va!? Tu es tombée et tu{SAUT}t'es cogné la tête?{ATTENTE}"
+    "fr": "Ça va!? Vous êtes tombée?{SAUT}Vous vous êtes cogné la tête?{ATTENTE}"
   },
   {
     "id": "E1.BIN:001:0012",
@@ -124,7 +124,7 @@
     "locuteur": "Yukino",
     "en": "Stop with the jokes, 'cause they{SAUT}aren't funny!{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Arrête tes blagues, elles ne sont{SAUT}pas drôles!{ATTENTE}"
+    "fr": "Arrêtez vos blagues, elles ne sont pas{SAUT}drôles!{ATTENTE}"
   },
   {
     "id": "E1.BIN:001:0018",
@@ -166,14 +166,14 @@
     "locuteur": "Ayase",
     "en": "What are you saying!?{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Tu dis quoi là!?{ATTENTE}"
+    "fr": "Vous dites quoi, là!?{ATTENTE}"
   },
   {
     "id": "E1.BIN:001:0024",
     "locuteur": "Ayase",
     "en": "You're our teacher! This is just...{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Tu es notre prof! C'est juste...{ATTENTE}"
+    "fr": "Vous êtes notre prof! C'est juste...{ATTENTE}"
   },
   {
     "id": "E1.BIN:001:0025",
@@ -334,7 +334,7 @@
     "locuteur": "Snow Queen",
     "en": "So will the school.{ATTENTE}",
     "locuteur_fr": "Reine des Neiges",
-    "fr": "Et l'école aussi.{ATTENTE}"
+    "fr": "Et le lycée aussi.{ATTENTE}"
   },
   {
     "id": "E1.BIN:001:0048",
@@ -432,21 +432,21 @@
     "locuteur": "Snow Queen's voice",
     "en": "This school is now a castle of ice. There{SAUT}are three towers, each with a guardian.{ATTENTE}",
     "locuteur_fr": "Voix de la Reine",
-    "fr": "Cette école est un château de glace. Il{SAUT}y a trois tours, chacune avec un gardien.{ATTENTE}"
+    "fr": "Ce lycée est un château de glace. Il y a{SAUT}trois tours, chacune avec un gardien.{ATTENTE}"
   },
   {
     "id": "E1.BIN:001:0062",
     "locuteur": "Snow Queen's voice",
     "en": "If you can defeat them before the clocks{SAUT}in each tower strikes twelve...{ATTENTE}",
     "locuteur_fr": "Voix de la Reine",
-    "fr": "Si vous les battez avant que l'horloge{SAUT}de chaque tour ne sonne midi...{ATTENTE}"
+    "fr": "Si vous les battez avant les douze{SAUT}coups de l'horloge de chaque tour...{ATTENTE}"
   },
   {
     "id": "E1.BIN:001:0063",
     "locuteur": "Snow Queen's voice",
     "en": "I'll turn Saeko and the school back{SAUT}to normal.{ATTENTE}",
     "locuteur_fr": "Voix de la Reine",
-    "fr": "Je rendrai Saeko et l'école à leur{SAUT}état normal.{ATTENTE}"
+    "fr": "Je rendrai Saeko et le lycée à{SAUT}leur état normal.{ATTENTE}"
   },
   {
     "id": "E1.BIN:001:0064",

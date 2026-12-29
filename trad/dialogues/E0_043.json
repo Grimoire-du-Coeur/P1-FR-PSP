@@ -144,7 +144,7 @@
     "locuteur": "Nanjo",
     "en": "The school...! She must be beyond that{SAUT}door we found in the library.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "L'école...! Elle doit être derrière la{SAUT}porte trouvée à la bibliothèque.{ATTENTE}"
+    "fr": "Le lycée...! Il doit être derrière la{SAUT}porte trouvée à la bibliothèque.{ATTENTE}"
   },
   {
     "id": "E0.BIN:161:0021",
@@ -481,7 +481,7 @@
     "locuteur": "Mark",
     "en": "Heh... She's been cute ever since she{SAUT}was a little girl, huh?{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "Hé... Elle est mignonne depuis qu'elle{SAUT}est toute petite, hein?{ATTENTE}"
+    "fr": "Heh... Elle est mignonne depuis qu'elle{SAUT}est toute petite, hein?{ATTENTE}"
   },
   {
     "id": "E0.BIN:161:0070",

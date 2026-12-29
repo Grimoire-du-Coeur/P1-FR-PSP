@@ -25,7 +25,7 @@
     "locuteur": "Nanjo",
     "en": "Now then, let's head to the school{SAUT}and meet this Pandora.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Bon, allons à l'école{SAUT}rencontrer cette Pandore.{ATTENTE}"
+    "fr": "Bon, allons au lycée{SAUT}rencontrer cette Pandore.{ATTENTE}"
   },
   {
     "id": "E0.BIN:202:0004",
@@ -39,7 +39,7 @@
     "locuteur": "Mark",
     "en": "Yo (*APELLIDO_HEROE*), you didn't try anything{SAUT}funny, did you?{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "Hé (*APELLIDO_HEROE*), tu as pas tenté un{SAUT}truc louche, hein?{ATTENTE}"
+    "fr": "Hé (*APELLIDO_HEROE*), t'as pas tenté un{SAUT}truc louche, hein?{ATTENTE}"
   },
   {
     "id": "E0.BIN:202:0006",

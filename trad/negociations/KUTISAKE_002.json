@@ -23,7 +23,7 @@
   {
     "id": "KUTISAKE.BIN:text:0104",
     "en": "   Huh... You have a good head on your{SAUT}shoulders. I'm impressed.(*RESPONSE*)",
-    "fr": "Hein... Tu as la tête bien faite.{SAUT}Je suis impressionnée.(*RESPONSE*)"
+    "fr": "Tiens... Tu as la tête bien faite.{SAUT}Je suis impressionnée.(*RESPONSE*)"
   },
   {
     "id": "KUTISAKE.BIN:text:0105",
@@ -89,7 +89,7 @@
   {
     "id": "KUTISAKE.BIN:text:0119",
     "en": "Quiet, you! What are you trying to say!?{SAUT}You've got a mouth, don't you? Then speak{SAUT}properly!(*RESPONSE*)",
-    "fr": "Silence! Tu essaies de dire quoi!?{SAUT}Tu as une bouche, non? Alors parle{SAUT}correctement!(*RESPONSE*)"
+    "fr": "Silence! Tu essaies de dire quoi!?{SAUT}Tu as une bouche, non?{SAUT}Alors parle correctement!(*RESPONSE*)"
   },
   {
     "id": "KUTISAKE.BIN:text:0120",
@@ -184,7 +184,7 @@
   {
     "id": "KUTISAKE.BIN:text:0138",
     "en": "  You want me? Teehee... What should{SAUT}I do...?(*RESPONSE*)",
-    "fr": "Tu me veux? Hihi... Que dois-je{SAUT}faire...?(*RESPONSE*)"
+    "fr": "Tu me veux? Hihi...{SAUT}Que dois-je faire...?(*RESPONSE*)"
   },
   {
     "id": "KUTISAKE.BIN:text:0139",
@@ -294,7 +294,7 @@
   {
     "id": "KUTISAKE.BIN:text:0160",
     "en": "   Sure, do whatever you want! I bet you{SAUT}have no idea how scary I am!{ATTENTE}",
-    "fr": "Bien sûr, fais ce que tu veux! Tu n'as{SAUT}aucune idée de ce que je fais peur!{ATTENTE}"
+    "fr": "Bien sûr, fais ce que tu veux!{SAUT}Tu n'imagines pas à quel point je fais peur!{ATTENTE}"
   },
   {
     "id": "KUTISAKE.BIN:text:0161",
@@ -359,7 +359,7 @@
   {
     "id": "KUTISAKE.BIN:text:0173",
     "en": "That was amazing! I wonder if I should{SAUT}learn something, too...?(*RESPONSE*)",
-    "fr": "C'était formidable! Je devrais{SAUT}apprendre quelque chose aussi...?(*RESPONSE*)"
+    "fr": "C'était formidable! Je devrais{SAUT}apprendre quelque chose, moi aussi...?(*RESPONSE*)"
   },
   {
     "id": "KUTISAKE.BIN:text:0174",

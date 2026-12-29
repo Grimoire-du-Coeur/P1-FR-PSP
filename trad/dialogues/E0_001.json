@@ -435,7 +435,7 @@
     "locuteur": "Agastya Tree",
     "en": "Will you inscribe your story on me?{ATTENTE}",
     "locuteur_fr": "Arbre Agastya",
-    "fr": "M'inscrirez-vous votre récit?{ATTENTE}",
+    "fr": "Graverez-vous votre récit en moi?{ATTENTE}",
     "_occurrences": 572
   },
   {
@@ -678,6 +678,6 @@
     "locuteur": "Nurse Natsumi",
     "en": "They say plants grow better if you talk{SAUT}to them. Give it a try, (*APELLIDO_HEROE*).{ATTENTE}",
     "locuteur_fr": "Natsumi",
-    "fr": "Les plantes pousseraient mieux si on{SAUT}leur parlait. Essayez, (*APELLIDO_HEROE*).{ATTENTE}"
+    "fr": "Les plantes pousseraient mieux si on{SAUT}leur parlait. Essaie, (*APELLIDO_HEROE*).{ATTENTE}"
   }
 ]

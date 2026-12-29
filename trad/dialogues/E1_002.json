@@ -206,7 +206,7 @@
     "locuteur": "Yukino",
     "en": "Ms. Saeko... We'll be back for you.{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Mme Saeko... On revient te chercher.{ATTENTE}"
+    "fr": "Mme Saeko... On revient vous chercher.{ATTENTE}"
   },
   {
     "id": "E1.BIN:004:0000",
@@ -227,7 +227,7 @@
     "locuteur": "Nurse Natsumi",
     "en": "Hmph... Excuse me for being a little{SAUT}bit of a butterfingers.{ATTENTE}",
     "locuteur_fr": "Natsumi",
-    "fr": "Hmph... Excusez-moi d'avoir les{SAUT}doigts un peu gourds.{ATTENTE}"
+    "fr": "Hmph... Excuse-moi d'avoir les{SAUT}doigts un peu gourds.{ATTENTE}"
   },
   {
     "id": "E1.BIN:004:0003",
@@ -241,7 +241,7 @@
     "locuteur": "Nurse Natsumi",
     "en": "Wait, what are you doing? Don't tell me{SAUT}you're going outside...!{ATTENTE}",
     "locuteur_fr": "Natsumi",
-    "fr": "Attends, que fais-tu? Ne me dis pas{SAUT}que tu sors dehors...!{ATTENTE}"
+    "fr": "Attends, que fais-tu? Ne me dis pas{SAUT}que tu comptes sortir...!{ATTENTE}"
   },
   {
     "id": "E1.BIN:004:0005",
@@ -401,7 +401,7 @@
     "locuteur": "Nanjo",
     "en": "If we save Ms. Saeko from this so-called{SAUT}Snow Queen, the school will be restored.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Si on sauve Mme Saeko de cette prétendue{SAUT}Reine des Neiges, le lycée reviendra.{ATTENTE}"
+    "fr": "Si nous sauvons Mme Saeko de cette{SAUT}Reine des Neiges, le lycée reviendra.{ATTENTE}"
   },
   {
     "id": "E1.BIN:004:0029",
@@ -447,7 +447,7 @@
     "locuteur": "Nanjo",
     "en": "We may find a clue there.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "On y trouvera un indice.{ATTENTE}",
+    "fr": "Nous y trouverons un indice.{ATTENTE}",
     "_occurrences": 2
   },
   {
@@ -518,7 +518,7 @@
     "locuteur": "Elly",
     "en": "That writing is Greek for \"(*TEXTBOX_PARAM,0700*)Nemesis Tower(*TEXTBOX_PARAM,0000*).\"{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Cet écrit est du grec: \"(*TEXTBOX_PARAM,0700*)Tour Némésis(*TEXTBOX_PARAM,0000*)\".{ATTENTE}"
+    "fr": "Il est écrit en grec: \"(*TEXTBOX_PARAM,0700*)Tour Némésis(*TEXTBOX_PARAM,0000*)\".{ATTENTE}"
   },
   {
     "id": "E1.BIN:005:0010",
@@ -553,7 +553,7 @@
     "locuteur": "Nanjo",
     "en": "That's not a bad idea. We're frankly{SAUT}lacking in information on demons.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Pas une mauvaise idée. On manque{SAUT}franchement d'infos sur les démons.{ATTENTE}"
+    "fr": "Bonne idée. Nous manquons franchement{SAUT}d'informations sur les démons.{ATTENTE}"
   },
   {
     "id": "E1.BIN:005:0015",

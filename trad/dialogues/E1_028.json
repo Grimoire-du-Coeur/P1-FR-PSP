@@ -488,14 +488,14 @@
     "locuteur": "Brown",
     "en": "Heheh, right on!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Heheh, ouais!{ATTENTE}"
+    "fr": "Héhé, ouais!{ATTENTE}"
   },
   {
     "id": "E1.BIN:160:0079",
     "locuteur": "Brown",
     "en": "Heheh... this is great!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Heheh... c'est génial!{ATTENTE}"
+    "fr": "Héhé... c'est génial!{ATTENTE}"
   },
   {
     "id": "E1.BIN:160:0080",
@@ -509,14 +509,14 @@
     "locuteur": "Brown",
     "en": "So this one's mine.{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Donc lui est à moi.{ATTENTE}"
+    "fr": "Donc celui-là est à moi.{ATTENTE}"
   },
   {
     "id": "E1.BIN:160:0082",
     "locuteur": "Brown",
     "en": "C'mon... you won't reconsider?{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Allez... tu changes pas?{ATTENTE}"
+    "fr": "Allez... tu changes pas d'avis?{ATTENTE}"
   },
   {
     "id": "E1.BIN:160:0083",

@@ -257,7 +257,7 @@
   {
     "id": "QSIRUBA.BIN:text:0050",
     "en": "   ＊ring＊ ＊ring＊ Dance! Dance!{SAUT}D-D-D-Daance!(*RESPONSE*)",
-    "fr": "   ＊dring＊ ＊dring＊ Danse! Danse!{SAUT}D-D-D-Dansee!(*RESPONSE*)"
+    "fr": "   ＊dring＊ ＊dring＊ Danse!{SAUT}Danse! D-D-D-Dansee!(*RESPONSE*)"
   },
   {
     "id": "QSIRUBA.BIN:text:0051",
@@ -419,7 +419,7 @@
   {
     "id": "QSIRUBA.BIN:text:0087",
     "en": "   ＊crackle＊ You-you annoy me... Butyou're{SAUT}scaaaarrrryyyy...(*RESPONSE*)",
-    "fr": "   ＊grésille＊ T-tu m'énerves... Maistufais{SAUT}peuuuuuur...(*RESPONSE*)"
+    "fr": "   ＊grésille＊ T-tu m'énerves...{SAUT}Maistufais peuuuuuur...(*RESPONSE*)"
   },
   {
     "id": "QSIRUBA.BIN:text:0088",

@@ -39,7 +39,7 @@
     "locuteur": "Nanjo",
     "en": "Now we've lost a valuable source of{SAUT}information.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "On a perdu une précieuse source{SAUT}d'information.{ATTENTE}"
+    "fr": "Nous avons perdu une précieuse{SAUT}source d'information.{ATTENTE}"
   },
   {
     "id": "E0.BIN:119:0006",
@@ -116,7 +116,7 @@
     "locuteur": "Mark",
     "en": "Okay. How'd it go...? Erusaer Tsymmom.{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "Bon. Comment...? Erusaer Tsymmom.{ATTENTE}"
+    "fr": "Bon. C'était quoi...? Namam ed Rosert.{ATTENTE}"
   },
   {
     "id": "E0.BIN:119:0017",
@@ -254,7 +254,7 @@
     "locuteur": "Nanjo",
     "en": "We had no choice but to dance according{SAUT}to his tune.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "On a dû danser sur son air{SAUT}sans avoir le choix.{ATTENTE}"
+    "fr": "Nous avons dû danser sur son air,{SAUT}faute de choix.{ATTENTE}"
   },
   {
     "id": "E0.BIN:128:0015",
@@ -371,7 +371,7 @@
     "locuteur": "Nanjo",
     "en": "We were his patsies.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "On était ses jouets.{ATTENTE}"
+    "fr": "Nous étions ses jouets.{ATTENTE}"
   },
   {
     "id": "E0.BIN:128:0032",

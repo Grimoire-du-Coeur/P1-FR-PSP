@@ -52,7 +52,7 @@
   {
     "id": "WORM.BIN:text:0413",
     "en": " IT TRUE YOU HAVE NO REASON?{SAUT}YOU TONE OF VOICE STRANGE...(*RESPONSE*)",
-    "fr": " VRAI TOI AVOIR PAS RAISON?{SAUT}TON TON DE VOIX ÉTRANGE...(*RESPONSE*)"
+    "fr": " VRAI? TOI PAS DE RAISON?{SAUT}TA VOIX ÉTRANGE...(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0414",
@@ -87,17 +87,17 @@
   {
     "id": "WORM.BIN:text:0420",
     "en": "  TEMPURA FOR ME! WE MIGHT GET ALONG!(*RESPONSE*)",
-    "fr": "  TEMPURA POUR MOI! NOUS BIEN ALLER!(*RESPONSE*)"
+    "fr": "  TEMPURA POUR MOI! NOUS PAREILS!(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0421",
     "en": "FRIED SHRIMP FOR ME! WE MIGHT{SAUT}GET ALONG!(*RESPONSE*)",
-    "fr": "CREVETTE FRITE POUR MOI! NOUS{SAUT}BIEN ALLER!(*RESPONSE*)"
+    "fr": "CREVETTE FRITE POUR MOI!{SAUT}NOUS PAREILS!(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0422",
     "en": "   RAMEN FOR ME! WE MIGHT GET ALONG!(*RESPONSE*)",
-    "fr": "   RAMEN POUR MOI! NOUS BIEN ALLER!(*RESPONSE*)"
+    "fr": "   RAMEN POUR MOI! NOUS PAREILS!(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0424",
@@ -132,7 +132,7 @@
   {
     "id": "WORM.BIN:text:0430",
     "en": "YOU KEEP MAKE FUN OF ME!{SAUT}ME REALLY MAD!(*RESPONSE*)",
-    "fr": "TOI TOUJOURS MOQUER MOI!{SAUT}MOI VRAI FOU!(*RESPONSE*)"
+    "fr": "TOI TOUJOURS MOQUER MOI!{SAUT}MOI VRAI FÂCHÉ!(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0431",
@@ -162,7 +162,7 @@
   {
     "id": "WORM.BIN:text:0437",
     "en": " YOU NOT CRY... IT BE HARD IF YOU{SAUT}DESPAIR...{ATTENTE}",
-    "fr": " TOI PAS PLEURER... DUR SI TOI{SAUT}DÉSESPÉRER...{ATTENTE}"
+    "fr": " TOI PAS PLEURER...{SAUT}DUR SI TOI DÉSESPÉRER...{ATTENTE}"
   },
   {
     "id": "WORM.BIN:text:0438",
@@ -187,12 +187,12 @@
   {
     "id": "WORM.BIN:text:0442",
     "en": "THAT EATING TOO MUCH! THINK ABOUT{SAUT}CALORIES!(*RESPONSE*)",
-    "fr": "ÇA MANGER TROP! PENSE AUX{SAUT}CALORIES!(*RESPONSE*)"
+    "fr": "ÇA MANGER TROP!{SAUT}PENSE AUX CALORIES!(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0443",
     "en": "THAT NO GOOD. NOT EATING NOT GOOD!{SAUT}THIN HUMANS GAMEY...(*RESPONSE*)",
-    "fr": "PAS BON. PAS MANGER PAS BON!{SAUT}HUMAINS MAIGRES FORTS...(*RESPONSE*)"
+    "fr": "PAS BON. PAS MANGER PAS BON!{SAUT}HUMAINS MAIGRES PAS BONS...(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0444",
@@ -262,7 +262,7 @@
   {
     "id": "WORM.BIN:text:0457",
     "en": "   YOU PERVERSE! NO LIKE NAUGHTY{SAUT}HUMANS!(*RESPONSE*)",
-    "fr": "   TOI PERVERS! PAS AIMER HUMAINS{SAUT}VICIEUX!(*RESPONSE*)"
+    "fr": "   TOI PERVERS!{SAUT}PAS AIMER HUMAINS VICIEUX!(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0458",
@@ -313,7 +313,7 @@
   {
     "id": "WORM.BIN:text:0467",
     "en": "TOO BAD... THEN ME SING ON OWN...{SAUT}AWOOOOH!{ATTENTE}",
-    "fr": "DOMMAGE... ALORS MOI CHANTER SEUL...{SAUT}AWOOOOH!{ATTENTE}"
+    "fr": "DOMMAGE...{SAUT}ALORS MOI CHANTER SEUL... AWOOOOH!{ATTENTE}"
   },
   {
     "id": "WORM.BIN:text:0469",
@@ -383,7 +383,7 @@
   {
     "id": "WORM.BIN:text:0482",
     "en": "   TOO LATE TO REGRET! ME MAD!(*RESPONSE*)",
-    "fr": "   TROP TARD! MOI FOU!(*RESPONSE*)"
+    "fr": "   TROP TARD! MOI FÂCHÉ!(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0483",
@@ -408,7 +408,7 @@
   {
     "id": "WORM.BIN:text:0487",
     "en": "   IF YOU SAY SO, ME NOT LET IT{SAUT}BOTHER ME.(*RESPONSE*)",
-    "fr": "   SI TOI LE DIS, MOI PAS ME{SAUT}FORMALISER.(*RESPONSE*)"
+    "fr": "   SI TOI LE DIS,{SAUT}MOI PAS ME FORMALISER.(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0488",
@@ -423,7 +423,7 @@
   {
     "id": "WORM.BIN:text:0490",
     "en": "{PAGE}YOU NOT WANT ME GET TOO MAD,{SAUT}GIVE SOMETHING![FFF1](*RESPONSE*)",
-    "fr": "{PAGE}TOI PAS VOULOIR MOI TROP FOU,{SAUT}DONNE TRUC![FFF1](*RESPONSE*)"
+    "fr": "{PAGE}TOI PAS VOULOIR MOI TROP FÂCHÉ,{SAUT}DONNE TRUC![FFF1](*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0491",
@@ -443,7 +443,7 @@
   {
     "id": "WORM.BIN:text:0494",
     "en": "GWAOHHHH! ME NO ORDINARY BIRD!{SAUT}YOU RUDE!(*RESPONSE*)",
-    "fr": "GWAOHHHH! MOI PAS OISEAU BANAL!{SAUT}TOI RUDE!(*RESPONSE*)"
+    "fr": "GWAOHHHH! MOI PAS OISEAU BANAL!{SAUT}TOI MALPOLI!(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0495",

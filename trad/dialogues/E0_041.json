@@ -95,7 +95,7 @@
     "locuteur": "Mark",
     "en": "Dammit! What're we gonna do... Hm?{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "Zut! Que peut-on faire... Hm?{ATTENTE}"
+    "fr": "Merde! On peut faire quoi... Hm?{ATTENTE}"
   },
   {
     "id": "E0.BIN:153:0014",
@@ -221,7 +221,7 @@
     "locuteur": "Mark",
     "en": "Just call on us, please... I'd go{SAUT}anywhere for you...{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "Dis-le-nous, s'il te plaît... J'irais{SAUT}n'importe où pour toi...{ATTENTE}"
+    "fr": "Appelle-nous, je t'en prie... J'irais{SAUT}n'importe où pour toi...{ATTENTE}"
   },
   {
     "id": "E0.BIN:153:0032",
@@ -590,7 +590,7 @@
   {
     "id": "E0.BIN:153:0086",
     "en": "{FERME}  > It's Maki's painting, the \"Gate to{SAUT}Paradise.\" You wonder how she felt when{SAUT}she painted this...{ATTENTE}",
-    "fr": "{FERME}  > C'est le tableau de Maki, \"La{SAUT}Porte du Paradis\". Tu te demandes ce{SAUT}qu'elle ressentait en le peignant...{ATTENTE}"
+    "fr": "{FERME}  > C'est le tableau de Maki, \"La{SAUT}Porte du Paradis\". Vous vous demandez{SAUT}ce qu'elle ressentait en le peignant...{ATTENTE}"
   },
   {
     "id": "E0.BIN:153:0087",

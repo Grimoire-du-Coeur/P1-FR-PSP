@@ -74,7 +74,7 @@
   {
     "id": "SINSI.BIN:text:0484",
     "en": "   What do you have to fear now? Hahaha!{SAUT}Allow me!(*RESPONSE*)",
-    "fr": "   Que craignez-vous donc? Hahaha!{SAUT}Permettez!(*RESPONSE*)"
+    "fr": "   Que craignez-vous donc?{SAUT}Hahaha! Permettez!(*RESPONSE*)"
   },
   {
     "id": "SINSI.BIN:text:0486",
@@ -89,7 +89,7 @@
   {
     "id": "SINSI.BIN:text:0488",
     "en": "   Oh be quiet! I've been known to eat{SAUT}conceited children head first!(*RESPONSE*)",
-    "fr": "   Oh, silence! On me sait manger les{SAUT}enfants vaniteux par la tête!(*RESPONSE*)"
+    "fr": "   Oh, silence! Je mange les enfants{SAUT}vaniteux, tête la première!(*RESPONSE*)"
   },
   {
     "id": "SINSI.BIN:text:0489",
@@ -154,7 +154,7 @@
   {
     "id": "SINSI.BIN:text:0512",
     "en": "  That will not do? Then, this is not{SAUT}good... No no, if that won't do, then...(*RESPONSE*)",
-    "fr": "  Cela ne convient pas? Alors voilà{SAUT}fâcheux... Non non, si cela ne va pas...(*RESPONSE*)",
+    "fr": "  Cela ne convient pas? Alors, c'est{SAUT}fâcheux... Non non, si cela ne va pas...(*RESPONSE*)",
     "_occurrences": 2
   },
   {
@@ -280,7 +280,7 @@
   {
     "id": "SINSI.BIN:text:0568",
     "en": "I have seen the magic of Dr. Faustus,{SAUT}and you are equals!(*RESPONSE*)",
-    "fr": "J'ai vu la magie du Dr. Faustus,{SAUT}et vous valez bien lui!(*RESPONSE*)"
+    "fr": "J'ai vu la magie du Dr. Faustus,{SAUT}et vous l'égalez!(*RESPONSE*)"
   },
   {
     "id": "SINSI.BIN:text:0569",

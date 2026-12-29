@@ -49,7 +49,7 @@
   {
     "id": "SYOUJO.BIN:text:0009",
     "en": "   Your story sounds like a big phony to me!{SAUT}Is it for real?[FFFD][06FF][F500]I'm kinda in a hurry right now...{SAUT}Sorry...(*RESPONSE*)",
-    "fr": "   Ton histoire est tirée par les{SAUT}cheveux! C'est vrai, ça?[FFFD][06FF][F500]Je suis un peu pressée, là...{SAUT}Désolée...(*RESPONSE*)"
+    "fr": "   Ton histoire est tirée par les{SAUT}cheveux! C'est vrai, ça?[FFFD][06FF][F500]Je suis un peu pressée,{SAUT}là... Désolée...(*RESPONSE*)"
   },
   {
     "id": "SYOUJO.BIN:text:0010",
@@ -87,13 +87,13 @@
   {
     "id": "SYOUJO.BIN:text:0018",
     "en": "Helloooo! It's completely obvious that{SAUT}you don't mean it!(*RESPONSE*)",
-    "fr": "Allôôô! Ça se voit comme le nez au{SAUT}milieu que tu le penses pas!(*RESPONSE*)",
+    "fr": "Allôôô! Ça se voit à des{SAUT}kilomètres que tu le penses pas!(*RESPONSE*)",
     "_occurrences": 2
   },
   {
     "id": "SYOUJO.BIN:text:0019",
     "en": "  Don't you have any pride, miss? I hate{SAUT}girls like you more than anything![FFFD][0CFF][F500]Gross! Your real intentions are so{SAUT}obvious!(*RESPONSE*)",
-    "fr": "  T'as aucune fierté, miss?{SAUT}Je déteste les filles comme toi![FFFD][0CFF][F500]Beurk! Tes vraies intentions se{SAUT}voient comme le nez au milieu!(*RESPONSE*)"
+    "fr": "  T'as aucune fierté, miss?{SAUT}Je déteste les filles comme toi![FFFD][0CFF][F500]Beurk! Tes vraies intentions{SAUT}se voient à des kilomètres!(*RESPONSE*)"
   },
   {
     "id": "SYOUJO.BIN:text:0020",
@@ -103,7 +103,7 @@
   {
     "id": "SYOUJO.BIN:text:0021",
     "en": " I always knew I was too perfect! I even{SAUT}scare myself... squee![FFFD][0EFF][F500]   I don't really get what you're sayin{SAUT}miss, but maybe you're right.(*RESPONSE*)",
-    "fr": " J'ai toujours su que j'étais trop{SAUT}parfaite! Je me fais peur...hiii![FFFD][0EFF][F500]Je comprends pas tout, miss,{SAUT}mais t'as peut-être raison.(*RESPONSE*)"
+    "fr": " J'ai toujours su que j'étais trop{SAUT}parfaite! Je me fais peur... hiii![FFFD][0EFF][F500]Je comprends pas tout, miss,{SAUT}mais t'as peut-être raison.(*RESPONSE*)"
   },
   {
     "id": "SYOUJO.BIN:text:0022",
@@ -128,7 +128,7 @@
   {
     "id": "SYOUJO.BIN:text:0027",
     "en": " I thought you were just stupid, miss.{SAUT}Sorry![FFFD][10FF][F500] Helloooo! It's completely obvious that{SAUT}you don't mean it!(*RESPONSE*)",
-    "fr": " Je te croyais juste bête, miss.{SAUT}Désolée![FFFD][10FF][F500]Allôôô! Ça se voit comme le nez au{SAUT}milieu que tu le penses pas!(*RESPONSE*)"
+    "fr": " Je te croyais juste bête, miss.{SAUT}Désolée![FFFD][10FF][F500]Allôôô! Ça se voit à des{SAUT}kilomètres que tu le penses pas!(*RESPONSE*)"
   },
   {
     "id": "SYOUJO.BIN:text:0028",
@@ -139,7 +139,7 @@
   {
     "id": "SYOUJO.BIN:text:0029",
     "en": "I always knew I was too perfect! I even{SAUT}scare myself... squee![FFFD][12FF][F500]   You're so weird! But you have style,{SAUT}so I don't mind!(*RESPONSE*)",
-    "fr": "J'ai toujours su que j'étais trop{SAUT}parfaite! Je me fais peur...hiii![FFFD][12FF][F500]T'es trop bizarre! Mais t'as du style,{SAUT}alors ça va!(*RESPONSE*)"
+    "fr": "J'ai toujours su que j'étais trop{SAUT}parfaite! Je me fais peur... hiii![FFFD][12FF][F500]T'es trop bizarre! Mais t'as du style,{SAUT}alors ça va!(*RESPONSE*)"
   },
   {
     "id": "SYOUJO.BIN:text:0030",
@@ -315,7 +315,7 @@
   {
     "id": "SYOUJO.BIN:text:0064",
     "en": "What is it? Are {SAUT}[FFF0] that rare?[FFFD][31FF][F500]Hmm? You got a problem or something?(*RESPONSE*)",
-    "fr": "Quoi? C'est si{SAUT}[FFF0]rare que ça?[FFFD][31FF][F500]Hmm? T'as un problème ou quoi?(*RESPONSE*)"
+    "fr": "Quoi? C'est si rare, les{SAUT}[FFF0]?[FFFD][31FF][F500]Hmm? T'as un problème ou quoi?(*RESPONSE*)"
   },
   {
     "id": "SYOUJO.BIN:text:0065",
@@ -380,17 +380,17 @@
   {
     "id": "SYOUJO.BIN:text:0076",
     "en": "  This feels so nice...[FFFD][3BFF][F500]I wanna play too, okay? How ish it{SAUT}going, Mommy?(*RESPONSE*)",
-    "fr": "  Ça fait tellement de bien...[FFFD][3BFF][F500]Je veux jouer auffi, d'accord? Ça va,{SAUT}Maman?(*RESPONSE*)"
+    "fr": "  Ça fait tellement de bien...[FFFD][3BFF][F500]Je veux jouer auffi,{SAUT}d'accord? Ça va, Maman?(*RESPONSE*)"
   },
   {
     "id": "SYOUJO.BIN:text:0077",
     "en": "   I'm not that young, you know...{SAUT}Ahahaha...[FFFD][3CFF][F500]   You're the worst! I'm gonna finish{SAUT}you off...!(*RESPONSE*)",
-    "fr": "   Je suis pas si jeune, tu sais...{SAUT}Ahahaha...[FFFD][3CFF][F500]T'es le pire! Je vais{SAUT}t'achever...!(*RESPONSE*)"
+    "fr": "   Je suis pas si jeune,{SAUT}tu sais... Ahahaha...[FFFD][3CFF][F500]T'es le pire!{SAUT}Je vais t'achever...!(*RESPONSE*)"
   },
   {
     "id": "SYOUJO.BIN:text:0078",
     "en": " What a rude human! You don't have any{SAUT}manners at all![FFFD][3DFF][F500]For some reason, I'm feeling all{SAUT}nostalgic...(*RESPONSE*)",
-    "fr": " Quel humain grossier! T'as aucune{SAUT}éducation![FFFD][3DFF][F500]Je sais pas pourquoi, ça me rend{SAUT}toute nostalgique...(*RESPONSE*)"
+    "fr": " Quel humain grossier!{SAUT}T'as aucune éducation![FFFD][3DFF][F500]Je sais pas pourquoi, ça me rend{SAUT}toute nostalgique...(*RESPONSE*)"
   },
   {
     "id": "SYOUJO.BIN:text:0079",
@@ -416,12 +416,12 @@
   {
     "id": "SYOUJO.BIN:text:0084",
     "en": "Hey, you better brush up on your{SAUT}negotiation skills. You want to live{SAUT}a long life, don't you!?[FFFD][41FF][F500]   You're the worst! I'm gonna finish{SAUT}you off...!(*RESPONSE*)",
-    "fr": "Tu devrais bosser tes techniques de{SAUT}négociation... Tu veux vivre longtemps{SAUT}, pas vrai!?[FFFD][41FF][F500]T'es le pire! Je vais{SAUT}t'achever...!(*RESPONSE*)"
+    "fr": "Tu devrais bosser tes{SAUT}techniques de négociation...{SAUT}Tu veux vivre longtemps, pas vrai!?[FFFD][41FF][F500]T'es le pire!{SAUT}Je vais t'achever...!(*RESPONSE*)"
   },
   {
     "id": "SYOUJO.BIN:text:0085",
     "en": " What a rude human! You don't have any{SAUT}manners at all![FFFD][42FF][F500]...Look who's talking, miss look-at-{SAUT}my-bling-bling-that-brings-all-the{SAUT}boys-to-the-yard...(*RESPONSE*)",
-    "fr": " Quel humain grossier! T'as aucune{SAUT}éducation![FFFD][42FF][F500]...Regardez qui parle, mademoiselle{SAUT}regardez-mes-bijoux-qui-font-tourner{SAUT}la-tête-à-tous-les-garçons...(*RESPONSE*)"
+    "fr": " Quel humain grossier!{SAUT}T'as aucune éducation![FFFD][42FF][F500]...Regardez qui parle, mademoiselle{SAUT}regardez-mes-bijoux-qui-font-tourner{SAUT}la-tête-à-tous-les-garçons...(*RESPONSE*)"
   },
   {
     "id": "SYOUJO.BIN:text:0086",
@@ -463,7 +463,7 @@
   {
     "id": "SYOUJO.BIN:text:0093",
     "en": "   You seem strong, miss! So, what are{SAUT}your plans for me?[FFFD][4AFF][F500]   See if I play with you anymore!(*RESPONSE*)",
-    "fr": "   Tu sembles être forte, miss!{SAUT}Alors, quels sont tes projets pour moi?[FFFD][4AFF][F500]Je joue plus avec toi, tiens!(*RESPONSE*)"
+    "fr": "   T'as l'air forte, miss! Alors,{SAUT}tu comptes faire quoi de moi?[FFFD][4AFF][F500]Je joue plus avec toi, tiens!(*RESPONSE*)"
   },
   {
     "id": "SYOUJO.BIN:text:0094",
@@ -473,7 +473,7 @@
   {
     "id": "SYOUJO.BIN:text:0095",
     "en": " I'm scared...[FFFD][4CFF][F500]You're the worst! I'm gonna finish{SAUT}you off...!(*RESPONSE*)",
-    "fr": " J'ai peur...[FFFD][4CFF][F500]T'es le pire! Je vais{SAUT}t'achever...!(*RESPONSE*)"
+    "fr": " J'ai peur...[FFFD][4CFF][F500]T'es le pire!{SAUT}Je vais t'achever...!(*RESPONSE*)"
   },
   {
     "id": "SYOUJO.BIN:text:0096",
@@ -488,7 +488,7 @@
   {
     "id": "SYOUJO.BIN:text:0098",
     "en": "   [FFF3] has been a bad girl...{SAUT}Do that some more![FFFD][4FFF][F500]  I don't really get what you're sayin{SAUT}miss, but maybe you're right.(*RESPONSE*)",
-    "fr": "   [FFF3]a été vilaine...{SAUT}Encore, encore![FFFD][4FFF][F500]Je comprends pas tout, miss,{SAUT}mais t'as peut-être raison.(*RESPONSE*)"
+    "fr": "   [FFF3] a été vilaine...{SAUT}Encore, encore![FFFD][4FFF][F500]Je comprends pas tout, miss,{SAUT}mais t'as peut-être raison.(*RESPONSE*)"
   },
   {
     "id": "SYOUJO.BIN:text:0099",
@@ -503,7 +503,7 @@
   {
     "id": "SYOUJO.BIN:text:0101",
     "en": "   You're only interested in me for my{SAUT}card, aren't you?[FFFD][52FF][F500]Will you shut up!? Don't make me kill{SAUT}you!(*RESPONSE*)",
-    "fr": "   Je t'intéresse juste pour ma carte,{SAUT}pas vrai?[FFFD][52FF][F500]Tu vas te taire!? M'oblige pas à te{SAUT}tuer!(*RESPONSE*)"
+    "fr": "   Je t'intéresse juste pour ma carte,{SAUT}pas vrai?[FFFD][52FF][F500]Tu vas te taire!?{SAUT}M'oblige pas à te tuer!(*RESPONSE*)"
   },
   {
     "id": "SYOUJO.BIN:text:0102",

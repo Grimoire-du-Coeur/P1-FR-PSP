@@ -32,7 +32,7 @@
     "locuteur": "Brown",
     "en": "It's true that some clothes are only{SAUT}worthy of a handsome man. Mwahahahaha!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Certains vêtements sont taillés pour{SAUT}les beaux gosses comme moi. Mouhahaha!{ATTENTE}"
+    "fr": "Certains vêtements sont taillés pour{SAUT}les beaux gosses comme moi. Mwahahaha!{ATTENTE}"
   },
   {
     "id": "E3.BIN:083:0006",
@@ -240,7 +240,7 @@
     "locuteur": "Trish",
     "en": "It'll be 6,000 yen.{SAUT}That's okay, right?{ATTENTE}",
     "locuteur_fr": "Trish",
-    "fr": "Ça vous fera 6 000 yens.{SAUT}C'est bon pour vous?{ATTENTE}"
+    "fr": "Ça fera 6 000 yens.{SAUT}Ça te va, hein?{ATTENTE}"
   },
   {
     "id": "E3.BIN:098:0012",
@@ -338,7 +338,7 @@
     "locuteur": "Brown",
     "en": "So it takes me forever to decide!{SAUT}Mwahahahaha!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Ça va me prendre un temps fou de{SAUT}choisir! Mouhahaha!{ATTENTE}"
+    "fr": "Ça va me prendre un temps fou de{SAUT}choisir! Mwahahaha!{ATTENTE}"
   },
   {
     "id": "E3.BIN:099:0006",
@@ -408,28 +408,28 @@
     "locuteur": "Yukino",
     "en": "So mirror shards can be in treasure{SAUT}boxes, too!{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Les boîtes à trésors contiennent aussi{SAUT}des Fragments de Miroir!{ATTENTE}"
+    "fr": "Les coffres contiennent aussi{SAUT}des Fragments de Miroir!{ATTENTE}"
   },
   {
     "id": "E3.BIN:101:0001",
     "locuteur": "Yukino",
     "en": "Let's try and check as many treasure{SAUT}boxes as we can, time permitting.{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Essayons d'ouvrir autant de boîtes à{SAUT}trésors que possible dans les temps.{ATTENTE}"
+    "fr": "Essayons d'ouvrir autant de coffres{SAUT}que possible dans les temps.{ATTENTE}"
   },
   {
     "id": "E3.BIN:101:0002",
     "locuteur": "Ayase",
     "en": "I always get goosebumps when we're about{SAUT}to open up a treasure box!{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "J'ai toujours des frissons avant d'ouvrir{SAUT}une boîte à trésors!{ATTENTE}"
+    "fr": "J'ai toujours des frissons avant{SAUT}d'ouvrir un coffre!{ATTENTE}"
   },
   {
     "id": "E3.BIN:101:0003",
     "locuteur": "Nanjo",
     "en": "It's always so unsightly to witness one{SAUT}rummaging through treasure boxes.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Il est toujours déplaisant de voir{SAUT}quelqu'un fouiller une boîte à trésors.{ATTENTE}"
+    "fr": "Il est toujours déplaisant de voir{SAUT}quelqu'un fouiller un coffre.{ATTENTE}"
   },
   {
     "id": "E3.BIN:101:0004",
@@ -490,7 +490,7 @@
   {
     "id": "E3.BIN:101:0012",
     "en": "{FERME}   > Open the box?{ATTENTE}",
-    "fr": "{FERME}   > Ouvrir la boîte?{ATTENTE}"
+    "fr": "{FERME}   > Ouvrir le coffre?{ATTENTE}"
   },
   {
     "id": "E3.BIN:101:0013",
@@ -501,13 +501,13 @@
   {
     "id": "E3.BIN:101:0014",
     "en": "{FERME}> You decide not to open the treasure box.{ATTENTE}",
-    "fr": "{FERME}> Vous décidez de ne pas ouvrir la boîte.{ATTENTE}",
+    "fr": "{FERME}> Vous décidez de ne pas ouvrir le coffre.{ATTENTE}",
     "_occurrences": 3
   },
   {
     "id": "E3.BIN:101:0015",
     "en": "{FERME}> The treasure box is already empty.{ATTENTE}",
-    "fr": "{FERME}> La boîte à trésors est vide.{ATTENTE}",
+    "fr": "{FERME}> Le coffre est vide.{ATTENTE}",
     "_occurrences": 3
   },
   {
@@ -522,7 +522,7 @@
     "locuteur": "Yukino",
     "en": "There sure are a lot of boxes here.{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Il y a un paquet de boîtes, ici.{ATTENTE}"
+    "fr": "Il y a un paquet de coffres, ici.{ATTENTE}"
   },
   {
     "id": "E3.BIN:102:0002",
@@ -543,7 +543,7 @@
     "locuteur": "Nanjo",
     "en": "I'm worried about Ms. Saeko, of course,{SAUT}but that Masao...{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Je suis inquiet pour Mme Saeko, c'est{SAUT}évident. Mais il y a aussi Mark...{ATTENTE}"
+    "fr": "Je suis inquiet pour Mme Saeko, c'est{SAUT}évident. Mais il y a aussi Masao...{ATTENTE}"
   },
   {
     "id": "E3.BIN:102:0005",
@@ -564,7 +564,7 @@
     "locuteur": "Brown",
     "en": "Ughhhh! This is supposedly the world{SAUT}after death, but there's nothing here.{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Ahhh! C'est censé être le monde qui{SAUT}succède à la mort, mais c'est vide.{ATTENTE}"
+    "fr": "Ahhh! C'est censé être l'au-delà,{SAUT}mais y a rien ici.{ATTENTE}"
   },
   {
     "id": "E3.BIN:102:0008",
@@ -613,7 +613,7 @@
     "locuteur": "Yukino",
     "en": "It sounds strange saying this in the{SAUT}world after death, but...{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "C'est bizarre de dire ça dans le monde{SAUT}qui succède à la mort, mais...{ATTENTE}"
+    "fr": "C'est bizarre de dire ça dans l'au-delà,{SAUT}mais...{ATTENTE}"
   },
   {
     "id": "E3.BIN:103:0001",
@@ -627,7 +627,7 @@
     "locuteur": "Ayase",
     "en": "Hey, hey, some of these treasure boxes{SAUT}might have mirror shards in them!{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Hé, certaines de ces boîtes à trésors{SAUT}contiennent des Fragments de Miroir!{ATTENTE}"
+    "fr": "Hé, certains de ces coffres{SAUT}contiennent des Fragments de Miroir!{ATTENTE}"
   },
   {
     "id": "E3.BIN:103:0003",
@@ -655,11 +655,11 @@
     "locuteur": "Elly",
     "en": "Checking every single treasure box may{SAUT}strain our time limitations.{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Fouiller chacune de ces boîtes à{SAUT}trésors pourrait nous retarder.{ATTENTE}"
+    "fr": "Fouiller chacun de ces coffres{SAUT}pourrait nous retarder.{ATTENTE}"
   },
   {
     "id": "E3.BIN:103:0007",
     "en": "{FERME} > Open the box?{ATTENTE}",
-    "fr": "{FERME} > Ouvrir la boîte?{ATTENTE}"
+    "fr": "{FERME} > Ouvrir le coffre?{ATTENTE}"
   }
 ]

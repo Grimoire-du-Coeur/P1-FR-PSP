@@ -23,7 +23,7 @@
   {
     "id": "KYOUKI.BIN:text:0004",
     "en": "You think you could actually control me?{SAUT}ME, [FFF3]?[FFFD][02FF][F500]  Sounds like you're pretty sure of{SAUT}yourself! Better not let it go to your{SAUT}head, or you'll regret it!(*RESPONSE*)",
-    "fr": "Tu crois pouvoir me contrôler, moi?{SAUT}MOI, [FFF3]?[FFFD][02FF][F500]T'as l'air sacrément sûr de toi!{SAUT}Gonfle pas trop la tête, tu vas{SAUT}le regretter!(*RESPONSE*)"
+    "fr": "Tu crois pouvoir me contrôler, moi?{SAUT}MOI, [FFF3]?[FFFD][02FF][F500]T'as l'air sacrément sûr de toi!{SAUT}Prends pas la grosse tête,{SAUT}tu vas le regretter!(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0005",
@@ -73,7 +73,7 @@
   {
     "id": "KYOUKI.BIN:text:0015",
     "en": " You don't sound much like a high{SAUT}schooler when you talk... You lyin'{SAUT}about your age?[FFFD][0CFF][F500] You tramp! You pullin' one over on me!?{SAUT}Are ya!?(*RESPONSE*)",
-    "fr": " Tu parles pas trop comme un lycéen...{SAUT}Tu mentirais pas sur ton âge,{SAUT}par hasard?[FFFD][0CFF][F500]Salope! Tu te fous de moi, là!?{SAUT}Hein!?(*RESPONSE*)"
+    "fr": " Tu parles pas trop comme un lycéen...{SAUT}Tu mentirais pas sur ton âge,{SAUT}par hasard?[FFFD][0CFF][F500]Garce! Tu te fous de moi, là!?{SAUT}Hein!?(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0016",
@@ -89,7 +89,7 @@
   {
     "id": "KYOUKI.BIN:text:0018",
     "en": "You think you could actually control me?{SAUT}ME, [FFF3], human?[FFFD][0EFF][F500]   I'm the strongest, most popular demon{SAUT}ever to cruise the streets! Don't front!(*RESPONSE*)",
-    "fr": "Tu crois pouvoir me contrôler, moi?{SAUT}MOI, [FFF3], humain?[FFFD][0EFF][F500]J'suis le démon le plus fort et le plus{SAUT}populaire de la rue! Fais pas semblant!(*RESPONSE*)"
+    "fr": "Tu crois pouvoir me contrôler, moi?{SAUT}MOI, [FFF3], humain?[FFFD][0EFF][F500]J'suis le démon le plus fort et le plus{SAUT}populaire de la rue! Fais pas genre!(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0019",
@@ -115,7 +115,7 @@
   {
     "id": "KYOUKI.BIN:text:0023",
     "en": " You don't sound much like a high{SAUT}schooler when you talk... You lyin'{SAUT}about your age?[FFFD][12FF][F500] You tramp! You pullin' one over on me!?{SAUT}Are ya!?(*RESPONSE*)",
-    "fr": " Tu parles pas trop comme un lycéen...{SAUT}Tu mentirais pas sur ton âge,{SAUT}par hasard?[FFFD][12FF][F500]Salope! Tu te fous de moi, là!?{SAUT}Hein!?(*RESPONSE*)"
+    "fr": " Tu parles pas trop comme un lycéen...{SAUT}Tu mentirais pas sur ton âge,{SAUT}par hasard?[FFFD][12FF][F500]Garce! Tu te fous de moi, là!?{SAUT}Hein!?(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0025",
@@ -130,7 +130,7 @@
   {
     "id": "KYOUKI.BIN:text:0027",
     "en": "   Fighting a chick is lame. Bring out{SAUT}your boyfriend, I'll take him on![FFFD][15FF][F500]I'm the strongest, most popular demon{SAUT}ever to cruise the streets! Don't front!(*RESPONSE*)",
-    "fr": "   Taper une meuf, c'est nul. Sors-moi{SAUT}ton copain, je le prends![FFFD][15FF][F500]J'suis le démon le plus fort et le plus{SAUT}populaire de la rue! Fais pas semblant!(*RESPONSE*)"
+    "fr": "   Taper une meuf, c'est nul. Sors-moi{SAUT}ton copain, je le prends![FFFD][15FF][F500]J'suis le démon le plus fort et le plus{SAUT}populaire de la rue! Fais pas genre!(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0028",
@@ -140,7 +140,7 @@
   {
     "id": "KYOUKI.BIN:text:0030",
     "en": "{PAGE}In other words, if you're a pansy, you{SAUT}ain't a demon at all![FFFD][17FF][F500]  Hyahaha! You hittin' on me? You've got{SAUT}guts!(*RESPONSE*)",
-    "fr": "{PAGE}Autrement dit, si t'es une lavette,{SAUT}t'es pas un démon du tout![FFFD][17FF][F500]Hyahaha! Tu me dragues? T'as du{SAUT}culot!(*RESPONSE*)"
+    "fr": "{PAGE}Autrement dit, si t'es une lavette,{SAUT}t'es pas un démon du tout![FFFD][17FF][F500]Hyahaha! Tu me dragues?{SAUT}T'as du culot!(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0031",
@@ -160,7 +160,7 @@
   {
     "id": "KYOUKI.BIN:text:0034",
     "en": "  I-I'm a guy...! You want some proof!?{SAUT}Er... nevermind![FFFD][19FF][F500]   You... You're pretty cute. Alright,{SAUT}call me later.(*RESPONSE*)",
-    "fr": "  J-Je suis un mec...! Tu veux une{SAUT}preuve!? Euh... laisse tomber![FFFD][19FF][F500]Toi... t'es plutôt mignonne. Bon,{SAUT}appelle-moi.(*RESPONSE*)"
+    "fr": "  J-Je suis un mec...! Tu veux une{SAUT}preuve!? Euh... laisse tomber![FFFD][19FF][F500]Toi... t'es plutôt mignonne.{SAUT}Bon, appelle-moi.(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0035",
@@ -190,12 +190,12 @@
   {
     "id": "KYOUKI.BIN:text:0040",
     "en": "   Hey, do humans really think they'd be{SAUT}better off dead?[FFFD][1FFF][F500]   That's stupid! You're dumber than a bag{SAUT}of hammers!(*RESPONSE*)",
-    "fr": "   Hé, les humains croient vraiment qu'ils{SAUT}seraient mieux morts?[FFFD][1FFF][F500]C'est débile! T'es con comme un{SAUT}balai!(*RESPONSE*)"
+    "fr": "   Hé, les humains croient vraiment qu'ils{SAUT}seraient mieux morts?[FFFD][1FFF][F500]C'est débile!{SAUT}T'es con comme un balai!(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0041",
     "en": "If you've got time to talk about that,{SAUT}read a book! You're way too low level![FFFD][20FF][F500]Hyahaha! That's funny! But I prefer{SAUT}talking like adults.(*RESPONSE*)",
-    "fr": "Si t'as le temps de parler de ça,{SAUT}lis un livre! T'es bien trop bas![FFFD][20FF][F500]Hyahaha! C'est drôle! Mais je préfère{SAUT}parler comme les adultes.(*RESPONSE*)"
+    "fr": "Si t'as le temps de parler de ça,{SAUT}lis un livre! T'as pas le niveau![FFFD][20FF][F500]Hyahaha! C'est drôle! Mais je préfère{SAUT}parler comme les adultes.(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0042",
@@ -225,7 +225,7 @@
   {
     "id": "KYOUKI.BIN:text:0047",
     "en": " That ain't nearly blingin' enough for{SAUT}me! You got better than that, right?[FFFD][26FF][F500]   You're not gonna say you're giving that{SAUT}to me, are you?(*RESPONSE*)",
-    "fr": " C'est pas assez clinquant pour moi!{SAUT}T'as mieux que ça, non?[FFFD][26FF][F500]Tu vas pas me dire que tu me donnes{SAUT}ça, si?(*RESPONSE*)"
+    "fr": " C'est pas assez clinquant pour moi!{SAUT}T'as mieux que ça, non?[FFFD][26FF][F500]Tu vas pas me dire que{SAUT}tu me donnes ça, hein?(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0048",
@@ -245,7 +245,7 @@
   {
     "id": "KYOUKI.BIN:text:0051",
     "en": "You think you could actually control me?{SAUT}ME, [FFF3]?[FFFD][2AFF][F500]  Sounds like you're pretty sure of{SAUT}yourself! Better not let it go to your{SAUT}head, or you'll regret it!(*RESPONSE*)",
-    "fr": "Tu crois pouvoir me contrôler, moi?{SAUT}MOI, [FFF3]?[FFFD][2AFF][F500]T'as l'air sacrément sûr de toi!{SAUT}Gonfle pas trop la tête, tu vas{SAUT}le regretter!(*RESPONSE*)"
+    "fr": "Tu crois pouvoir me contrôler, moi?{SAUT}MOI, [FFF3]?[FFFD][2AFF][F500]T'as l'air sacrément sûr de toi!{SAUT}Prends pas la grosse tête,{SAUT}tu vas le regretter!(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0052",
@@ -275,7 +275,7 @@
   {
     "id": "KYOUKI.BIN:text:0057",
     "en": "  You're one of those intellectuals,{SAUT}aren't you...?[FFFD][30FF][F500]Hey hey, you're good! That was pretty{SAUT}cool!(*RESPONSE*)",
-    "fr": "  T'es un de ces intellos,{SAUT}pas vrai...?[FFFD][30FF][F500]Hé hé, t'es doué! C'était plutôt{SAUT}classe!(*RESPONSE*)"
+    "fr": "  T'es un de ces intellos,{SAUT}pas vrai...?[FFFD][30FF][F500]Hé hé, t'es doué!{SAUT}C'était plutôt classe!(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0058",
@@ -290,7 +290,7 @@
   {
     "id": "KYOUKI.BIN:text:0060",
     "en": " I-I can dance too, y'know! Check this{SAUT}out! JUMP, JUMP! ...Haha, I kid![FFFD][33FF][F500]   Sounds like you're pretty sure of{SAUT}yourself! Better not let it go to your{SAUT}head, or you'll regret it!(*RESPONSE*)",
-    "fr": " M-Moi aussi je sais danser! Regarde{SAUT}ça! SAUTE, SAUTE! ...Haha, je blague![FFFD][33FF][F500]T'as l'air sacrément sûr de toi!{SAUT}Gonfle pas trop la tête, tu vas{SAUT}le regretter!(*RESPONSE*)"
+    "fr": " M-Moi aussi je sais danser! Regarde{SAUT}ça! SAUTE, SAUTE! ...Haha, je blague![FFFD][33FF][F500]T'as l'air sacrément sûr de toi!{SAUT}Prends pas la grosse tête,{SAUT}tu vas le regretter!(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0061",
@@ -375,7 +375,7 @@
   {
     "id": "KYOUKI.BIN:text:0077",
     "en": "   ...Do I look like a minor?[FFFD][43FF][F500]   What was that!? You better shut your{SAUT}mouth!(*RESPONSE*)",
-    "fr": "   ...J'ai l'air d'un mineur?[FFFD][43FF][F500]C'était quoi ça!? Ferme ta{SAUT}gueule!(*RESPONSE*)"
+    "fr": "   ...J'ai l'air d'un mineur?[FFFD][43FF][F500]C'était quoi ça!?{SAUT}Ferme ta gueule!(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0078",
@@ -405,7 +405,7 @@
   {
     "id": "KYOUKI.BIN:text:0084",
     "en": "  I'll teach ya some manners... Hahaha...{SAUT}Gimme your hand![FFFD][49FF][F500] What was that!? You better shut your{SAUT}mouth!(*RESPONSE*)",
-    "fr": "  J'vais t'apprendre les manières...{SAUT}Hahaha... File ta main![FFFD][49FF][F500]C'était quoi ça!? Ferme ta{SAUT}gueule!(*RESPONSE*)"
+    "fr": "  J'vais t'apprendre les manières...{SAUT}Hahaha... File ta main![FFFD][49FF][F500]C'était quoi ça!?{SAUT}Ferme ta gueule!(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0085",
@@ -415,7 +415,7 @@
   {
     "id": "KYOUKI.BIN:text:0086",
     "en": "  Look... If you weren't so young,{SAUT}talking big like that wouldn't slide...[FFFD][4BFF][F500] Hyahahaha! You tryin' to tempt me!?{SAUT}You got guts!(*RESPONSE*)",
-    "fr": "  Écoute... Si t'étais pas si jeune,{SAUT}parler gros comme ça passerait pas...[FFFD][4BFF][F500]Hyahahaha! Tu veux me tenter!?{SAUT}T'as du culot!(*RESPONSE*)"
+    "fr": "  Écoute... Si t'étais pas si jeune,{SAUT}la ramener comme ça passerait pas...[FFFD][4BFF][F500]Hyahahaha! Tu veux me tenter!?{SAUT}T'as du culot!(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0087",
@@ -450,7 +450,7 @@
   {
     "id": "KYOUKI.BIN:text:0093",
     "en": "Damn... I don't know what to do...{SAUT}Never thought I'd make a girl cry...[FFFD][50FF][F500]  Sounds like you're pretty sure of{SAUT}yourself! Better not let it go to your{SAUT}head, or you'll regret it!(*RESPONSE*)",
-    "fr": "Merde... J'sais pas quoi faire...{SAUT}Faire pleurer une fille, moi, jamais...[FFFD][50FF][F500]T'as l'air sacrément sûr de toi!{SAUT}Gonfle pas trop la tête, tu vas{SAUT}le regretter!(*RESPONSE*)"
+    "fr": "Merde... J'sais pas quoi faire...{SAUT}Faire pleurer une fille, moi, jamais...[FFFD][50FF][F500]T'as l'air sacrément sûr de toi!{SAUT}Prends pas la grosse tête,{SAUT}tu vas le regretter!(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0094",
@@ -465,7 +465,7 @@
   {
     "id": "KYOUKI.BIN:text:0096",
     "en": "   I'm beggin' ya, lemme go. I've got a{SAUT}wife and kid back home, and they're{SAUT}starvin'.[FFFD][53FF][F500]   What was that!? You better shut your{SAUT}mouth!(*RESPONSE*)",
-    "fr": "   J'te supplie, laisse-moi. J'ai femme{SAUT}et gosse à la maison, et ils{SAUT}crèvent la faim.[FFFD][53FF][F500]C'était quoi ça!? Ferme ta{SAUT}gueule!(*RESPONSE*)"
+    "fr": "   J'te supplie, laisse-moi. J'ai femme{SAUT}et gosse à la maison, et ils{SAUT}crèvent la faim.[FFFD][53FF][F500]C'était quoi ça!?{SAUT}Ferme ta gueule!(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0097",
@@ -495,7 +495,7 @@
   {
     "id": "KYOUKI.BIN:text:0102",
     "en": "You think you're the pope or somethin'?{SAUT}Whatever, you just want my power, right?[FFFD][59FF][F500] What was that!? You better shut your{SAUT}mouth!(*RESPONSE*)",
-    "fr": "Tu te crois le pape ou quoi?{SAUT}Bref, tu veux juste ma force, non?[FFFD][59FF][F500]C'était quoi ça!? Ferme ta{SAUT}gueule!(*RESPONSE*)"
+    "fr": "Tu te crois le pape ou quoi?{SAUT}Bref, tu veux juste ma force, non?[FFFD][59FF][F500]C'était quoi ça!?{SAUT}Ferme ta gueule!(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0103",

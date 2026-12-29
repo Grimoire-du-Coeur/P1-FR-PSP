@@ -157,7 +157,7 @@
     "id": "E0.BIN:215:0012",
     "locuteur": "Pandora",
     "en": "Thank you...{ATTENTE}",
-    "locuteur_fr": "Pandora",
+    "locuteur_fr": "Pandore",
     "fr": "Merci...{ATTENTE}"
   },
   {
@@ -298,7 +298,7 @@
     "locuteur": "Maki",
     "en": "You're late! We were getting tired of{SAUT}waiting around.{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "Tu es en retard! On commençait à{SAUT}fatiguer d'attendre.{ATTENTE}"
+    "fr": "Tu es en retard! On commençait à{SAUT}se lasser d'attendre.{ATTENTE}"
   },
   {
     "id": "E0.BIN:216:0006",

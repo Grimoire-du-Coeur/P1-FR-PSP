@@ -352,7 +352,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2CA968",
     "en": "{PAGE}(*TEXTBOX_PARAM*)[0700]-Blackjack(*TEXTBOX_PARAM*)[0000]{SAUT}",
-    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]Blackjack(*TEXTBOX_PARAM*){SAUT}",
+    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]Blackjack(*TEXTBOX_PARAM*)[0000]{SAUT}",
     "max": 10
   },
   {
@@ -382,7 +382,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2CAAAE",
     "en": "{PAGE}(*TEXTBOX_PARAM*)[0700]-6[0000]Cards(*TEXTBOX_PARAM*)[0000]{SAUT}",
-    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]6[0000]cartes(*TEXTBOX_PARAM*){SAUT}",
+    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]6[0000]cartes(*TEXTBOX_PARAM*)[0000]{SAUT}",
     "max": 7
   },
   {
@@ -400,7 +400,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2CAB58",
     "en": "{PAGE}(*TEXTBOX_PARAM*)[0700]-7[0000]Cards(*TEXTBOX_PARAM*)[0000]{SAUT}",
-    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]7[0000]cartes(*TEXTBOX_PARAM*){SAUT}",
+    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]7[0000]cartes(*TEXTBOX_PARAM*)[0000]{SAUT}",
     "max": 7
   },
   {
@@ -455,7 +455,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2CAE10",
     "en": "(*TEXTBOX_PARAM*)[0700]【R[0000]button[0000]functions】(*TEXTBOX_PARAM*)[0000]{ATTENTE}",
-    "fr": "(*TEXTBOX_PARAM*)[0700]【Fonctions[0000]du[0000]R】(*TEXTBOX_PARAM*){ATTENTE}",
+    "fr": "(*TEXTBOX_PARAM*)[0700]【Fonctions[0000]du[0000]R】(*TEXTBOX_PARAM*)[0000]{ATTENTE}",
     "max": 18,
     "_occurrences": 2
   },
