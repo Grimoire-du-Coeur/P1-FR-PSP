@@ -270,7 +270,7 @@
     "locuteur": "Ayase",
     "en": "We don't even need all 12 Mirror Shards!{SAUT}Eight or so should do the job just fine!{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "On n'a même pas besoin des 12 Fragments{SAUT}de Miroir! Huit devraient faire l'affaire!{ATTENTE}"
+    "fr": "On a même pas besoin des 12 Fragments{SAUT}de Miroir! Huit devraient suffire!{ATTENTE}"
   },
   {
     "id": "E1.BIN:086:0039",
@@ -382,7 +382,7 @@
     "locuteur": "Nanjo",
     "en": "A Mirror Shard or two either way has no{SAUT}impact whatsoever on our victory!{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Ce ne sont pas un ou deux Fragments de{SAUT}Miroir qui impacteront notre victoire!{ATTENTE}"
+    "fr": "Un ou deux Fragments de Miroir ne{SAUT}décideront pas de notre victoire!{ATTENTE}"
   },
   {
     "id": "E1.BIN:086:0055",
@@ -515,7 +515,7 @@
     "locuteur": "Michiko",
     "en": "Lord Nemesis... Be the shield which{SAUT}protects me!{ATTENTE}",
     "locuteur_fr": "Michiko",
-    "fr": "Maître Némésis... Soyez le bouclier{SAUT}qui me protègera!{ATTENTE}",
+    "fr": "Maître Némésis... Soyez le bouclier{SAUT}qui me protégera!{ATTENTE}",
     "_occurrences": 3
   },
   {

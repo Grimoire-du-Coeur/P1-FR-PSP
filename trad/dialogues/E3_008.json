@@ -93,7 +93,7 @@
     "locuteur": "Nanjo",
     "en": "We never previously realized the existence{SAUT}of Personas...{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Nous n'avions jamais réalisé l'existence{SAUT}des Personae...{ATTENTE}"
+    "fr": "Nous tenions les Personae{SAUT}pour acquises...{ATTENTE}"
   },
   {
     "id": "E3.BIN:105:0003",
@@ -209,7 +209,7 @@
   {
     "id": "E4.BIN:192:0001",
     "en": "{PAGE}> \"Man's deadly sin of Lust is{SAUT}interred here.\"{ATTENTE}",
-    "fr": "{PAGE}> \"Le péché de Luxure de l'homme{SAUT}est enterré ici.\"{ATTENTE}",
+    "fr": "{PAGE}> \"Ici gît le péché de Luxure{SAUT}de l'homme.\"{ATTENTE}",
     "_occurrences": 2
   },
   {
@@ -226,12 +226,12 @@
   {
     "id": "E4.BIN:192:0004",
     "en": "{PAGE}> Obtained (*TEXTBOX_STYLE*)[0600](*TEXTBOX_PARAM,0500*)Pearl(*TEXTBOX_PARAM,0000*) and{SAUT}(*TEXTBOX_STYLE*)[0500](*TEXTBOX_PARAM,0500*)Dark Wave Tablet(*TEXTBOX_PARAM,0000*).{ATTENTE}",
-    "fr": "{PAGE}> (*TEXTBOX_STYLE*)[0600](*TEXTBOX_PARAM,0500*)Perle(*TEXTBOX_PARAM,0000*) et{SAUT}(*TEXTBOX_STYLE*)[0500](*TEXTBOX_PARAM,0500*)Plaque onde sombre(*TEXTBOX_PARAM,0000*) obtenues.{ATTENTE}"
+    "fr": "{PAGE}> (*TEXTBOX_STYLE*)[0600](*TEXTBOX_PARAM,0500*)Perle(*TEXTBOX_PARAM,0000*) et{SAUT}(*TEXTBOX_STYLE*)[0500](*TEXTBOX_PARAM,0500*)Plaque d'ombre(*TEXTBOX_PARAM,0000*) obtenues.{ATTENTE}"
   },
   {
     "id": "E4.BIN:193:0001",
     "en": "{PAGE}> \"Man's deadly sin of Gluttony is{SAUT}interred here.\"{ATTENTE}",
-    "fr": "{PAGE}> \"Le péché de Gourmandise de{SAUT}l'homme est enterré ici.\"{ATTENTE}"
+    "fr": "{PAGE}> \"Ici gît le péché de Gourmandise{SAUT}de l'homme.\"{ATTENTE}"
   },
   {
     "id": "E4.BIN:193:0003",
@@ -256,7 +256,7 @@
   {
     "id": "E4.BIN:195:0001",
     "en": "{PAGE}> \"Man's deadly sin of Wrath is{SAUT}interred here.\"{ATTENTE}",
-    "fr": "{PAGE}> \"Le péché de Colère de l'homme{SAUT}est enterré ici.\"{ATTENTE}"
+    "fr": "{PAGE}> \"Ici gît le péché de Colère{SAUT}de l'homme.\"{ATTENTE}"
   },
   {
     "id": "E4.BIN:195:0003",
@@ -266,12 +266,12 @@
   {
     "id": "E4.BIN:195:0004",
     "en": "{PAGE}> Obtained (*TEXTBOX_STYLE*)[0600](*TEXTBOX_PARAM,0500*)Diamond(*TEXTBOX_PARAM,0000*) and{SAUT}(*TEXTBOX_STYLE*)[0500](*TEXTBOX_PARAM,0500*)Evil Fire Tablet(*TEXTBOX_PARAM,0000*).{ATTENTE}",
-    "fr": "{PAGE}> (*TEXTBOX_STYLE*)[0600](*TEXTBOX_PARAM,0500*)Diamant(*TEXTBOX_PARAM,0000*) et{SAUT}(*TEXTBOX_STYLE*)[0500](*TEXTBOX_PARAM,0500*)Plaque feu maudite(*TEXTBOX_PARAM,0000*) obtenus.{ATTENTE}"
+    "fr": "{PAGE}> (*TEXTBOX_STYLE*)[0600](*TEXTBOX_PARAM,0500*)Diamant(*TEXTBOX_PARAM,0000*) et{SAUT}(*TEXTBOX_STYLE*)[0500](*TEXTBOX_PARAM,0500*)Plaque feu maudit(*TEXTBOX_PARAM,0000*) obtenus.{ATTENTE}"
   },
   {
     "id": "E4.BIN:196:0001",
     "en": "{PAGE}> \"Man's deadly sin of Sloth is{SAUT}interred here.\"{ATTENTE}",
-    "fr": "{PAGE}> \"Le péché de Paresse de l'homme{SAUT}est enterré ici.\"{ATTENTE}"
+    "fr": "{PAGE}> \"Ici gît le péché de Paresse{SAUT}de l'homme.\"{ATTENTE}"
   },
   {
     "id": "E4.BIN:196:0003",
@@ -301,7 +301,7 @@
   {
     "id": "E4.BIN:198:0001",
     "en": "{PAGE}> \"White and black... Two nightmares{SAUT}are interred here.\"{ATTENTE}",
-    "fr": "{PAGE}> \"Blanc et noir... Deux cauchemars{SAUT}sont enterrés ici.\"{ATTENTE}"
+    "fr": "{PAGE}> \"Blanc et noir... Deux cauchemars{SAUT}gisent ici.\"{ATTENTE}"
   },
   {
     "id": "E4.BIN:198:0003",

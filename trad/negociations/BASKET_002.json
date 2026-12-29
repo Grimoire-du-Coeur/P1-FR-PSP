@@ -82,7 +82,7 @@
   {
     "id": "BASKET.BIN:text:0117",
     "en": "Why...? Why would I need you to tell{SAUT}me that?[FFFD][65FF][F500]Stop yelling! You'll get a personal foul!(*RESPONSE*)",
-    "fr": "Pourquoi...? Pourquoi tu me dis{SAUT}ça?[FFFD][65FF][F500]Arrête de crier! Faute personnelle!(*RESPONSE*)"
+    "fr": "Pourquoi...?{SAUT}Pourquoi tu me dis ça?[FFFD][65FF][F500]Arrête de crier! Faute personnelle!(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0118",
@@ -107,7 +107,7 @@
   {
     "id": "BASKET.BIN:text:0122",
     "en": "   Can you use magic to change the score?[FFFD][6AFF][F500]   THAT was your trick? Hahaha! That was{SAUT}hilarious!(*RESPONSE*)",
-    "fr": "   Ta magie peut changer le score?[FFFD][6AFF][F500]   C'était ÇA, ton tour? Hahaha! C'était{SAUT}tordant!(*RESPONSE*)"
+    "fr": "   Ta magie peut changer le score?[FFFD][6AFF][F500]   C'était ÇA, ton tour?{SAUT}Hahaha! C'était tordant!(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0123",
@@ -382,7 +382,7 @@
   {
     "id": "BASKET.BIN:text:0177",
     "en": "{PAGE}But I feel sorry for you, so I'll hear{SAUT}you out!(*RESPONSE*)",
-    "fr": "{PAGE}Mais tu me fais pitié, alors je{SAUT}t'écoute!(*RESPONSE*)"
+    "fr": "{PAGE}Mais tu me fais pitié,{SAUT}alors je t'écoute!(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0178",

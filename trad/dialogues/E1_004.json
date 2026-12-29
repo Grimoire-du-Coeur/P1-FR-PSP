@@ -4,7 +4,7 @@
     "locuteur": "Brown",
     "en": "Whaaa...? Something just came outta me{SAUT}to say hi.{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Quoiii...? Un truc vient de sortir de{SAUT}moi pour dire bonjour.{ATTENTE}"
+    "fr": "Quoiii...? Un truc est sorti de{SAUT}moi pour dire bonjour.{ATTENTE}"
   },
   {
     "id": "E1.BIN:009:0001",
@@ -103,7 +103,7 @@
     "locuteur": "Nanjo",
     "en": "If he could summon his Persona, then one{SAUT}assumes so.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "S'il pouvait invoquer son Persona, on{SAUT}peut le supposer.{ATTENTE}"
+    "fr": "S'il pouvait invoquer sa Persona, on{SAUT}peut le supposer.{ATTENTE}"
   },
   {
     "id": "E1.BIN:009:0015",
@@ -180,7 +180,7 @@
     "locuteur": "Nanjo",
     "en": "If you use this power for personal gain,{SAUT}you'll reap what you sow.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Si vous usez de ce pouvoir pour vous,{SAUT}vous le récolterez.{ATTENTE}"
+    "fr": "Usez-en pour votre seul profit, et{SAUT}vous récolterez ce que vous semez.{ATTENTE}"
   },
   {
     "id": "E1.BIN:009:0026",
@@ -293,7 +293,7 @@
     "locuteur": "Brown",
     "en": "Mwahahahaha...{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Mouahahaha...{ATTENTE}"
+    "fr": "Mwahahaha...{ATTENTE}"
   },
   {
     "id": "E1.BIN:009:0042",
@@ -534,7 +534,7 @@
     "locuteur": "Brown",
     "en": "I talked to 'em a little... Man, they've{SAUT}been through some hard times.{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Je leur ai un peu parlé... Mec, ils en{SAUT}ont vu des dures.{ATTENTE}"
+    "fr": "Je leur ai un peu parlé... Mec, ils en{SAUT}ont vu de dures.{ATTENTE}"
   },
   {
     "id": "E1.BIN:010:0034",

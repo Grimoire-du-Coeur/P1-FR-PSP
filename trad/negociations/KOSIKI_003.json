@@ -337,7 +337,7 @@
   {
     "id": "KOSIKI.BIN:text:0266",
     "en": "Oh, is that the truth of it? ...Cursed{SAUT}human!(*RESPONSE*)",
-    "fr": "Oh, est-ce là la vérité? ...Maudit{SAUT}humain!(*RESPONSE*)",
+    "fr": "Oh, est-ce là la vérité?{SAUT}...Maudit humain!(*RESPONSE*)",
     "_occurrences": 7
   },
   {

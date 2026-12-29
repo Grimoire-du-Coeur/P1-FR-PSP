@@ -67,7 +67,7 @@
   {
     "id": "KOUMAN.BIN:text:0319",
     "en": "{PAGE}But I shall endure your weakness. Now,{SAUT}give it forth.(*OPTION*)",
-    "fr": "{PAGE}Mais j'endurerai ta faiblesse. Allons,{SAUT}donne-la.(*OPTION*)"
+    "fr": "{PAGE}Mais j'endurerai ta faiblesse.{SAUT}Allons, donne-la.(*OPTION*)"
   },
   {
     "id": "KOUMAN.BIN:text:0320",
@@ -77,7 +77,7 @@
   {
     "id": "KOUMAN.BIN:text:0321",
     "en": "   A cretin of a human, wasting my{SAUT}consideration... You have no reason to{SAUT}exist!(*RESPONSE*)",
-    "fr": "   Un humain crétin, qui gâche mes{SAUT}égards... Tu n'as nulle raison{SAUT}d'exister!(*RESPONSE*)"
+    "fr": "   Un humain crétin,{SAUT}qui gâche mes égards...{SAUT}Tu n'as nulle raison d'exister!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0322",
@@ -228,7 +228,7 @@
   {
     "id": "KOUMAN.BIN:text:0351",
     "en": "Ha... Wait. I've changed my mind.{SAUT}Huahaha...(*RESPONSE*)",
-    "fr": "Ha... Attends. J'ai changé d'avis.{SAUT}Huahaha...(*RESPONSE*)"
+    "fr": "Ha... Attends.{SAUT}J'ai changé d'avis. Huahaha...(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0352",
@@ -389,7 +389,7 @@
   {
     "id": "KOUMAN.BIN:text:0384",
     "en": "   Huahaha... Master... It has a nice ring{SAUT}to it.(*RESPONSE*)",
-    "fr": "   Huahaha... Maître... Cela sonne{SAUT}bien.(*RESPONSE*)"
+    "fr": "   Huahaha... Maître...{SAUT}Cela sonne bien.(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0385",

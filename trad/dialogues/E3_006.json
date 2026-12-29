@@ -452,7 +452,7 @@
     "locuteur": "Kumi's father",
     "en": "See, you understand. So why don't you{SAUT}drop that script and hit the books?{ATTENTE}",
     "locuteur_fr": "Père de Kumi",
-    "fr": "Tu vois, tu comprends. Alors laisse ce{SAUT}scénario et ouvre tes livres?{ATTENTE}"
+    "fr": "Tu vois, tu comprends. Alors laisse ce{SAUT}scénario et ouvre plutôt tes livres.{ATTENTE}"
   },
   {
     "id": "E3.BIN:069:0018",

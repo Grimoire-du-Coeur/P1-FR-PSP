@@ -37,7 +37,7 @@
   {
     "id": "GAKI.BIN:text:0112",
     "en": "What was that, lameass!? So what? Shut{SAUT}the hell up!(*RESPONSE*)",
-    "fr": "T'as dit quoi, minable!? Et alors?{SAUT}Ferme-la!(*RESPONSE*)"
+    "fr": "T'as dit quoi, minable!?{SAUT}Et alors? Ferme-la!(*RESPONSE*)"
   },
   {
     "id": "GAKI.BIN:text:0113",
@@ -92,7 +92,7 @@
   {
     "id": "GAKI.BIN:text:0123",
     "en": "You want my help? I've got a bad feeling{SAUT}about this...(*RESPONSE*)",
-    "fr": "Tu veux mon aide? J'ai un mauvais{SAUT}pressentiment...(*RESPONSE*)"
+    "fr": "Tu veux mon aide?{SAUT}J'ai un mauvais pressentiment...(*RESPONSE*)"
   },
   {
     "id": "GAKI.BIN:text:0124",
@@ -112,7 +112,7 @@
   {
     "id": "GAKI.BIN:text:0127",
     "en": "  Gah! That ain't gonna upset me! Try{SAUT}another one!(*RESPONSE*)",
-    "fr": "Gah! Ça va pas me vexer! Essaie{SAUT}encore!(*RESPONSE*)"
+    "fr": "Gah! Ça va pas me vexer!{SAUT}Essaie encore!(*RESPONSE*)"
   },
   {
     "id": "GAKI.BIN:text:0128",
@@ -142,7 +142,7 @@
   {
     "id": "GAKI.BIN:text:0133",
     "en": " Gyahahaha! Gyahahaha!{SAUT}I'm all happy! Negotiations like that{SAUT}are hilarious!(*RESPONSE*)",
-    "fr": "Gyahahaha! Gyahahaha!{SAUT}Je suis ravi! Ces négos-là sont{SAUT}tordantes!(*RESPONSE*)"
+    "fr": "Gyahahaha! Gyahahaha!{SAUT}Je suis ravi!{SAUT}Ces négos-là sont tordantes!(*RESPONSE*)"
   },
   {
     "id": "GAKI.BIN:text:0134",

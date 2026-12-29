@@ -651,7 +651,7 @@
     "locuteur": "Brown",
     "en": "Hey, c'mon! You don't see Kandori{SAUT}running away, do you?{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Hé, allez! Kandori, lui, il ne prend{SAUT}pas la fuite, si?{ATTENTE}"
+    "fr": "Hé, allez! Kandori, lui, il prend{SAUT}pas la fuite, si?{ATTENTE}"
   },
   {
     "id": "E0.BIN:056:0015",

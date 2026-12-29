@@ -98,7 +98,7 @@
   {
     "id": "KUTISAKE.BIN:text:0222",
     "en": "   This is for you... Please take good care{SAUT}of it...(*OPTION*)",
-    "fr": "C'est pour toi... Prends-en bien{SAUT}soin...(*OPTION*)"
+    "fr": "C'est pour toi...{SAUT}Prends-en bien soin...(*OPTION*)"
   },
   {
     "id": "KUTISAKE.BIN:text:0223",
@@ -268,7 +268,7 @@
   {
     "id": "KUTISAKE.BIN:text:0256",
     "en": "  ...I'll listen. There's no need to{SAUT}be cruel...(*OPTION*)",
-    "fr": "...J'écoute. Pas besoin d'être{SAUT}cruel...(*OPTION*)"
+    "fr": "...J'écoute.{SAUT}Pas besoin d'être cruel...(*OPTION*)"
   },
   {
     "id": "KUTISAKE.BIN:text:0257",

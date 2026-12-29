@@ -45,7 +45,7 @@
   {
     "id": "ZMBITYAN.BIN:text:0008",
     "en": " Ummm, I'm like, in a hurry here...?{SAUT}'Scuse me...(*RESPONSE*)",
-    "fr": "Euh, je suis genre, pressée, là...?{SAUT}Pardon...(*RESPONSE*)"
+    "fr": "Euh, je suis genre,{SAUT}pressée, là...? Pardon...(*RESPONSE*)"
   },
   {
     "id": "ZMBITYAN.BIN:text:0009",
@@ -137,7 +137,7 @@
   {
     "id": "ZMBITYAN.BIN:text:0027",
     "en": "   Far out! Are you like, hitting on me!?{SAUT}I'm like, totally stoked that I became{SAUT}a zombie...(*RESPONSE*)",
-    "fr": "Dingue! Tu me dragues, genre!?{SAUT}Je suis genre, trop contente d'être{SAUT}zombie...(*RESPONSE*)"
+    "fr": "Dingue! Tu me dragues, genre!?{SAUT}Je suis genre,{SAUT}trop contente d'être zombie...(*RESPONSE*)"
   },
   {
     "id": "ZMBITYAN.BIN:text:0028",
@@ -383,7 +383,7 @@
   {
     "id": "ZMBITYAN.BIN:text:0081",
     "en": "   Aww... Poor Ayase... I wanna like,{SAUT}help you out...(*RESPONSE*)",
-    "fr": "Oh... Pauvre Ayase... Je veux genre,{SAUT}t'aider...(*RESPONSE*)"
+    "fr": "Oh... Pauvre Ayase...{SAUT}Je veux genre, t'aider...(*RESPONSE*)"
   },
   {
     "id": "ZMBITYAN.BIN:text:0082",
@@ -443,7 +443,7 @@
   {
     "id": "ZMBITYAN.BIN:text:0095",
     "en": "   Damn, girl! Your mean face is totally{SAUT}killer!(*RESPONSE*)",
-    "fr": "La vache, meuf! Ta tête de méchante{SAUT}déchire!(*RESPONSE*)"
+    "fr": "La vache, meuf!{SAUT}Ta tête de méchante déchire!(*RESPONSE*)"
   },
   {
     "id": "ZMBITYAN.BIN:text:0096",

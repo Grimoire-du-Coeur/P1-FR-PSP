@@ -445,7 +445,7 @@
     "locuteur": "Nanjo",
     "en": "It looks like we can enter the SEBEC{SAUT}building now.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Il semble que nous puissions entrer{SAUT}dans le bâtiment SEBEC à présent.{ATTENTE}"
+    "fr": "Il semble que nous puissions entrer{SAUT}dans l'immeuble SEBEC à présent.{ATTENTE}"
   },
   {
     "id": "E2.BIN:160:0002",
@@ -515,7 +515,7 @@
     "locuteur": "Trish",
     "en": "It'll be 2,000 yen.{SAUT}That's okay, right?{ATTENTE}",
     "locuteur_fr": "Trish",
-    "fr": "Ce sera 2 000 yens.{SAUT}Ça vous va?{ATTENTE}",
+    "fr": "Ça fera 2 000 yens.{SAUT}Ça te va, hein?{ATTENTE}",
     "_occurrences": 3
   },
   {

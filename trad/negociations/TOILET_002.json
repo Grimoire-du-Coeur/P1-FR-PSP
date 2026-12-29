@@ -348,7 +348,7 @@
   {
     "id": "TOILET.BIN:text:0285",
     "en": "  What's up with that!? You're just a kid{SAUT}yourself!(*RESPONSE*)",
-    "fr": "  C'est quoi ça!? T'es un gamin{SAUT}toi-même!(*RESPONSE*)"
+    "fr": "  C'est quoi ça!?{SAUT}T'es un gamin toi-même!(*RESPONSE*)"
   },
   {
     "id": "TOILET.BIN:text:0286",
@@ -363,7 +363,7 @@
   {
     "id": "TOILET.BIN:text:0288",
     "en": " W-Waaaaah...! I thought I was going{SAUT}to die...(*RESPONSE*)",
-    "fr": " A-Aaaaaah...! J'ai cru que j'allais{SAUT}mourir...(*RESPONSE*)"
+    "fr": " A-Aaaaaah...!{SAUT}J'ai cru que j'allais mourir...(*RESPONSE*)"
   },
   {
     "id": "TOILET.BIN:text:0289",

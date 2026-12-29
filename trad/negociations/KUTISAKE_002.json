@@ -89,7 +89,7 @@
   {
     "id": "KUTISAKE.BIN:text:0119",
     "en": "Quiet, you! What are you trying to say!?{SAUT}You've got a mouth, don't you? Then speak{SAUT}properly!(*RESPONSE*)",
-    "fr": "Silence! Tu essaies de dire quoi!?{SAUT}Tu as une bouche, non? Alors parle{SAUT}correctement!(*RESPONSE*)"
+    "fr": "Silence! Tu essaies de dire quoi!?{SAUT}Tu as une bouche, non?{SAUT}Alors parle correctement!(*RESPONSE*)"
   },
   {
     "id": "KUTISAKE.BIN:text:0120",
@@ -184,7 +184,7 @@
   {
     "id": "KUTISAKE.BIN:text:0138",
     "en": "  You want me? Teehee... What should{SAUT}I do...?(*RESPONSE*)",
-    "fr": "Tu me veux? Hihi... Que dois-je{SAUT}faire...?(*RESPONSE*)"
+    "fr": "Tu me veux? Hihi...{SAUT}Que dois-je faire...?(*RESPONSE*)"
   },
   {
     "id": "KUTISAKE.BIN:text:0139",

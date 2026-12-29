@@ -294,7 +294,7 @@
     "locuteur": "Elly",
     "en": "We need to retrieve Maki's mother...{SAUT}She should still be at the shrine.{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Il faut aller chercher la mère de{SAUT}Maki... Elle est encore à l'autel.{ATTENTE}"
+    "fr": "Allons chercher la mère de Maki...{SAUT}Elle doit encore être au temple.{ATTENTE}"
   },
   {
     "id": "E0.BIN:032:0001",
@@ -357,7 +357,7 @@
     "locuteur": "Elly",
     "en": "The shrine isn't far from here.{SAUT}Let's hurry there and come back.{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "L'autel est tout près.{SAUT}Allons-y vite et revenons.{ATTENTE}"
+    "fr": "Le temple est tout près.{SAUT}Allons-y vite et revenons.{ATTENTE}"
   },
   {
     "id": "E0.BIN:032:0010",
@@ -570,14 +570,14 @@
     "locuteur": "Nurse Natsumi",
     "en": "What about you, (*APELLIDO_HEROE*)? Got any{SAUT}injuries? Let me look...{ATTENTE}",
     "locuteur_fr": "Natsumi",
-    "fr": "Et vous, (*APELLIDO_HEROE*)? Vous êtes{SAUT}blessé? Montrez-moi...{ATTENTE}"
+    "fr": "Et toi, (*APELLIDO_HEROE*)? Tu es{SAUT}blessé? Montre-moi...{ATTENTE}"
   },
   {
     "id": "E0.BIN:034:0013",
     "locuteur": "Nurse Natsumi",
     "en": "There, all better. Be careful out there.{ATTENTE}",
     "locuteur_fr": "Natsumi",
-    "fr": "Voilà, c'est réparé. Soyez prudent.{ATTENTE}"
+    "fr": "Voilà, c'est soigné. Sois prudent.{ATTENTE}"
   },
   {
     "id": "E0.BIN:035:0000",

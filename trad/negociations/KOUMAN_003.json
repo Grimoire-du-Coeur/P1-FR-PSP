@@ -102,7 +102,7 @@
   {
     "id": "KOUMAN.BIN:text:0222",
     "en": "Pathetic wretch... Take this and be{SAUT}gone.(*OPTION*)",
-    "fr": "Misérable pathétique... Prends ça et{SAUT}va-t'en.(*OPTION*)"
+    "fr": "Misérable pathétique...{SAUT}Prends ça et va-t'en.(*OPTION*)"
   },
   {
     "id": "KOUMAN.BIN:text:0223",
@@ -491,7 +491,7 @@
   {
     "id": "KOUMAN.BIN:text:0302",
     "en": "{PAGE}Regardless, you will regret that{SAUT}decision.(*RESPONSE*)",
-    "fr": "{PAGE}Quoi qu'il en soit, tu le{SAUT}regretteras.(*RESPONSE*)"
+    "fr": "{PAGE}Quoi qu'il en soit,{SAUT}tu le regretteras.(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0303",

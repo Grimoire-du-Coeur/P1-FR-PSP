@@ -14,7 +14,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2CF68A",
     "en": "in[0000]order[0000]to[0000]make[0000]room[0000]for[0000]new[0000]ones.{ATTENTE}",
-    "fr": "pour[0000]faire[0000]place[0000]aux[0000]nouveaux.{ATTENTE}",
+    "fr": "pour[0000]loger[0000]les[0000]nouvelles.{ATTENTE}",
     "max": 28
   },
   {
@@ -50,13 +50,13 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2CF856",
     "en": "Should[0000]this[0000]happen,[0000]the[0000]Persona[0000]will{SAUT}",
-    "fr": "Le[0000]Persona[0000]obtenu[0000]ne[0000]sera[0000]alors[0000]pas{SAUT}",
+    "fr": "La[0000]Persona[0000]obtenue[0000]ne[0000]sera[0000]pas{SAUT}",
     "max": 31
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2CF8A0",
     "en": "likely[0000]not[0000]be[0000]the[0000]one[0000]you[0000]aimed[0000]for.{ATTENTE}",
-    "fr": "celui[0000]que[0000]vous[0000]visiez.{ATTENTE}",
+    "fr": "celle[0000]que[0000]vous[0000]visiez.{ATTENTE}",
     "max": 29
   },
   {
@@ -86,7 +86,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2CFA04",
     "en": "At[0000]times,[0000]a[0000]newly[0000]created[0000]Persona[0000]will{SAUT}",
-    "fr": "Parfois,[0000]un[0000]Persona[0000]nouveau-né{SAUT}",
+    "fr": "Parfois,[0000]une[0000]Persona[0000]naissante{SAUT}",
     "max": 32
   },
   {
@@ -116,7 +116,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2CFBB4",
     "en": "seek[0000]to[0000]create[0000]powerful[0000]Personas.{ATTENTE}",
-    "fr": "visez[0000]des[0000]Personae[0000]puissants.{ATTENTE}",
+    "fr": "visez[0000]de[0000]puissantes[0000]Personae.{ATTENTE}",
     "max": 29
   },
   {
@@ -158,7 +158,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2CFDB6",
     "en": "Know[0000]also[0000]that[0000]the[0000]number[0000]of[0000]skills[0000]a{SAUT}",
-    "fr": "Sachez[0000]que[0000]les[0000]dons[0000]d'un{SAUT}",
+    "fr": "Sachez[0000]que[0000]les[0000]dons[0000]d'une{SAUT}",
     "max": 30
   },
   {
@@ -272,13 +272,13 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D033E",
     "en": "like[0000]orders[0000]makes[0000]for[0000]a[0000]stronger[0000]Persona.{ATTENTE}",
-    "fr": "semblables[0000]donnent[0000]un[0000]Persona[0000]plus[0000]fort.{ATTENTE}",
+    "fr": "semblables:[0000]une[0000]Persona[0000]plus[0000]forte.{ATTENTE}",
     "max": 35
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2D03A0",
     "en": "Whereas[0000]fusing[0000]incompatible[0000]orders[0000]will{SAUT}",
-    "fr": "Deux[0000]ordres[0000]incompatibles[0000]donnent[0000]un{SAUT}",
+    "fr": "Deux[0000]ordres[0000]incompatibles:[0000]une{SAUT}",
     "max": 35
   },
   {
@@ -386,13 +386,13 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D08D2",
     "en": "Guided[0000]Fusion[0000]makes[0000]it[0000]easy[0000]to[0000]create{SAUT}",
-    "fr": "La[0000]fusion[0000]guidée[0000]mène[0000]aisément[0000]au{SAUT}",
+    "fr": "La[0000]fusion[0000]guidée[0000]mène[0000]vite[0000]à[0000]la{SAUT}",
     "max": 31
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2D091E",
     "en": "the[0000]Persona[0000]you[0000]seek...{ATTENTE}",
-    "fr": "Persona[0000]voulu...{ATTENTE}",
+    "fr": "Persona[0000]voulue...{ATTENTE}",
     "max": 20
   },
   {
@@ -542,7 +542,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D106C",
     "en": "giving[0000]life[0000]to[0000]a[0000]new[0000]Persona.{ATTENTE}",
-    "fr": "un[0000]Persona[0000]nouveau.{ATTENTE}",
+    "fr": "une[0000]Persona[0000]nouvelle.{ATTENTE}",
     "max": 24
   },
   {
@@ -572,19 +572,19 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D11FC",
     "en": "Such[0000]Personas[0000]would[0000]refuse[0000]to[0000]obey[0000]you{SAUT}",
-    "fr": "De[0000]tels[0000]Personae[0000]désobéiraient[0000]et{SAUT}",
+    "fr": "Elles[0000]vous[0000]désobéiraient[0000]et{SAUT}",
     "max": 32
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2D124A",
     "en": "and[0000]be[0000]very[0000]dangerous.{ATTENTE}",
-    "fr": "seraient[0000]dangereux.{ATTENTE}",
+    "fr": "seraient[0000]un[0000]danger.{ATTENTE}",
     "max": 19
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2D1286",
     "en": "You[0000]also[0000]cannot[0000]create[0000]a[0000]Persona[0000]that{SAUT}",
-    "fr": "Vous[0000]ne[0000]pouvez[0000]créer[0000]un[0000]Persona[0000]dont{SAUT}",
+    "fr": "Je[0000]ne[0000]puis[0000]en[0000]créer[0000]une[0000]dont{SAUT}",
     "max": 31
   },
   {

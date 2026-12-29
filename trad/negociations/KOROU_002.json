@@ -72,7 +72,7 @@
   {
     "id": "KOROU.BIN:text:0115",
     "en": "  Wh-What the!? You're tryin' to shake me{SAUT}down...[FFFD][71FF][F500]  Hohoho! Thanks for takin' the time to{SAUT}entertain an old man.[FFFD][72FF][F500]  You're an excellent magician! You should{SAUT}come down to my retirement home, they'd{SAUT}love ya there!(*RESPONSE*)",
-    "fr": "  Qu-Quoi donc!? Tu essaies de me{SAUT}secouer...[FFFD][71FF][F500]  Hohoho! Merci d'avoir pris le temps{SAUT}de distraire un vieux.[FFFD][72FF][F500]  Tu es un excellent magicien! Tu devrais{SAUT}passer à ma maison de retraite, ils{SAUT}t'adoreraient là-bas!(*RESPONSE*)"
+    "fr": "  Qu-Quoi donc!?{SAUT}Tu essaies de me secouer...[FFFD][71FF][F500]  Hohoho! Merci d'avoir pris le temps{SAUT}de distraire un vieux.[FFFD][72FF][F500]  Tu es un excellent magicien! Tu devrais{SAUT}passer à ma maison de retraite, ils{SAUT}t'adoreraient là-bas!(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0116",
@@ -92,7 +92,7 @@
   {
     "id": "KOROU.BIN:text:0119",
     "en": "   Argh! Hush up! I ain't interested in{SAUT}that!(*RESPONSE*)",
-    "fr": "   Argh! Silence! Ça ne m'intéresse{SAUT}pas!(*RESPONSE*)"
+    "fr": "   Argh! Silence!{SAUT}Ça ne m'intéresse pas!(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0120",
@@ -375,7 +375,7 @@
   {
     "id": "KOROU.BIN:text:0178",
     "en": "  I ain't got no interest in tasteless{SAUT}crap like that! Go talk to some other{SAUT}demon!(*RESPONSE*)",
-    "fr": "  Ces saletés sans goût ne m'intéressent{SAUT}pas! Va parler à un autre{SAUT}démon!(*RESPONSE*)"
+    "fr": "  Ces saletés sans goût?{SAUT}Ça ne m'intéresse pas!{SAUT}Va parler à un autre démon!(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0179",

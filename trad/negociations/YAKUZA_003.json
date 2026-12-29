@@ -67,7 +67,7 @@
   {
     "id": "YAKUZA.BIN:text:0222",
     "en": "  That's pretty weak stuff. But I guess{SAUT}building a foundation is important, so{SAUT}keep at it.(*RESPONSE*)",
-    "fr": "C'est plutôt faible. Mais bâtir des{SAUT}bases, c'est important, alors{SAUT}continue.(*RESPONSE*)"
+    "fr": "C'est plutôt faible.{SAUT}Mais bâtir des bases,{SAUT}c'est important, alors continue.(*RESPONSE*)"
   },
   {
     "id": "YAKUZA.BIN:text:0223",
@@ -203,7 +203,7 @@
   {
     "id": "YAKUZA.BIN:text:0250",
     "en": "  I thought you were dead... This ain't{SAUT}real...(*RESPONSE*)",
-    "fr": "Je te croyais mort... C'est pas{SAUT}réel...(*RESPONSE*)",
+    "fr": "Je te croyais mort...{SAUT}C'est pas réel...(*RESPONSE*)",
     "_occurrences": 2
   },
   {

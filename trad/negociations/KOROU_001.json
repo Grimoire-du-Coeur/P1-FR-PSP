@@ -38,7 +38,7 @@
   {
     "id": "KOROU.BIN:text:0007",
     "en": "You're sure into strange things... What{SAUT}good you think an old man like me can{SAUT}do for ya?[FFFD][06FF][F500] I just want to live in peace! Please,{SAUT}leave me be!(*RESPONSE*)",
-    "fr": "T'as de drôles de goûts... Qu'est-ce{SAUT}qu'un vieux comme moi pourrait bien{SAUT}faire pour toi?[FFFD][06FF][F500] Je veux juste la paix! Laisse-moi{SAUT}tranquille!(*RESPONSE*)"
+    "fr": "T'as de drôles de goûts... Qu'est-ce{SAUT}qu'un vieux comme moi pourrait bien{SAUT}faire pour toi?[FFFD][06FF][F500] Je veux juste la paix!{SAUT}Laisse-moi tranquille!(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0008",
@@ -88,7 +88,7 @@
   {
     "id": "KOROU.BIN:text:0017",
     "en": "Hm... You're... quite a looker, you{SAUT}are...[FFFD][0FFF][F500]   Human girl... Whaddaya think you're{SAUT}gonna get outta bein' on my good side?[FFFD][10FF][F500]   You're waggin' your tail now... But{SAUT}sometimes a dog bites the hand that{SAUT}feeds it...(*RESPONSE*)",
-    "fr": "Hm... T'es... plutôt jolie, toi...{SAUT}vraiment...[FFFD][0FFF][F500]   Petite humaine... Qu'est-ce que tu{SAUT}crois gagner à m'avoir à la bonne?[FFFD][10FF][F500]   Tu remues la queue... Mais parfois{SAUT}le chien mord la main{SAUT}qui le nourrit...(*RESPONSE*)"
+    "fr": "Hm... T'es... plutôt jolie,{SAUT}toi... vraiment...[FFFD][0FFF][F500]   Petite humaine... Qu'est-ce que tu{SAUT}crois gagner à m'avoir à la bonne?[FFFD][10FF][F500]   Tu remues la queue... Mais parfois{SAUT}le chien mord la main{SAUT}qui le nourrit...(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0018",
@@ -353,7 +353,7 @@
   {
     "id": "KOROU.BIN:text:0071",
     "en": "I hate this song... It brings back bad{SAUT}memories...[FFFD][49FF][F500]   Oooh! That there's a beautiful voice!{SAUT}You take good care of it, y'hear?(*RESPONSE*)",
-    "fr": "Je hais ce chant... Ça remue de mauvais{SAUT}souvenirs...[FFFD][49FF][F500]   Oooh! Voilà une belle voix!{SAUT}Prends-en bien soin, tu m'entends?(*RESPONSE*)"
+    "fr": "Je hais ce chant...{SAUT}Ça remue de mauvais souvenirs...[FFFD][49FF][F500]   Oooh! Voilà une belle voix!{SAUT}Prends-en bien soin, tu m'entends?(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0072",
@@ -378,7 +378,7 @@
   {
     "id": "KOROU.BIN:text:0076",
     "en": "You're sure into strange things... What{SAUT}good you think an old man like me can{SAUT}do for ya?[FFFD][4EFF][F500] I just want to live in peace! Please,{SAUT}leave me be!(*RESPONSE*)",
-    "fr": "T'as de drôles de goûts... Qu'est-ce{SAUT}qu'un vieux comme moi pourrait bien{SAUT}faire pour toi?[FFFD][4EFF][F500] Je veux juste la paix! Laisse-moi{SAUT}tranquille!(*RESPONSE*)"
+    "fr": "T'as de drôles de goûts... Qu'est-ce{SAUT}qu'un vieux comme moi pourrait bien{SAUT}faire pour toi?[FFFD][4EFF][F500] Je veux juste la paix!{SAUT}Laisse-moi tranquille!(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0077",

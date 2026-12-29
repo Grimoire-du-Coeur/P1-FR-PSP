@@ -18,14 +18,14 @@
     "locuteur": "Maki",
     "en": "Don't come near me! Why...{SAUT}Why did you all come here!?{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "M'approchez pas! Pourquoi...{SAUT}Pourquoi vous êtes tous venus ici!?{ATTENTE}"
+    "fr": "N'approchez pas! Pourquoi...{SAUT}Pourquoi êtes-vous tous venus ici!?{ATTENTE}"
   },
   {
     "id": "E0.BIN:162:0003",
     "locuteur": "Maki",
     "en": "Don't you know what kind of girl I am?{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "Tu sais quel genre de fille je suis?{ATTENTE}"
+    "fr": "Vous savez quel genre de fille je suis?{ATTENTE}"
   },
   {
     "id": "E0.BIN:162:0004",
@@ -67,7 +67,7 @@
     "locuteur": "Maki",
     "en": "I don't want pity. It just makes me more{SAUT}miserable... I deserve to die!{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "Je veux pas de pitié. Ça me rend plus{SAUT}misérable... Je mérite de mourir!{ATTENTE}"
+    "fr": "Je ne veux pas de pitié. Ça me rend{SAUT}plus misérable... Je mérite de mourir!{ATTENTE}"
   },
   {
     "id": "E0.BIN:162:0010",
@@ -195,7 +195,7 @@
     "locuteur": "Nanjo",
     "en": "Now let's get back. We still have to{SAUT}rescue Maki on our own.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Rentrons. On doit encore{SAUT}sauver Maki nous-mêmes.{ATTENTE}"
+    "fr": "Rentrons. Nous devons encore{SAUT}sauver Maki nous-mêmes.{ATTENTE}"
   },
   {
     "id": "E0.BIN:162:0030",
@@ -454,14 +454,14 @@
     "locuteur": "Mysterious butterfly",
     "en": "Young man, only two may enter the{SAUT}cavern. Are you fully prepared?{ATTENTE}",
     "locuteur_fr": "Papillon mystérieux",
-    "fr": "Jeune homme, deux peuvent entrer{SAUT}dans la grotte. Es-tu bien prêt?{ATTENTE}"
+    "fr": "Jeune homme, deux peuvent entrer{SAUT}dans la grotte. Êtes-vous bien prêt?{ATTENTE}"
   },
   {
     "id": "E0.BIN:177:0001",
     "locuteur": "Mysterious butterfly",
     "en": "Are you fully stocked with the{SAUT}weapons and items you require?{ATTENTE}",
     "locuteur_fr": "Papillon mystérieux",
-    "fr": "As-tu fait le plein d'armes{SAUT}et des objets requis?{ATTENTE}"
+    "fr": "Avez-vous fait le plein d'armes{SAUT}et des objets requis?{ATTENTE}"
   },
   {
     "id": "E0.BIN:177:0002",
@@ -489,28 +489,28 @@
     "locuteur": "Mysterious butterfly",
     "en": "Are you ready now?{ATTENTE}",
     "locuteur_fr": "Papillon mystérieux",
-    "fr": "Es-tu prêt?{ATTENTE}"
+    "fr": "Êtes-vous prêt?{ATTENTE}"
   },
   {
     "id": "E0.BIN:177:0006",
     "locuteur": "Mysterious butterfly",
     "en": "Would you like to go elsewhere?{SAUT}Then rejoin your comrades.{ATTENTE}",
     "locuteur_fr": "Papillon mystérieux",
-    "fr": "Veux-tu aller ailleurs?{SAUT}Alors rejoins tes camarades.{ATTENTE}"
+    "fr": "Voulez-vous aller ailleurs?{SAUT}Rejoignez donc vos camarades.{ATTENTE}"
   },
   {
     "id": "E0.BIN:177:0007",
     "locuteur": "Mysterious butterfly",
     "en": "Will you rejoin your comrades?{ATTENTE}",
     "locuteur_fr": "Papillon mystérieux",
-    "fr": "Veux-tu rejoindre tes amis?{ATTENTE}"
+    "fr": "Voulez-vous rejoindre vos amis?{ATTENTE}"
   },
   {
     "id": "E0.BIN:177:0008",
     "locuteur": "Mysterious butterfly",
     "en": "Return when you are ready.{ATTENTE}",
     "locuteur_fr": "Papillon mystérieux",
-    "fr": "Reviens quand tu es prêt.{ATTENTE}"
+    "fr": "Revenez quand vous serez prêt.{ATTENTE}"
   },
   {
     "id": "E0.BIN:177:0009",
@@ -531,14 +531,14 @@
     "locuteur": "Nanjo",
     "en": "We'll be waiting here. Don't take any{SAUT}silly risks.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "On attend ici. Ne prenez pas de{SAUT}risques idiots.{ATTENTE}"
+    "fr": "Nous attendons ici. Pas de{SAUT}risques idiots.{ATTENTE}"
   },
   {
     "id": "E0.BIN:177:0012",
     "locuteur": "Maki",
     "en": "Then we'll be off.{SAUT}Let's go, (*APELLIDO_HEROE*)!{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "Alors on y va.{SAUT}Allons-y, (*APELLIDO_HEROE*)!{ATTENTE}"
+    "fr": "Bon, on y va.{SAUT}Viens, (*APELLIDO_HEROE*)!{ATTENTE}"
   },
   {
     "id": "E0.BIN:177:0013",
@@ -616,7 +616,7 @@
     "locuteur": "Maki",
     "en": "I'm happy not to be alone... Having you{SAUT}and the others all here with me...!{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "Contente de pas être seule... Vous avoir{SAUT}tous ici avec moi...!{ATTENTE}"
+    "fr": "Contente de ne pas être seule... Vous{SAUT}avoir tous ici avec moi...!{ATTENTE}"
   },
   {
     "id": "E0.BIN:177:0024",

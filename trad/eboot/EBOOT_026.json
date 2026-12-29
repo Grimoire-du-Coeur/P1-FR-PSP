@@ -237,7 +237,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29D004",
     "en": "Shut up! {PAUSE}[1000]That's our line!{ATTENTE}",
-    "fr": "Tais-toi! {PAUSE}[1000]Notre réplique!{ATTENTE}",
+    "fr": "Tais-toi! {PAUSE}[1000]Et toi, prêt?{ATTENTE}",
     "max": 25
   },
   {
@@ -315,7 +315,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29D3AC",
     "en": "I hate to do this, but we have no choice!{ATTENTE}",
-    "fr": "Ça me navre, mais on a pas le choix!{ATTENTE}",
+    "fr": "Navrant, mais nous n'avons pas le choix!{ATTENTE}",
     "max": 41
   },
   {
@@ -558,7 +558,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29DD7A",
     "en": "You're going nowhere!{ATTENTE}",
-    "fr": "Tu n'iras nulle part!{ATTENTE}",
+    "fr": "Vous ne fuirez pas!{ATTENTE}",
     "max": 21
   },
   {

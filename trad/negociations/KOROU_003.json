@@ -357,7 +357,7 @@
   {
     "id": "KOROU.BIN:text:0275",
     "en": "  Hey! You're comin' up short! Lyin' never{SAUT}pays!(*RESPONSE*)",
-    "fr": "  Hé! Il en manque! Mentir ne paie{SAUT}jamais!(*RESPONSE*)"
+    "fr": "  Hé! Il en manque!{SAUT}Mentir ne paie jamais!(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0276",
@@ -387,7 +387,7 @@
   {
     "id": "KOROU.BIN:text:0281",
     "en": "   Hey! You're comin' up short! Lyin' never{SAUT}pays!(*RESPONSE*)",
-    "fr": "   Hé! Il en manque! Mentir ne paie{SAUT}jamais!(*RESPONSE*)"
+    "fr": "   Hé! Il en manque!{SAUT}Mentir ne paie jamais!(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0282",

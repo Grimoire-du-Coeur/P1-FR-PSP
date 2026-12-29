@@ -365,7 +365,7 @@
     "locuteur": "Female student",
     "en": "Tons of demons will invade and we'll all{SAUT}be tortured to death!{ATTENTE}",
     "locuteur_fr": "Élève",
-    "fr": "Des tonnes de démons vont envahir et on{SAUT}sera tous torturés à mort!{ATTENTE}"
+    "fr": "Des tonnes de démons vont débarquer et{SAUT}on sera tous torturés à mort!{ATTENTE}"
   },
   {
     "id": "E3.BIN:007:0003",
@@ -662,7 +662,7 @@
   {
     "id": "E3.BIN:009:0024",
     "en": "{FERME}> You have (*UNK_1A*)[8200] Metal Cards.{ATTENTE}",
-    "fr": "{FERME}> Tu as (*UNK_1A*)[8200] Cartes en métal.{ATTENTE}"
+    "fr": "{FERME}> Vous avez (*UNK_1A*)[8200] Cartes en métal.{ATTENTE}"
   },
   {
     "id": "E3.BIN:009:0067",

@@ -57,14 +57,14 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2C7506",
     "en": "[0000](*TEXTBOX_PARAM*)[0700]【R[0000]button[0000]functions】(*TEXTBOX_PARAM*)[0000]{ATTENTE}",
-    "fr": "(*TEXTBOX_PARAM*)[0700]【Fonctions[0000]du[0000]R】(*TEXTBOX_PARAM*){ATTENTE}",
+    "fr": "(*TEXTBOX_PARAM*)[0700]【Fonctions[0000]du[0000]R】(*TEXTBOX_PARAM*)[0000]{ATTENTE}",
     "max": 18,
     "_occurrences": 3
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2C753A",
     "en": "{PAGE}(*TEXTBOX_PARAM*)[0700]【Before[0000]starting】(*TEXTBOX_PARAM*)[0000]{SAUT}",
-    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【Avant[0000]de[0000]jouer】(*TEXTBOX_PARAM*){SAUT}",
+    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【Avant[0000]de[0000]jouer】(*TEXTBOX_PARAM*)[0000]{SAUT}",
     "max": 16,
     "_occurrences": 28
   },
@@ -78,7 +78,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2C75BC",
     "en": "{PAGE}(*TEXTBOX_PARAM*)[0700]【During[0000]normal[0000]play】(*TEXTBOX_PARAM*)[0000]{SAUT}",
-    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【En[0000]jeu[0000]normal】(*TEXTBOX_PARAM*){SAUT}",
+    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【En[0000]jeu[0000]normal】(*TEXTBOX_PARAM*)[0000]{SAUT}",
     "max": 18,
     "_occurrences": 14
   },
@@ -92,21 +92,21 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2C7604",
     "en": "{PAGE}(*TEXTBOX_PARAM*)[0700]【After[0000]winning】(*TEXTBOX_PARAM*)[0000]{SAUT}",
-    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【Après[0000]un[0000]gain】(*TEXTBOX_PARAM*){SAUT}",
+    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【Après[0000]un[0000]gain】(*TEXTBOX_PARAM*)[0000]{SAUT}",
     "max": 14,
     "_occurrences": 7
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2C7642",
     "en": "{PAGE}(*TEXTBOX_PARAM*)[0700]【After[0000]winning[0000]the[0000]Extra[0000]Game】(*TEXTBOX_PARAM*)[0000]{SAUT}",
-    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【Après[0000]le[0000]bonus[0000]gagné】(*TEXTBOX_PARAM*){SAUT}",
+    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【Après[0000]le[0000]bonus[0000]gagné】(*TEXTBOX_PARAM*)[0000]{SAUT}",
     "max": 26,
     "_occurrences": 7
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2C769E",
     "en": "{PAGE}(*TEXTBOX_PARAM*)[0700]【L[0000]button[0000]functions】(*TEXTBOX_PARAM*)[0000]{ATTENTE}",
-    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【Fonctions[0000]du[0000]L】(*TEXTBOX_PARAM*){ATTENTE}",
+    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【Fonctions[0000]du[0000]L】(*TEXTBOX_PARAM*)[0000]{ATTENTE}",
     "max": 18,
     "_occurrences": 5
   },
@@ -120,7 +120,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2C7834",
     "en": "{PAGE}(*TEXTBOX_PARAM*)[0700]【Directional[0000]button[0000]functions】(*TEXTBOX_PARAM*)[0000]{ATTENTE}",
-    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【Fonctions[0000]de[0000]la[0000]croix】(*TEXTBOX_PARAM*){ATTENTE}",
+    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【Fonctions[0000]de[0000]la[0000]croix】(*TEXTBOX_PARAM*)[0000]{ATTENTE}",
     "max": 28,
     "_occurrences": 5
   },
@@ -140,7 +140,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2C79F8",
     "en": "(*TEXTBOX_PARAM*)[0700]【△[0000]button[0000]functions】(*TEXTBOX_PARAM*)[0000]{ATTENTE}",
-    "fr": "(*TEXTBOX_PARAM*)[0700]【Fonctions[0000]du[0000]△】(*TEXTBOX_PARAM*){ATTENTE}",
+    "fr": "(*TEXTBOX_PARAM*)[0700]【Fonctions[0000]du[0000]△】(*TEXTBOX_PARAM*)[0000]{ATTENTE}",
     "max": 18,
     "_occurrences": 2
   },
@@ -154,7 +154,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2C7B7A",
     "en": "{PAGE}(*TEXTBOX_PARAM*)[0700]【□[0000]button[0000]functions】(*TEXTBOX_PARAM*)[0000]{ATTENTE}",
-    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【Fonctions[0000]du[0000]□】(*TEXTBOX_PARAM*){ATTENTE}",
+    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【Fonctions[0000]du[0000]□】(*TEXTBOX_PARAM*)[0000]{ATTENTE}",
     "max": 18,
     "_occurrences": 5
   },
@@ -175,7 +175,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2C7D14",
     "en": "(*TEXTBOX_PARAM*)[0700]【×[0000]button[0000]functions】(*TEXTBOX_PARAM*)[0000]{ATTENTE}",
-    "fr": "(*TEXTBOX_PARAM*)[0700]【Fonctions[0000]du[0000]×】(*TEXTBOX_PARAM*){ATTENTE}",
+    "fr": "(*TEXTBOX_PARAM*)[0700]【Fonctions[0000]du[0000]×】(*TEXTBOX_PARAM*)[0000]{ATTENTE}",
     "max": 18,
     "_occurrences": 5
   },
@@ -200,7 +200,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2C7EBC",
     "en": "{PAGE}(*TEXTBOX_PARAM*)[0700]【○[0000]button[0000]functions】(*TEXTBOX_PARAM*)[0000]{ATTENTE}",
-    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【Fonctions[0000]du[0000]○】(*TEXTBOX_PARAM*){ATTENTE}",
+    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【Fonctions[0000]du[0000]○】(*TEXTBOX_PARAM*)[0000]{ATTENTE}",
     "max": 18,
     "_occurrences": 5
   },
@@ -439,7 +439,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2C89A8",
     "en": "{PAGE}(*TEXTBOX_PARAM*)[0700]【During[0000]play】(*TEXTBOX_PARAM*)[0000]{SAUT}",
-    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【En[0000]jeu】(*TEXTBOX_PARAM*){SAUT}",
+    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【En[0000]jeu】(*TEXTBOX_PARAM*)[0000]{SAUT}",
     "max": 12,
     "_occurrences": 21
   },
@@ -504,7 +504,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2C8E12",
     "en": "{PAGE}(*TEXTBOX_PARAM*)[0700]【△[0000]button[0000]functions】(*TEXTBOX_PARAM*)[0000]{ATTENTE}",
-    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【Fonctions[0000]du[0000]△】(*TEXTBOX_PARAM*){ATTENTE}",
+    "fr": "{PAGE}(*TEXTBOX_PARAM*)[0700]【Fonctions[0000]du[0000]△】(*TEXTBOX_PARAM*)[0000]{ATTENTE}",
     "max": 18,
     "_occurrences": 3
   },

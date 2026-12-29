@@ -251,7 +251,7 @@
   {
     "id": "KYOUKI.BIN:text:0371",
     "en": "What...? Why are you laughing!? Aagh!{SAUT}Whyyyyy!?(*RESPONSE*)",
-    "fr": "Quoi...? Pourquoi tu ris!? Aagh!{SAUT}Pourquoiiii!?(*RESPONSE*)",
+    "fr": "Quoi...? Pourquoi tu ris!?{SAUT}Aagh! Pourquoiiii!?(*RESPONSE*)",
     "_occurrences": 2
   },
   {
@@ -329,7 +329,7 @@
   {
     "id": "KYOUKI.BIN:text:0388",
     "en": " Are you laughing...? This doesn't sound{SAUT}so good...(*RESPONSE*)",
-    "fr": " Tu ris...? Ça sent pas bon,{SAUT}ça...(*RESPONSE*)"
+    "fr": " Tu ris...?{SAUT}Ça sent pas bon, ça...(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0389",

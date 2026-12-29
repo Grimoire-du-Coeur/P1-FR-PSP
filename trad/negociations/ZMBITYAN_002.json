@@ -217,7 +217,7 @@
   {
     "id": "ZMBITYAN.BIN:text:0155",
     "en": "Something's kinda off... It feels{SAUT}sketchy...(*RESPONSE*)",
-    "fr": "Y a un truc qui cloche... C'est{SAUT}louche...(*RESPONSE*)"
+    "fr": "Y a un truc qui cloche...{SAUT}C'est louche...(*RESPONSE*)"
   },
   {
     "id": "ZMBITYAN.BIN:text:0156",
@@ -297,7 +297,7 @@
   {
     "id": "ZMBITYAN.BIN:text:0171",
     "en": "   I'm getting the chills... I wanna go{SAUT}somewhere else...(*OPTION*)",
-    "fr": "J'ai des frissons... Je veux aller{SAUT}ailleurs...(*OPTION*)"
+    "fr": "J'ai des frissons...{SAUT}Je veux aller ailleurs...(*OPTION*)"
   },
   {
     "id": "ZMBITYAN.BIN:text:0172",

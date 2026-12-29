@@ -4,7 +4,7 @@
     "locuteur": "Maki",
     "en": "Urgh... I don't feel so good...{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "Urgh... Je me sens pas bien...{ATTENTE}"
+    "fr": "Urgh... Je ne me sens pas bien...{ATTENTE}"
   },
   {
     "id": "E0.BIN:144:0001",
@@ -270,7 +270,7 @@
     "locuteur": "Elly",
     "en": "Wait!{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Stop!{ATTENTE}"
+    "fr": "Attendez!{ATTENTE}"
   },
   {
     "id": "E0.BIN:144:0039",

@@ -173,7 +173,7 @@
   {
     "id": "KYOUKI.BIN:text:0139",
     "en": "  I could help you, but there's nothing{SAUT}in it for me...(*RESPONSE*)",
-    "fr": "  J'pourrais t'aider, mais j'y gagne{SAUT}rien...(*RESPONSE*)"
+    "fr": "  J'pourrais t'aider,{SAUT}mais j'y gagne rien...(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0140",
@@ -318,7 +318,7 @@
   {
     "id": "KYOUKI.BIN:text:0168",
     "en": " I'm jealous... You've got nerves of{SAUT}steel...(*RESPONSE*)",
-    "fr": " J'suis jaloux... T'as des nerfs{SAUT}d'acier...(*RESPONSE*)"
+    "fr": " J'suis jaloux...{SAUT}T'as des nerfs d'acier...(*RESPONSE*)"
   },
   {
     "id": "KYOUKI.BIN:text:0169",

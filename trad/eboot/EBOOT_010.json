@@ -2,7 +2,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D300E",
     "en": "higher[0000]than[0000]the[0000]user's[0000]Persona[0000]Level.{ATTENTE}",
-    "fr": "supérieur[0000]au[0000]niveau[0000]de[0000]Persona.{ATTENTE}",
+    "fr": "au-dessus[0000]du[0000]niveau[0000]de[0000]Persona.{ATTENTE}",
     "max": 32
   },
   {
@@ -32,7 +32,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D3184",
     "en": "Various[0000]assumed[0000]Personas[0000]grant[0000]various{SAUT}",
-    "fr": "Les[0000]Personae[0000]endossés[0000]donnent[0000]d'autres{SAUT}",
+    "fr": "En[0000]endosser[0000]une[0000]donne[0000]d'autres{SAUT}",
     "max": 34
   },
   {
@@ -44,7 +44,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D31F6",
     "en": "Without[0000]the[0000]power[0000]of[0000]Persona,[0000]you[0000]are{SAUT}",
-    "fr": "Sans[0000]le[0000]pouvoir[0000]du[0000]Persona,[0000]vous{SAUT}",
+    "fr": "Sans[0000]ce[0000]pouvoir,[0000]vous{SAUT}",
     "max": 31
   },
   {
@@ -80,7 +80,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D33E0",
     "en": "But[0000]by[0000]taking[0000]on[0000]a[0000]Persona,[0000]your[0000]defense{SAUT}",
-    "fr": "Mais[0000]en[0000]endossant[0000]un[0000]Persona,[0000]votre{SAUT}",
+    "fr": "Mais[0000]avec[0000]une[0000]Persona,[0000]votre{SAUT}",
     "max": 33
   },
   {
@@ -92,25 +92,25 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D3492",
     "en": "For[0000]some,[0000]it[0000]may[0000]also[0000]confer[0000]strength,{SAUT}",
-    "fr": "Pour[0000]certains,[0000]il[0000]donne[0000]la[0000]force,{SAUT}",
+    "fr": "À[0000]certains,[0000]elle[0000]donne[0000]la[0000]force,{SAUT}",
     "max": 32
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2D34E0",
     "en": "or[0000]increase[0000]luck[0000]for[0000]others.{ATTENTE}",
-    "fr": "pour[0000]d'autres,[0000]la[0000]chance.{ATTENTE}",
+    "fr": "à[0000]d'autres,[0000]la[0000]chance.{ATTENTE}",
     "max": 24
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2D3528",
     "en": "This,[0000]too,[0000]is[0000]the[0000]power[0000]of[0000]Persona.{ATTENTE}",
-    "fr": "C'est[0000]aussi[0000]le[0000]pouvoir[0000]du[0000]Persona.{ATTENTE}",
+    "fr": "C'est[0000]aussi[0000]là[0000]leur[0000]pouvoir.{ATTENTE}",
     "max": 29
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2D357E",
     "en": "Though[0000]they[0000]are[0000]called[0000]Personas,[0000]each{SAUT}",
-    "fr": "On[0000]les[0000]nomme[0000]Personae,[0000]mais[0000]chacun{SAUT}",
+    "fr": "On[0000]dit[0000]\"Personae\",[0000]mais[0000]chacune{SAUT}",
     "max": 32
   },
   {
@@ -146,7 +146,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D371C",
     "en": "Taking[0000]on[0000]Personas{FERME}",
-    "fr": "Porter[0000]un[0000]Persona{FERME}",
+    "fr": "Endosser[0000]Persona{FERME}",
     "max": 16
   },
   {
@@ -176,25 +176,25 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D386E",
     "en": "Of[0000]the[0000]three,[0000]only[0000]one[0000]can[0000]be[0000]actively{SAUT}",
-    "fr": "Sur[0000]les[0000]trois,[0000]un[0000]seul[0000]peut[0000]être{SAUT}",
+    "fr": "Sur[0000]trois,[0000]une[0000]seule[0000]peut[0000]être{SAUT}",
     "max": 31
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2D38BC",
     "en": "invoked[0000]during[0000]battle.{ATTENTE}",
-    "fr": "invoqué[0000]au[0000]combat.{ATTENTE}",
+    "fr": "invoquée[0000]au[0000]combat.{ATTENTE}",
     "max": 20
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2D38F8",
     "en": "To[0000]invoke[0000]a[0000]Persona[0000]is[0000]to[0000]summon[0000]it{SAUT}",
-    "fr": "Invoquer[0000]un[0000]Persona[0000]revient[0000]à[0000]le{SAUT}",
+    "fr": "Invoquer,[0000]c'est[0000]appeler[0000]une{SAUT}",
     "max": 28
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2D3940",
     "en": "in[0000]combat.{ATTENTE}",
-    "fr": "appeler.{ATTENTE}",
+    "fr": "Persona.{ATTENTE}",
     "max": 9
   },
   {
@@ -218,7 +218,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D3A32",
     "en": "assumed[0000]at[0000]any[0000]time[0000]during[0000]battle.{ATTENTE}",
-    "fr": "être[0000]endossés[0000]en[0000]plein[0000]combat.{ATTENTE}",
+    "fr": "être[0000]endossées[0000]en[0000]combat.{ATTENTE}",
     "max": 29
   },
   {
@@ -308,7 +308,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D4B5A",
     "en": "delete[0000]this[0000]Persona?{ATTENTE}",
-    "fr": "effacer[0000]ce[0000]Persona?{ATTENTE}",
+    "fr": "vous[0000]en[0000]défaire?{ATTENTE}",
     "max": 18
   },
   {
@@ -326,13 +326,13 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D4C18",
     "en": "You[0000]already[0000]have[0000]this[0000]Persona.{ATTENTE}",
-    "fr": "Vous[0000]avez[0000]déjà[0000]ce[0000]Persona.{ATTENTE}",
+    "fr": "Vous[0000]l'avez[0000]déjà.{ATTENTE}",
     "max": 26
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2D4C64",
     "en": "Is[0000]this[0000]the[0000]Persona[0000]you'd[0000]like?{ATTENTE}",
-    "fr": "Ce[0000]Persona[0000]vous[0000]convient?{ATTENTE}",
+    "fr": "Celle-ci[0000]vous[0000]convient?{ATTENTE}",
     "max": 26
   },
   {
@@ -344,7 +344,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D4CF8",
     "en": "low[0000]to[0000]create[0000]this[0000]Persona...{ATTENTE}",
-    "fr": "bas[0000]pour[0000]créer[0000]ce[0000]Persona...{ATTENTE}",
+    "fr": "bas[0000]pour[0000]la[0000]créer...{ATTENTE}",
     "max": 25
   },
   {
@@ -368,7 +368,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D61D2",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]Clerk{SAUT}",
-    "fr": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]Vendeur{SAUT}",
+    "fr": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]Vendeuse{SAUT}",
     "max": 5
   },
   {

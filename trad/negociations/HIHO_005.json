@@ -34,7 +34,7 @@
   {
     "id": "HIHO.BIN:text:0476",
     "en": "Oh, I'm sorry, ho. Did I mispronounce{SAUT}it...?(*RESPONSE*)",
-    "fr": "Oh, pardon, ho. J'ai mal{SAUT}prononcé...?(*RESPONSE*)"
+    "fr": "Oh, pardon, ho.{SAUT}J'ai mal prononcé...?(*RESPONSE*)"
   },
   {
     "id": "HIHO.BIN:text:0479",
@@ -49,7 +49,7 @@
   {
     "id": "HIHO.BIN:text:0481",
     "en": "   Huh!? You're okay with just tea, ho!?{SAUT}I was a fool for hee-hoping... This sucks,{SAUT}ho!(*RESPONSE*)",
-    "fr": "Hein!? Juste un thé, ça te va, ho!?{SAUT}J'ai été bête d'hi-espérer... C'est nul,{SAUT}ho!(*RESPONSE*)"
+    "fr": "Hein!? Juste un thé, ça te va, ho!?{SAUT}J'ai été bête d'hi-espérer...{SAUT}C'est nul, ho!(*RESPONSE*)"
   },
   {
     "id": "HIHO.BIN:text:0484",
@@ -114,7 +114,7 @@
   {
     "id": "HIHO.BIN:text:0496",
     "en": " H-Ho? You were serious...? I'm sorry,{SAUT}hee-ho...(*RESPONSE*)",
-    "fr": "H-Ho? T'étais sérieuse...? Pardon,{SAUT}hi-ho...(*RESPONSE*)"
+    "fr": "H-Ho? T'étais sérieuse...?{SAUT}Pardon, hi-ho...(*RESPONSE*)"
   },
   {
     "id": "HIHO.BIN:text:0497",
@@ -166,7 +166,7 @@
   {
     "id": "HIHO.BIN:text:0515",
     "en": " N-No... There's nothing I can do about{SAUT}it then, ho...(*RESPONSE*)",
-    "fr": "N-Non... Alors j'y peux rien,{SAUT}ho...(*RESPONSE*)",
+    "fr": "N-Non...{SAUT}Alors j'y peux rien, ho...(*RESPONSE*)",
     "_occurrences": 2
   },
   {
@@ -195,7 +195,7 @@
   {
     "id": "HIHO.BIN:text:0521",
     "en": "  Is my nose malfunctioning, ho? No,{SAUT}that can't be...(*RESPONSE*)",
-    "fr": "Mon nez déraille, ho? Non,{SAUT}impossible...(*RESPONSE*)"
+    "fr": "Mon nez déraille, ho?{SAUT}Non, impossible...(*RESPONSE*)"
   },
   {
     "id": "HIHO.BIN:text:0523",
@@ -387,7 +387,7 @@
   {
     "id": "HIHO.BIN:text:0584",
     "en": " Treasure...? You mean... like...{SAUT}buried treasure, ho!? Let me hee-help{SAUT}you, ho!(*RESPONSE*)",
-    "fr": "Un trésor...? Genre... un trésor{SAUT}enfoui, ho!? Laisse-moi t'hi-aider,{SAUT}ho!(*RESPONSE*)"
+    "fr": "Un trésor...? Genre...{SAUT}un trésor enfoui, ho!?{SAUT}Laisse-moi t'hi-aider, ho!(*RESPONSE*)"
   },
   {
     "id": "HIHO.BIN:text:0585",
@@ -407,12 +407,12 @@
   {
     "id": "HIHO.BIN:text:0588",
     "en": "You got scared! You're totally yell-ho!{SAUT}Hee-ho!(*RESPONSE*)",
-    "fr": "T'as eu peur! T'es trop trouill-ho!{SAUT}Hi-ho!(*RESPONSE*)"
+    "fr": "T'as eu peur!{SAUT}T'es trop trouill-ho! Hi-ho!(*RESPONSE*)"
   },
   {
     "id": "HIHO.BIN:text:0589",
     "en": "＊sniiiiiiiiiff＊ I-Is dat ho? I-I'm{SAUT}zahwyy...(*RESPONSE*)",
-    "fr": "＊sniiiiiiiiif＊ A-Ah bon, ho? J-Je suis{SAUT}dézolé...(*RESPONSE*)"
+    "fr": "＊sniiiiiiiiif＊ A-Ah bon, ho?{SAUT}J-Je suis dézolé...(*RESPONSE*)"
   },
   {
     "id": "HIHO.BIN:text:0590",
@@ -477,7 +477,7 @@
   {
     "id": "HIHO.BIN:text:0602",
     "en": "Ho-ho... You're actually afraid of me,{SAUT}ho.(*RESPONSE*)",
-    "fr": "Ho-ho... En fait, t'as peur de moi,{SAUT}ho.(*RESPONSE*)"
+    "fr": "Ho-ho... En fait,{SAUT}t'as peur de moi, ho.(*RESPONSE*)"
   },
   {
     "id": "HIHO.BIN:text:0603",

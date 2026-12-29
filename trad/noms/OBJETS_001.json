@@ -247,7 +247,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_26ADC0",
     "en": "Evil Fire Tablet(*TERMINATOR*)",
-    "fr": "Plaque feu maudite(*TERMINATOR*)",
+    "fr": "Plaque feu maudit(*TERMINATOR*)",
     "max": 19,
     "_fixe": true
   },
@@ -275,7 +275,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_26AEC0",
     "en": "Evil Ice Tablet(*TERMINATOR*)",
-    "fr": "Plaque gel maudite(*TERMINATOR*)",
+    "fr": "Plaque gel maudit(*TERMINATOR*)",
     "max": 19,
     "_fixe": true
   },
@@ -303,7 +303,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_26AFC0",
     "en": "Evil Wind Tablet(*TERMINATOR*)",
-    "fr": "Plaque vent maudite(*TERMINATOR*)",
+    "fr": "Plaque vent maudit(*TERMINATOR*)",
     "max": 19,
     "_fixe": true
   },
@@ -331,7 +331,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_26B0C0",
     "en": "Evil Quake Tablet(*TERMINATOR*)",
-    "fr": "Plaque sol maudite(*TERMINATOR*)",
+    "fr": "Plaque sol maudit(*TERMINATOR*)",
     "max": 19,
     "_fixe": true
   },
@@ -443,14 +443,14 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_26B4C0",
     "en": "Flash Tablet(*TERMINATOR*)",
-    "fr": "Plaque d'éclair(*TERMINATOR*)",
+    "fr": "Plaque éclair(*TERMINATOR*)",
     "max": 19,
     "_fixe": true
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_26B500",
     "en": "Dark Wave Tablet(*TERMINATOR*)",
-    "fr": "Plaque onde sombre(*TERMINATOR*)",
+    "fr": "Plaque d'ombre(*TERMINATOR*)",
     "max": 19,
     "_fixe": true
   },
@@ -506,7 +506,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_26B700",
     "en": "Light Wave Tablet(*TERMINATOR*)",
-    "fr": "Plaque onde claire(*TERMINATOR*)",
+    "fr": "Plaque de lumière(*TERMINATOR*)",
     "max": 19,
     "_fixe": true
   },

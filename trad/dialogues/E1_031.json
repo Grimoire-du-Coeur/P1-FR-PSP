@@ -595,7 +595,7 @@
   {
     "id": "E2.BIN:004:0007",
     "en": "{FERME} (*TEXTBOX_PARAM,0200*)> Kenta Yokouchi (Nickname: Toro){SAUT}His love of food has made him physically{SAUT}strong, but emotionally fragile.(*TEXTBOX_PARAM,0000*){ATTENTE}",
-    "fr": "{FERME} (*TEXTBOX_PARAM,0200*)> Kenta Yokouchi (Surnom : Toro){SAUT}Son amour de la nourriture l'a rendu{SAUT}fort de corps, mais fragile de coeur.(*TEXTBOX_PARAM,0000*){ATTENTE}"
+    "fr": "{FERME} (*TEXTBOX_PARAM,0200*)> Kenta Yokouchi (Surnom: Toro){SAUT}Son amour de la nourriture l'a rendu{SAUT}fort de corps, mais fragile de coeur.(*TEXTBOX_PARAM,0000*){ATTENTE}"
   },
   {
     "id": "E2.BIN:004:0008",

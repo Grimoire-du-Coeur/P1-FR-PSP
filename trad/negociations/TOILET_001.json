@@ -103,7 +103,7 @@
   {
     "id": "TOILET.BIN:text:0027",
     "en": "   You really get it! I like people who are{SAUT}on the ball!(*RESPONSE*)",
-    "fr": "Tu as tout compris! J'aime les gens qui{SAUT}percutent!(*RESPONSE*)"
+    "fr": "Tu as tout compris!{SAUT}J'aime les gens qui percutent!(*RESPONSE*)"
   },
   {
     "id": "TOILET.BIN:text:0028",
@@ -323,7 +323,7 @@
   {
     "id": "TOILET.BIN:text:0078",
     "en": " Huhhh... I'm not that much of a kid,{SAUT}you know.[FFFD][3CFF][F500]   You're the worst! I'm gonna finish{SAUT}you off...!(*RESPONSE*)",
-    "fr": "Ohhh...Je ne suis pas si puérile,{SAUT}tu sais.[FFFD][3CFF][F500] T'es pire que tout! Je vais te{SAUT}liquider!(*RESPONSE*)"
+    "fr": "Ohhh...Je ne suis pas si puérile,{SAUT}tu sais.[FFFD][3CFF][F500] T'es pire que tout!{SAUT}Je vais te liquider!(*RESPONSE*)"
   },
   {
     "id": "TOILET.BIN:text:0079",
@@ -353,7 +353,7 @@
   {
     "id": "TOILET.BIN:text:0085",
     "en": "  Hey, you better brush up on your{SAUT}negotiation skills. You want to live{SAUT}a long life, don't you!?[FFFD][41FF][F500]   You're the worst! I'm gonna finish{SAUT}you off...!(*RESPONSE*)",
-    "fr": "Tu devrais bosser tes techniques de{SAUT}négociation... Tu veux vivre longtemps{SAUT}, pas vrai!?[FFFD][41FF][F500] T'es pire que tout! Je vais te{SAUT}liquider!(*RESPONSE*)"
+    "fr": "Tu devrais bosser tes techniques de{SAUT}négociation... Tu veux vivre longtemps{SAUT}, pas vrai!?[FFFD][41FF][F500] T'es pire que tout!{SAUT}Je vais te liquider!(*RESPONSE*)"
   },
   {
     "id": "TOILET.BIN:text:0086",
@@ -488,7 +488,7 @@
   {
     "id": "TOILET.BIN:text:0115",
     "en": " Will you shut up!? Are you stupid or{SAUT}something!?[FFFD][5FFF][F500] W-Waaaaah! What're you roaring for?{SAUT}Y-You're dangerous, I can tell...!(*RESPONSE*)",
-    "fr": "Tu vas la fermer!? Tu es stupide ou{SAUT}quoi!?[FFFD][5FFF][F500] A-Aaaaaah! Pourquoi tu hurles?{SAUT}T-Tu es dangereux, ça se voit...!(*RESPONSE*)"
+    "fr": "Tu vas la fermer!?{SAUT}Tu es stupide ou quoi!?[FFFD][5FFF][F500] A-Aaaaaah! Pourquoi tu hurles?{SAUT}T-Tu es dangereux, ça se voit...!(*RESPONSE*)"
   },
   {
     "id": "TOILET.BIN:text:0116",
@@ -498,6 +498,6 @@
   {
     "id": "TOILET.BIN:text:0117",
     "en": "  Hee hee! You're crazy! I like dangerous{SAUT}people![FFFD][61FF][F500]  You'd go as far as pulling out magic{SAUT}tricks to get me to play with you?{SAUT}You're such a kid, mister!(*RESPONSE*)",
-    "fr": "Hihi! Tu es cinglé! J'aime les gens{SAUT}dangereux![FFFD][61FF][F500] Tu irais jusqu'à faire des tours de{SAUT}magie pour que je joue avec toi?{SAUT}Tu es vraiment puéril, monsieur!(*RESPONSE*)"
+    "fr": "Hihi! Tu es cinglé!{SAUT}J'aime les gens dangereux![FFFD][61FF][F500] Tu irais jusqu'à faire des tours de{SAUT}magie pour que je joue avec toi?{SAUT}Tu es vraiment puéril, monsieur!(*RESPONSE*)"
   }
 ]

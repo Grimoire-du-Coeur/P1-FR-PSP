@@ -175,7 +175,7 @@
     "locuteur": "Aki",
     "en": "Daddy called you a \"ginnee pig\" and a{SAUT}\"useless pon\"!{ATTENTE}",
     "locuteur_fr": "Aki",
-    "fr": "Papa t'a traitée de \"cobaye\" et de{SAUT}\"boulette inutile\"!{ATTENTE}"
+    "fr": "Papa t'a traitée de \"cochon dingue\"{SAUT}et de \"pion inutile\"!{ATTENTE}"
   },
   {
     "id": "E0.BIN:101:0026",
@@ -231,7 +231,7 @@
     "locuteur": "Maki",
     "en": "I'm not lying, Chisato. I still like{SAUT}you... even now.{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "Je mens pas, Chisato. Je t'apprécie{SAUT}encore, tu sais.{ATTENTE}"
+    "fr": "Je ne mens pas, Chisato. Je t'apprécie{SAUT}encore, tu sais.{ATTENTE}"
   },
   {
     "id": "E0.BIN:101:0035",
@@ -336,7 +336,7 @@
     "locuteur": "Maki",
     "en": "But you don't have to worry about me{SAUT}getting in the way. See...{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "Mais t'inquiète, je me mettrai pas{SAUT}entre vous. Regarde...{ATTENTE}"
+    "fr": "Mais t'inquiète, je ne me mettrai pas{SAUT}entre vous. Regarde...{ATTENTE}"
   },
   {
     "id": "E0.BIN:101:0050",
@@ -497,7 +497,7 @@
     "locuteur": "Yosuke",
     "en": "Just be honest with me, like you were{SAUT}a second ago.{ATTENTE}",
     "locuteur_fr": "Yosuke",
-    "fr": "Sois franche avec moi, comme là{SAUT}tout à l'heure.{ATTENTE}"
+    "fr": "Sois franche avec moi, comme{SAUT}à l'instant.{ATTENTE}"
   },
   {
     "id": "E0.BIN:101:0073",
@@ -588,7 +588,7 @@
     "locuteur": "Elly",
     "en": "What happened? Why is Yosuke here?{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Quoi? Pourquoi Yosuke est là?{ATTENTE}"
+    "fr": "Quoi? Que fait Yosuke ici?{ATTENTE}"
   },
   {
     "id": "E0.BIN:101:0086",
@@ -609,7 +609,7 @@
     "locuteur": "Ayase",
     "en": "When did Yosuke get here?{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Quand Yosuke est-il venu?{ATTENTE}"
+    "fr": "Il est arrivé quand, Yosuke?{ATTENTE}"
   },
   {
     "id": "E0.BIN:101:0089",
@@ -630,7 +630,7 @@
     "locuteur": "Reiji",
     "en": "Hm. I see Chisato's back to normal, too.{ATTENTE}",
     "locuteur_fr": "Reiji",
-    "fr": "Hm. Je vois, Chisato est redevenue elle.{ATTENTE}"
+    "fr": "Hm. Chisato est redevenue normale.{ATTENTE}"
   },
   {
     "id": "E0.BIN:101:0092",

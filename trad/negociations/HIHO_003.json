@@ -57,7 +57,7 @@
   {
     "id": "HIHO.BIN:text:0217",
     "en": "Hee-huh? A hee-homo sapien, ho? What are{SAUT}you doing hee-here, ho?[FFFD][6DFF][F500] That sure is a uh... weird outfit,{SAUT}ho...(*RESPONSE*)",
-    "fr": "Hi-hein? Un hi-homo sapiens, ho? Tu fais{SAUT}quoi hi-ici, ho?[FFFD][6DFF][F500]T'as une tenue, euh... bizarre,{SAUT}ho...(*RESPONSE*)"
+    "fr": "Hi-hein? Un hi-homo sapiens, ho? Tu fais{SAUT}quoi hi-ici, ho?[FFFD][6DFF][F500]T'as une tenue, euh...{SAUT}bizarre, ho...(*RESPONSE*)"
   },
   {
     "id": "HIHO.BIN:text:0218",
@@ -77,7 +77,7 @@
   {
     "id": "HIHO.BIN:text:0221",
     "en": "{PAGE}Are you trying to be, ho?[FFFD][6EFF][F500]  I'm feeling kinda blue today, ho...{SAUT}Any funny business and I'll hee-hit you,{SAUT}ho!(*RESPONSE*)",
-    "fr": "{PAGE}Tu le fais exprès, ho?[FFFD][6EFF][F500]J'ai un peu le cafard, ho...{SAUT}Au moindre écart, je te hi-frappe,{SAUT}ho!(*RESPONSE*)"
+    "fr": "{PAGE}Tu le fais exprès, ho?[FFFD][6EFF][F500]J'ai un peu le cafard, ho...{SAUT}Au moindre écart,{SAUT}je te hi-frappe, ho!(*RESPONSE*)"
   },
   {
     "id": "HIHO.BIN:text:0222",
@@ -268,7 +268,7 @@
   {
     "id": "HIHO.BIN:text:0259",
     "en": "   You don't have any!? This is getting us{SAUT}nowhere, ho!(*RESPONSE*)",
-    "fr": "T'en as pas!? On n'avance pas,{SAUT}ho!(*RESPONSE*)"
+    "fr": "T'en as pas!?{SAUT}On n'avance pas, ho!(*RESPONSE*)"
   },
   {
     "id": "HIHO.BIN:text:0260",
@@ -345,7 +345,7 @@
   {
     "id": "HIHO.BIN:text:0275",
     "en": "Is my nose malfunctioning, ho? No,{SAUT}that can't be...(*RESPONSE*)",
-    "fr": "Mon nez déraille, ho? Non,{SAUT}impossible...(*RESPONSE*)",
+    "fr": "Mon nez déraille, ho?{SAUT}Non, impossible...(*RESPONSE*)",
     "_occurrences": 3
   },
   {
@@ -447,7 +447,7 @@
   {
     "id": "HIHO.BIN:text:0292",
     "en": "   Is my nose malfunctioning, ho? No,{SAUT}that can't be...(*RESPONSE*)",
-    "fr": "Mon nez déraille, ho? Non,{SAUT}impossible...(*RESPONSE*)",
+    "fr": "Mon nez déraille, ho?{SAUT}Non, impossible...(*RESPONSE*)",
     "_occurrences": 4
   },
   {

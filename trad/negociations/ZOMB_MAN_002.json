@@ -32,7 +32,7 @@
   {
     "id": "ZOMB_MAN.BIN:text:0106",
     "en": " C'mon, I'm getting real mad!{SAUT}Lissen to wut I'm saying![FFF1](*RESPONSE*)",
-    "fr": " Eh, j'commence à être vénère!{SAUT}Écoute c'que j'te dis![FFF1](*RESPONSE*)"
+    "fr": " Hé, j'commence à être vénère!{SAUT}Écoute c'que j'te dis![FFF1](*RESPONSE*)"
   },
   {
     "id": "ZOMB_MAN.BIN:text:0107",
@@ -172,7 +172,7 @@
   {
     "id": "ZOMB_MAN.BIN:text:0134",
     "en": "You still wanna pick on me? Just leave{SAUT}me alone!(*RESPONSE*)",
-    "fr": "Tu m'cherches encore? Laizze-moi{SAUT}tranquille!(*RESPONSE*)"
+    "fr": "Tu m'cherches encore?{SAUT}Laizze-moi tranquille!(*RESPONSE*)"
   },
   {
     "id": "ZOMB_MAN.BIN:text:0135",

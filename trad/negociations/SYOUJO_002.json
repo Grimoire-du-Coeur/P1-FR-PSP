@@ -2,7 +2,7 @@
   {
     "id": "SYOUJO.BIN:text:0104",
     "en": "[FFF3] has been a bad girl...{SAUT}Scold me more![FFFD][55FF][F500]  Huh, you're pretty confident. I'll be{SAUT}impressed if you can keep that up until{SAUT}the end.(*RESPONSE*)",
-    "fr": "[FFF3]a été vilaine...{SAUT}Gronde-moi encore![FFFD][55FF][F500]Oh, t'as de l'assurance. Je serai{SAUT}impressionnée si tu tiens ça{SAUT}jusqu'au bout.(*RESPONSE*)"
+    "fr": "[FFF3] a été vilaine...{SAUT}Gronde-moi encore![FFFD][55FF][F500]Oh, t'as de l'assurance. Je serai{SAUT}impressionnée si tu tiens ça{SAUT}jusqu'au bout.(*RESPONSE*)"
   },
   {
     "id": "SYOUJO.BIN:text:0105",
@@ -155,7 +155,7 @@
   {
     "id": "SYOUJO.BIN:text:0133",
     "en": "Who do you think I am? I'm {SAUT}[FFF3] of the [FFF0]!{SAUT}I'm not lending my powers to a human!(*RESPONSE*)",
-    "fr": "Tu me prends pour qui? Je suis {SAUT}[FFF3]de la[FFF0]!{SAUT}Je prête pas mes pouvoirs à un humain!(*RESPONSE*)"
+    "fr": "Tu me prends pour qui? Je suis {SAUT}[FFF3] de la [FFF0]!{SAUT}Je prête pas mes pouvoirs à un humain!(*RESPONSE*)"
   },
   {
     "id": "SYOUJO.BIN:text:0134",
@@ -395,7 +395,7 @@
   {
     "id": "SYOUJO.BIN:text:0178",
     "en": " That's a pretty old trick for seducing{SAUT}people! But that makes it an antique...{SAUT}So it might be a good thing!(*RESPONSE*)",
-    "fr": " C'est une vieille technique de drague!{SAUT}Mais du coup c'est un antiquité...{SAUT}Alors c'est peut-être bien!(*RESPONSE*)",
+    "fr": " C'est une vieille technique de drague!{SAUT}Mais du coup c'est une antiquité...{SAUT}Alors c'est peut-être bien!(*RESPONSE*)",
     "_occurrences": 2
   },
   {
@@ -518,7 +518,7 @@
   {
     "id": "SYOUJO.BIN:text:0200",
     "en": "  I'll give you this... so please, spare{SAUT}my life!(*OPTION*)",
-    "fr": "  Je te donne ça... alors pitié,{SAUT}épargne-moi!(*OPTION*)",
+    "fr": "  Je te donne ça...{SAUT}alors pitié, épargne-moi!(*OPTION*)",
     "_occurrences": 2
   },
   {

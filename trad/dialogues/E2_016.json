@@ -543,7 +543,7 @@
     "locuteur": "Elly",
     "en": "I guess I can't complain if it's keeping{SAUT}us alive...{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Je suppose que je peux pas me plaindre{SAUT}si ça nous garde en vie...{ATTENTE}"
+    "fr": "Je suppose que je ne peux pas me{SAUT}plaindre si ça nous garde en vie...{ATTENTE}"
   },
   {
     "id": "E2.BIN:210:0009",
@@ -599,7 +599,7 @@
     "locuteur": "Maki",
     "en": "Hmm... He's right. If it wasn't natural{SAUT}for weird stuff to happen here...{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "Hmm... Il a raison. Si c'était pas{SAUT}normal que l'étrange arrive ici...{ATTENTE}"
+    "fr": "Hmm... Il a raison. Si ce n'était pas{SAUT}normal que l'étrange arrive ici...{ATTENTE}"
   },
   {
     "id": "E2.BIN:211:0005",
@@ -620,7 +620,7 @@
     "locuteur": "Mark",
     "en": "Let's get to the shrine!{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "Allons au sanctuaire!{ATTENTE}"
+    "fr": "Allons au temple!{ATTENTE}"
   },
   {
     "id": "E2.BIN:211:0008",

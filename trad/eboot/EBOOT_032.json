@@ -28,27 +28,27 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2B679C",
     "en": "                    Class 3-3{FERME}",
-    "fr": "                   Classe 3-3{FERME}",
+    "fr": "                   Salle 3-3{FERME}",
     "max": 29
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2B67D8",
     "en": "              Class 1-2{FERME}",
-    "fr": "             Classe 1-2{FERME}",
+    "fr": "             Salle 1-2{FERME}",
     "max": 23,
     "_occurrences": 2
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2B6808",
     "en": "              Class 1-6{FERME}",
-    "fr": "             Classe 1-6{FERME}",
+    "fr": "             Salle 1-6{FERME}",
     "max": 23,
     "_occurrences": 2
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2B6838",
     "en": "              Class 2-2{FERME}",
-    "fr": "             Classe 2-2{FERME}",
+    "fr": "             Salle 2-2{FERME}",
     "max": 23,
     "_occurrences": 2
   },
@@ -67,7 +67,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2B68C8",
     "en": "              1F Entrance Hall{FERME}",
-    "fr": "              RC Hall d'entrée{FERME}",
+    "fr": "              Hall d'entrée RC{FERME}",
     "max": 30
   },
   {
@@ -201,26 +201,26 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2B70B6",
     "en": "       2F Lobby{FERME}",
-    "fr": "       1e Hall{FERME}",
+    "fr": "       Hall 1e{FERME}",
     "max": 15
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2B70D6",
     "en": "               2F Nurse's Center{FERME}",
-    "fr": "               1e Infirmerie{FERME}",
+    "fr": "               Infirmerie 1e{FERME}",
     "max": 32
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2B7118",
     "en": "      3F Lobby{FERME}",
-    "fr": "      2e Hall{FERME}",
+    "fr": "      Hall 2e{FERME}",
     "max": 14,
     "_occurrences": 2
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2B7136",
     "en": "               3F Nurse's Center{FERME}",
-    "fr": "               2e Infirmerie{FERME}",
+    "fr": "               Infirmerie 2e{FERME}",
     "max": 32
   },
   {
@@ -232,13 +232,13 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2B737E",
     "en": "           2F Nurse's Center{FERME}",
-    "fr": "           1e Infirmerie{FERME}",
+    "fr": "           Infirmerie 1e{FERME}",
     "max": 28
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2B73B8",
     "en": "      3F Nurse's Center{FERME}",
-    "fr": "      2e Infirmerie{FERME}",
+    "fr": "      Infirmerie 2e{FERME}",
     "max": 23
   },
   {
@@ -286,7 +286,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2B7CB6",
     "en": "       Class 1-4{FERME}",
-    "fr": "      Classe 1-4{FERME}",
+    "fr": "      Salle 1-4{FERME}",
     "max": 16
   },
   {
@@ -304,7 +304,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2B7EB6",
     "en": "               Class 3-3{FERME}",
-    "fr": "              Classe 3-3{FERME}",
+    "fr": "              Salle 3-3{FERME}",
     "max": 24
   },
   {
@@ -340,7 +340,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2D61A0",
     "en": "Clerk{SAUT}",
-    "fr": "Vendeur{SAUT}",
+    "fr": "Vendeuse{SAUT}",
     "max": 5
   },
   {

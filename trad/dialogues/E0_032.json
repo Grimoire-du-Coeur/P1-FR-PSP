@@ -11,7 +11,7 @@
     "locuteur": "Mark",
     "en": "Hey, isn't that the ghost who showed up{SAUT}at the Historical Society?{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "Hé, c'est pas le fantôme qui est apparu{SAUT}à la société historique?{ATTENTE}"
+    "fr": "Hé, c'est pas le fantôme qui est apparu{SAUT}à la société d'histoire?{ATTENTE}"
   },
   {
     "id": "E0.BIN:118:0002",
@@ -193,7 +193,7 @@
     "locuteur": "Maki",
     "en": "Can't you use the compact to catch Aki{SAUT}and Kandori, or send everyone home?{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "Tu peux pas t'en servir pour attraper{SAUT}Aki, ou nous renvoyer chez nous?{ATTENTE}"
+    "fr": "Tu ne peux pas attraper Aki avec, ou{SAUT}nous renvoyer chez nous?{ATTENTE}"
   },
   {
     "id": "E0.BIN:118:0028",
@@ -235,7 +235,7 @@
     "locuteur": "Maki",
     "en": "Mai... You shouldn't hide like this.{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "Mai... Tu devrais pas te cacher ainsi.{ATTENTE}"
+    "fr": "Mai... Tu ne devrais pas te cacher.{ATTENTE}"
   },
   {
     "id": "E0.BIN:118:0034",
@@ -271,7 +271,7 @@
     "locuteur": "Maki",
     "en": "Look, (*APELLIDO_HEROE*), this isn't the time{SAUT}for jokes!{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "Écoute, (*APELLIDO_HEROE*), c'est pas le{SAUT}moment de plaisanter!{ATTENTE}"
+    "fr": "(*APELLIDO_HEROE*), ce n'est pas le{SAUT}moment de plaisanter!{ATTENTE}"
   },
   {
     "id": "E0.BIN:118:0040",
@@ -482,7 +482,7 @@
     "locuteur": "Mai",
     "en": "I'm sorry.{ATTENTE}",
     "locuteur_fr": "Mai",
-    "fr": "Désolé.{ATTENTE}"
+    "fr": "Désolée.{ATTENTE}"
   },
   {
     "id": "E0.BIN:118:0072",
@@ -608,7 +608,7 @@
     "locuteur": "Maki",
     "en": "Can I see that compact, (*APELLIDO_HEROE*)?{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "Fais voir ce poudrier, (*APELLIDO_HEROE*)?{ATTENTE}",
+    "fr": "Je peux voir ce poudrier, (*APELLIDO_HEROE*)?{ATTENTE}",
     "_occurrences": 2
   },
   {

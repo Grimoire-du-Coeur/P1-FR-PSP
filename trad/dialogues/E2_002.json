@@ -503,7 +503,7 @@
     "locuteur": "Mark",
     "en": "Heh! Let's go, (*APELLIDO_HEROE*).{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "Hé! On y va, (*APELLIDO_HEROE*).{ATTENTE}"
+    "fr": "Heh! On y va, (*APELLIDO_HEROE*).{ATTENTE}"
   },
   {
     "id": "E2.BIN:032:0019",
@@ -673,7 +673,7 @@
     "locuteur": "Lieutenant",
     "en": "Well, if it isn't Masao. You've been{SAUT}attending school, I hope?{ATTENTE}",
     "locuteur_fr": "Lieutenant",
-    "fr": "Tiens, mais c'est Masao. Tu vas bien{SAUT}à l'école, j'espère?{ATTENTE}"
+    "fr": "Tiens, mais c'est Masao. Tu vas bien{SAUT}au lycée, j'espère?{ATTENTE}"
   },
   {
     "id": "E2.BIN:034:0006",

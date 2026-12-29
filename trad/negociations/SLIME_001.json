@@ -91,7 +91,7 @@
   {
     "id": "SLIME.BIN:text:0017",
     "en": " You really think I'm a great demon!?{SAUT}Well I'm happy to hear that, so I'll let{SAUT}it slide!(*RESPONSE*)",
-    "fr": "Tu me trouves vraiment grandiose!?{SAUT}Ça me fait plaisir, alors je laisse{SAUT}passer!(*RESPONSE*)"
+    "fr": "Tu me trouves vraiment grandiose!?{SAUT}Ça me fait plaisir,{SAUT}alors je laisse passer!(*RESPONSE*)"
   },
   {
     "id": "SLIME.BIN:text:0018",
@@ -118,7 +118,7 @@
   {
     "id": "SLIME.BIN:text:0023",
     "en": "   You really think I'm a great demon!?{SAUT}Well I'm happy to hear that, so I'll let{SAUT}it slide!(*RESPONSE*)",
-    "fr": "Tu me trouves vraiment grandiose!?{SAUT}Ça me fait plaisir, alors je laisse{SAUT}passer!(*RESPONSE*)"
+    "fr": "Tu me trouves vraiment grandiose!?{SAUT}Ça me fait plaisir,{SAUT}alors je laisse passer!(*RESPONSE*)"
   },
   {
     "id": "SLIME.BIN:text:0024",
@@ -158,7 +158,7 @@
   {
     "id": "SLIME.BIN:text:0031",
     "en": "That was hilarious! Your jokes are{SAUT}awesome!(*RESPONSE*)",
-    "fr": "C'était tordant! Tes blagues sont{SAUT}géniales!(*RESPONSE*)"
+    "fr": "C'était tordant!{SAUT}Tes blagues sont géniales!(*RESPONSE*)"
   },
   {
     "id": "SLIME.BIN:text:0032",
@@ -273,7 +273,7 @@
   {
     "id": "SLIME.BIN:text:0056",
     "en": "  Whaddaya want from me? I'm just a{SAUT}slime...(*RESPONSE*)",
-    "fr": "Tu me veux quoi? Je suis juste un{SAUT}slime...(*RESPONSE*)"
+    "fr": "Tu me veux quoi?{SAUT}Je suis juste un slime...(*RESPONSE*)"
   },
   {
     "id": "SLIME.BIN:text:0057",

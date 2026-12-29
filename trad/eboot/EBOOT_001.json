@@ -40,7 +40,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2B8272",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]Comm[0000]Passage{FERME}",
-    "fr": "Passage[0000]comm{FERME}",
+    "fr": "Jonction{FERME}",
     "max": 11
   },
   {
@@ -123,13 +123,13 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2B84FA",
     "en": "[0000][0000][0000][0000][0000]1F[0000]Entrance[0000]Hall{FERME}",
-    "fr": "RC[0000]Hall[0000]d'entrée{FERME}",
+    "fr": "Hall[0000]d'entrée[0000]RC{FERME}",
     "max": 14
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2B8526",
     "en": "[0000][0000][0000][0000][0000][0000][0000]1F[0000]Passageway{FERME}",
-    "fr": "RC[0000]Couloir{FERME}",
+    "fr": "Couloir[0000]RC{FERME}",
     "max": 12
   },
   {
@@ -147,7 +147,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2B85A8",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]1F[0000]Empty[0000]Classroom{FERME}",
-    "fr": "RC[0000]Salle[0000]vide{FERME}",
+    "fr": "Salle[0000]vide[0000]RC{FERME}",
     "max": 16
   },
   {
@@ -271,13 +271,13 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2B89FC",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]1F[0000]Chamber{FERME}",
-    "fr": "RC[0000]Salle{FERME}",
+    "fr": "Salle[0000]RC{FERME}",
     "max": 9
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2B8A2A",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]2F[0000]Chamber{FERME}",
-    "fr": "1e[0000]Salle{FERME}",
+    "fr": "Salle[0000]1e{FERME}",
     "max": 9
   },
   {
@@ -380,26 +380,26 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2B9268",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]Library{FERME}",
-    "fr": "Biblio{FERME}",
+    "fr": "Bibliothèque{FERME}",
     "max": 7,
     "_occurrences": 4
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2B9294",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]Cafeteria{FERME}",
-    "fr": "Cantine{FERME}",
+    "fr": "Cafétéria{FERME}",
     "max": 9
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2B92C8",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]Cafeteria{FERME}",
-    "fr": "Cantine{FERME}",
+    "fr": "Cafétéria{FERME}",
     "max": 9
   },
   {
     "id": "EBOOT.BIN:BE:OFF_2B932E",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]Cafeteria{FERME}",
-    "fr": "Cantine{FERME}",
+    "fr": "Cafétéria{FERME}",
     "max": 9
   },
   {
@@ -417,7 +417,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2B93BE",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]Library{FERME}",
-    "fr": "Biblio{FERME}",
+    "fr": "Bibliothèque{FERME}",
     "max": 7,
     "_occurrences": 2
   },
@@ -532,7 +532,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2BA0B0",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000][0000]Torture[0000]Chamber{FERME}",
-    "fr": "Salle[0000]torture{FERME}",
+    "fr": "Salle[0000]de[0000]torture{FERME}",
     "max": 14
   },
   {
@@ -570,7 +570,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2BA412",
     "en": "[0000][0000][0000][0000][0000][0000][0000][0000][0000]Tartarus[0000]Entrance{FERME}",
-    "fr": "Entrée[0000]Tartarus{FERME}",
+    "fr": "Entrée[0000]Tartare{FERME}",
     "max": 16
   },
   {

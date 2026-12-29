@@ -50,7 +50,7 @@
   {
     "id": "KOSIKI.BIN:text:0329",
     "en": "   Thou darest to humiliate me!? Insolent{SAUT}scallywag!(*RESPONSE*)",
-    "fr": "   Tu oses m'humilier!? Insolent{SAUT}chenapan!(*RESPONSE*)"
+    "fr": "   Tu oses m'humilier!?{SAUT}Insolent chenapan!(*RESPONSE*)"
   },
   {
     "id": "KOSIKI.BIN:text:0330",
@@ -400,7 +400,7 @@
   {
     "id": "KOSIKI.BIN:text:0414",
     "en": "Haha, I was toying with thee. No harm{SAUT}was meant...(*RESPONSE*)",
-    "fr": "Haha, je te taquinais. Sans malice{SAUT}aucune...(*RESPONSE*)"
+    "fr": "Haha, je te taquinais.{SAUT}Sans malice aucune...(*RESPONSE*)"
   },
   {
     "id": "KOSIKI.BIN:text:0415",
@@ -470,7 +470,7 @@
   {
     "id": "KOSIKI.BIN:text:0437",
     "en": "How daring a woman thou art! I like{SAUT}thee.(*RESPONSE*)",
-    "fr": "Quelle femme audacieuse! Tu me plais{SAUT}bien.(*RESPONSE*)"
+    "fr": "Quelle femme audacieuse!{SAUT}Tu me plais bien.(*RESPONSE*)"
   },
   {
     "id": "KOSIKI.BIN:text:0438",

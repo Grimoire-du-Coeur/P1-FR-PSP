@@ -254,7 +254,7 @@
   {
     "id": "YOUEN.BIN:text:0381",
     "en": "   Even if that's true, you're not supposed{SAUT}to say so yourself!(*RESPONSE*)",
-    "fr": "Même si c'est vrai, on ne le dit pas{SAUT}soi-même!(*RESPONSE*)"
+    "fr": "Même si c'est vrai,{SAUT}on ne le dit pas soi-même!(*RESPONSE*)"
   },
   {
     "id": "YOUEN.BIN:text:0388",
@@ -345,7 +345,7 @@
   {
     "id": "YOUEN.BIN:text:0408",
     "en": " What, you're going to stop? No, please{SAUT}keep going!(*RESPONSE*)",
-    "fr": "Quoi, tu t'arrêtes? Non, s'il te plaît,{SAUT}continue!(*RESPONSE*)"
+    "fr": "Quoi, tu t'arrêtes? Non,{SAUT}s'il te plaît, continue!(*RESPONSE*)"
   },
   {
     "id": "YOUEN.BIN:text:0409",
@@ -426,7 +426,7 @@
   {
     "id": "YOUEN.BIN:text:0428",
     "en": " Even if that's true, you're not supposed{SAUT}to say so yourself!(*RESPONSE*)",
-    "fr": "Même si c'est vrai, on ne le dit pas{SAUT}soi-même!(*RESPONSE*)"
+    "fr": "Même si c'est vrai,{SAUT}on ne le dit pas soi-même!(*RESPONSE*)"
   },
   {
     "id": "YOUEN.BIN:text:0435",

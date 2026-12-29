@@ -299,7 +299,7 @@
     "locuteur": "Ayase",
     "en": "We did it!{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Gagne!{ATTENTE}"
+    "fr": "On a gagné!{ATTENTE}"
   },
   {
     "id": "E1.BIN:147:0002",
@@ -362,7 +362,7 @@
     "locuteur": "Elly",
     "en": "So that's why the Queen seemed to be so{SAUT}familiar with you...{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Voilà pourquoi la reine semblait si{SAUT}proche de vous...{ATTENTE}"
+    "fr": "Voilà pourquoi la Reine semblait si{SAUT}proche de vous...{ATTENTE}"
   },
   {
     "id": "E1.BIN:147:0011",

@@ -88,7 +88,7 @@
     "locuteur": "Trish",
     "en": "It'll be 3,000 yen.{SAUT}That's okay, right?{ATTENTE}",
     "locuteur_fr": "Trish",
-    "fr": "Ce sera 3 000 yens.{SAUT}Ça vous va?{ATTENTE}",
+    "fr": "Ça fera 3 000 yens.{SAUT}Ça te va, hein?{ATTENTE}",
     "_occurrences": 28
   },
   {
@@ -223,7 +223,7 @@
     "locuteur": "Maki",
     "en": "Huh? Aren't we going to the shrine,{SAUT}(*APELLIDO_HEROE*)?{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "Hein? On va pas à l'autel,{SAUT}(*APELLIDO_HEROE*)?{ATTENTE}"
+    "fr": "Hein? On ne va pas au temple,{SAUT}(*APELLIDO_HEROE*)?{ATTENTE}"
   },
   {
     "id": "E2.BIN:217:0001",

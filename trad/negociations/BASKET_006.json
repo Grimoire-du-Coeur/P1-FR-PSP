@@ -12,7 +12,7 @@
   {
     "id": "BASKET.BIN:text:0548",
     "en": "   What's with this guy? Didn't you come{SAUT}to negotiate?(*RESPONSE*)",
-    "fr": "   C'est quoi son problème? Tu venais pas{SAUT}négocier?(*RESPONSE*)"
+    "fr": "   C'est quoi son problème?{SAUT}Tu venais pas négocier?(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0549",
@@ -210,7 +210,7 @@
   {
     "id": "BASKET.BIN:text:0589",
     "en": "Yeah, see? It's best not to get in{SAUT}the way!(*RESPONSE*)",
-    "fr": "Ouais, tu vois? Vaut mieux pas{SAUT}gêner!(*RESPONSE*)"
+    "fr": "Ouais, tu vois?{SAUT}Vaut mieux pas gêner!(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0590",

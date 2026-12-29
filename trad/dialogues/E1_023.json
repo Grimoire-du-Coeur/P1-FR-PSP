@@ -326,7 +326,7 @@
     "locuteur": "Brown",
     "en": "Mwahahahaha!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Mouahahaha!{ATTENTE}",
+    "fr": "Mwahahaha!{ATTENTE}",
     "_occurrences": 2
   },
   {
@@ -454,22 +454,22 @@
   {
     "id": "E1.BIN:112:0012",
     "en": "{FERME}> Your Persona is here.{ATTENTE}",
-    "fr": "{FERME}> Ta Persona est ici.{ATTENTE}"
+    "fr": "{FERME}> Votre Persona est ici.{ATTENTE}"
   },
   {
     "id": "E1.BIN:112:0013",
     "en": "{FERME}   > Reclaim your Persona?{ATTENTE}",
-    "fr": "{FERME}   > Reprendre ta Persona?{ATTENTE}"
+    "fr": "{FERME}   > Reprendre votre Persona?{ATTENTE}"
   },
   {
     "id": "E1.BIN:112:0014",
     "en": "(*UNK_0E,0000*){FERME} > You feel the power of Persona return{SAUT}to you...{ATTENTE}",
-    "fr": "(*UNK_0E,0000*){FERME} > Tu sens le pouvoir de ta Persona{SAUT}revenir en toi...{ATTENTE}"
+    "fr": "(*UNK_0E,0000*){FERME} > Vous sentez le pouvoir de votre{SAUT}Persona revenir en vous...{ATTENTE}"
   },
   {
     "id": "E1.BIN:112:0015",
     "en": "{FERME}  > There seems to be nothing here.{ATTENTE}",
-    "fr": "{FERME}  > Il semble n'y avoir rien ici.{ATTENTE}",
+    "fr": "{FERME}  > Il ne semble rien y avoir ici.{ATTENTE}",
     "_occurrences": 2
   },
   {
@@ -550,19 +550,19 @@
   {
     "id": "E1.BIN:112:0035",
     "en": "{FERME}> There seems to be nothing here.{ATTENTE}",
-    "fr": "{FERME}> Il semble n'y avoir rien ici.{ATTENTE}",
+    "fr": "{FERME}> Il ne semble rien y avoir ici.{ATTENTE}",
     "_occurrences": 2
   },
   {
     "id": "E1.BIN:112:0036",
     "en": "{FERME} > You decide to leave the Persona{SAUT}where it is.{ATTENTE}",
-    "fr": "{FERME} > Tu décides de laisser la Persona{SAUT}où elle est.{ATTENTE}"
+    "fr": "{FERME} > Vous laissez la Persona{SAUT}où elle est.{ATTENTE}"
   },
   {
     "id": "E1.BIN:112:0037",
     "locuteur": "Girl with a camera",
     "en": "Oh, hello! Nice to meet you.{ATTENTE}",
-    "locuteur_fr": "Fille photo",
+    "locuteur_fr": "Photographe",
     "fr": "Oh, salut! Enchantée.{ATTENTE}",
     "_occurrences": 6
   },
@@ -570,7 +570,7 @@
     "id": "E1.BIN:112:0038",
     "locuteur": "Girl with a camera",
     "en": "I'm Mariko Yabe from Yamakumo High's{SAUT}Paranormal Watchers Club!{ATTENTE}",
-    "locuteur_fr": "Fille photo",
+    "locuteur_fr": "Photographe",
     "fr": "Je suis Mariko Yabe, lycée Yamakumo,{SAUT}Club de surveillance du Paranormal!{ATTENTE}",
     "_occurrences": 6
   },

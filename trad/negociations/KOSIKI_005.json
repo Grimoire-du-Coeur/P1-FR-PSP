@@ -7,7 +7,7 @@
   {
     "id": "KOSIKI.BIN:text:0450",
     "en": "   ...Why dost thou laugh? I do not{SAUT}understand...(*RESPONSE*)",
-    "fr": "   ...Pourquoi ris-tu? Je ne comprends{SAUT}point...(*RESPONSE*)"
+    "fr": "   ...Pourquoi ris-tu?{SAUT}Je ne comprends point...(*RESPONSE*)"
   },
   {
     "id": "KOSIKI.BIN:text:0451",
@@ -290,7 +290,7 @@
   {
     "id": "KOSIKI.BIN:text:0558",
     "en": " If I disappear... what shall become of{SAUT}me?(*RESPONSE*)",
-    "fr": " Si je disparais... que{SAUT}deviendrai-je?(*RESPONSE*)"
+    "fr": " Si je disparais...{SAUT}que deviendrai-je?(*RESPONSE*)"
   },
   {
     "id": "KOSIKI.BIN:text:0559",

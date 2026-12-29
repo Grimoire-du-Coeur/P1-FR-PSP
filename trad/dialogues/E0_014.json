@@ -25,7 +25,7 @@
     "locuteur": "Nanjo",
     "en": "But we can't access that section without{SAUT}a key. What to do...?{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Mais ce quartier est fermé à clé.{SAUT}Que faire...?{ATTENTE}"
+    "fr": "Mais cette aile est fermée à clé.{SAUT}Que faire...?{ATTENTE}"
   },
   {
     "id": "E0.BIN:048:0004",
@@ -556,7 +556,7 @@
     "locuteur": "Brown",
     "en": "Great! I'm down--not like I have a{SAUT}choice! Hahahahaha!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Super! Je suis partant--pas que j'aie{SAUT}le choix! Hahahahaha!{ATTENTE}"
+    "fr": "Super! Je suis partant--j'ai pas trop{SAUT}le choix! Hahahahaha!{ATTENTE}"
   },
   {
     "id": "E0.BIN:050:0020",
@@ -577,7 +577,7 @@
     "locuteur": "Brown",
     "en": "Oh? Is that... Really? You're sure{SAUT}you won't regret it?{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Oh? C'est... Vraiment? Tu es sûr{SAUT}que tu ne regretteras pas?{ATTENTE}"
+    "fr": "Oh? C'est... Vraiment? T'es sûr que{SAUT}tu vas pas le regretter?{ATTENTE}"
   },
   {
     "id": "E0.BIN:050:0023",

@@ -12,7 +12,7 @@
   {
     "id": "WORM.BIN:text:0508",
     "en": "  STRATEGY MAN SMART! ME LIKE YOU{SAUT}LOTS NOW!(*RESPONSE*)",
-    "fr": "  STRATÈGE MALIN! MOI AIMER TOI{SAUT}BEAUCOUP!(*RESPONSE*)"
+    "fr": "  STRATÈGE MALIN!{SAUT}MOI AIMER TOI BEAUCOUP!(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0509",
@@ -72,7 +72,7 @@
   {
     "id": "WORM.BIN:text:0520",
     "en": "  YOU CONFIDENT! TOO CONFIDENT!{SAUT}ME REALLY MAD!(*RESPONSE*)",
-    "fr": "  TOI CONFIANT! TROP CONFIANT!{SAUT}MOI VRAI FOU!(*RESPONSE*)"
+    "fr": "  TOI CONFIANT! TROP CONFIANT!{SAUT}MOI VRAI FÂCHÉ!(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0521",
@@ -212,7 +212,7 @@
   {
     "id": "WORM.BIN:text:0548",
     "en": "   ME SERIOUS! IT REAL RUDE TO LAUGH!{SAUT}YOU ANNOYING!(*RESPONSE*)",
-    "fr": "   MOI SÉRIEUX! RIRE VRAI RUDE!{SAUT}TOI PÉNIBLE!(*RESPONSE*)"
+    "fr": "   MOI SÉRIEUX! RIRE VRAI MALPOLI!{SAUT}TOI PÉNIBLE!(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0549",
@@ -222,7 +222,7 @@
   {
     "id": "WORM.BIN:text:0550",
     "en": "  WHY GET EMBARRASSED? ME NO GET{SAUT}HUMANS...(*RESPONSE*)",
-    "fr": "  POURQUOI GÊNÉ? MOI PAS PIGER{SAUT}HUMAINS...(*RESPONSE*)"
+    "fr": "  POURQUOI GÊNÉ?{SAUT}MOI PAS PIGER HUMAINS...(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0551",
@@ -237,7 +237,7 @@
   {
     "id": "WORM.BIN:text:0553",
     "en": "  YOU SUPER RUDE! ME RIP YOU APART{SAUT}NO MATTER WHAT!(*RESPONSE*)",
-    "fr": "  TOI SUPER RUDE! MOI DÉCHIRER TOI{SAUT}QUOI QU'IL ARRIVE!(*RESPONSE*)"
+    "fr": "  TOI SUPER MALPOLI! MOI DÉCHIRER TOI{SAUT}QUOI QU'IL ARRIVE!(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0554",
@@ -373,7 +373,7 @@
   {
     "id": "WORM.BIN:text:0580",
     "en": "   ME NO SAY TWICE! YOU WRITE DOWN!{SAUT}GWAOHHHH!(*RESPONSE*)",
-    "fr": "   MOI PAS RÉPÉTER! TOI NOTER!{SAUT}GWAOHHHH!(*RESPONSE*)"
+    "fr": "   MOI PAS RÉPÉTER!{SAUT}TOI NOTER! GWAOHHHH!(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0581",
@@ -388,7 +388,7 @@
   {
     "id": "WORM.BIN:text:0583",
     "en": "  THAT NOT DRAGON SONG! IT A GOOD{SAUT}MIX THOUGH.(*RESPONSE*)",
-    "fr": "  PAS CHANT DE DRAGON! MAIS BON{SAUT}MÉLANGE.(*RESPONSE*)"
+    "fr": "  PAS CHANT DE DRAGON!{SAUT}MAIS BON MÉLANGE.(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0584",
@@ -463,12 +463,12 @@
   {
     "id": "WORM.BIN:text:0599",
     "en": "   WHAT YOU THINKING? HUMANS TOO{SAUT}SELF-CONSCIOUS.(*RESPONSE*)",
-    "fr": "   TOI PENSER QUOI? HUMAINS TROP{SAUT}COMPLEXÉS.(*RESPONSE*)"
+    "fr": "   TOI PENSER QUOI?{SAUT}HUMAINS TROP COMPLEXÉS.(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0600",
     "en": "  YOU ANNOYING! ME MAD!(*RESPONSE*)",
-    "fr": "  TOI PÉNIBLE! MOI FOU!(*RESPONSE*)"
+    "fr": "  TOI PÉNIBLE! MOI FÂCHÉ!(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0601",

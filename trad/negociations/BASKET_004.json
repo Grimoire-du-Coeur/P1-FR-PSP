@@ -139,7 +139,7 @@
   {
     "id": "BASKET.BIN:text:0336",
     "en": "Y'know, with girls... It makes me feel{SAUT}kinda guilty, so I don't really like{SAUT}to...(*RESPONSE*)",
-    "fr": "Tu sais, avec les filles... Ça me met{SAUT}mal à l'aise, alors j'aime pas{SAUT}trop...(*RESPONSE*)"
+    "fr": "Tu sais, avec les filles...{SAUT}Ça me met mal à l'aise,{SAUT}alors j'aime pas trop...(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0337",
@@ -239,7 +239,7 @@
   {
     "id": "BASKET.BIN:text:0358",
     "en": "Don't even think about pullin' the wool{SAUT}over my eyes! I-I... I... I won't be{SAUT}fooled...(*RESPONSE*)",
-    "fr": "Pense même pas à m'embobiner! Je-Je...{SAUT}Je... Je me ferai pas{SAUT}avoir...(*RESPONSE*)"
+    "fr": "Pense même pas à m'embobiner!{SAUT}Je-Je... Je...{SAUT}Je me ferai pas avoir...(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0359",
@@ -359,7 +359,7 @@
   {
     "id": "BASKET.BIN:text:0382",
     "en": "Oooh, you're a stand-up guy! That makes{SAUT}me happy.(*RESPONSE*)",
-    "fr": "Oooh, tu es un type bien! Ça me fait{SAUT}plaisir.(*RESPONSE*)"
+    "fr": "Oooh, tu es un type bien!{SAUT}Ça me fait plaisir.(*RESPONSE*)"
   },
   {
     "id": "BASKET.BIN:text:0383",

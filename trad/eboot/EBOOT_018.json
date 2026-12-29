@@ -38,7 +38,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_264232",
     "en": "remove the Memory Stick[0019].(*TERMINATOR*)",
-    "fr": "pas le Memory Stick[0019].(*TERMINATOR*)",
+    "fr": "le Memory Stick[0019].(*TERMINATOR*)",
     "max": 24,
     "_occurrences": 2
   },
@@ -57,25 +57,25 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_26430C",
     "en": "This game can autosave. The Memory Stick[0019]{SAUT}",
-    "fr": "Sauvegarde auto activée. Le Memory Stick[0019]{SAUT}",
+    "fr": "Sauvegarde auto: le témoin Memory Stick[0019]{SAUT}",
     "max": 40
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_264360",
     "en": "access indicator will blink during{SAUT}",
-    "fr": "clignote pendant la sauvegarde: ne{SAUT}",
+    "fr": "clignote pendant la sauvegarde. Ne{SAUT}",
     "max": 34
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2643A6",
     "en": "autosaving, so please do not remove the{SAUT}",
-    "fr": "le retirez pas et n'éteignez pas la{SAUT}",
+    "fr": "coupez pas la console et ne retirez pas{SAUT}",
     "max": 39
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2643F6",
     "en": "Memory Stick[0019] or turn the power off.(*TERMINATOR*)",
-    "fr": "console (Memory Stick[0019] compris).(*TERMINATOR*)",
+    "fr": "le Memory Stick[0019] à ce moment-là.(*TERMINATOR*)",
     "max": 35
   },
   {

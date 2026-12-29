@@ -218,7 +218,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29E822",
     "en": "Eriko! Get back!{ATTENTE}",
-    "fr": "Eriko! Recule!{ATTENTE}",
+    "fr": "Eriko! Reculez!{ATTENTE}",
     "max": 16
   },
   {
@@ -260,7 +260,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_29EA0E",
     "en": "I'll never forgive you bastards!{ATTENTE}",
-    "fr": "Je vous pardonne pas, salauds!{ATTENTE}",
+    "fr": "Vous me le paierez, ordures!{ATTENTE}",
     "max": 32
   },
   {
@@ -272,7 +272,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A1E92",
     "en": " [FF15]'s Persona, (*TEXTBOX_PARAM*)[0600][FF0C](*TEXTBOX_PARAM*) ,{SAUT}",
-    "fr": "Persona: [FF15], (*TEXTBOX_PARAM*)[0600][FF0C](*TEXTBOX_PARAM*) ,{SAUT}",
+    "fr": "[FF15]: Persona (*TEXTBOX_PARAM*)[0600][FF0C](*TEXTBOX_PARAM*) {SAUT}",
     "max": 15
   },
   {
@@ -292,14 +292,14 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A1F22",
     "en": " > [FF15]'s Persona, (*TEXTBOX_PARAM*)[0600][FF0C](*TEXTBOX_PARAM*) ,{SAUT}",
-    "fr": "> Persona: [FF15], (*TEXTBOX_PARAM*)[0600][FF0C](*TEXTBOX_PARAM*) ,{SAUT}",
+    "fr": "> [FF15]: Persona (*TEXTBOX_PARAM*)[0600][FF0C](*TEXTBOX_PARAM*) {SAUT}",
     "max": 17,
     "_occurrences": 3
   },
   {
     "id": "EBOOT.BIN:BE2:OFF_2A1F50",
     "en": "reached rank (*VALUE*)!{ATTENTE}",
-    "fr": "passe rang (*VALUE*)!{ATTENTE}",
+    "fr": "est au rang (*VALUE*)!{ATTENTE}",
     "max": 14,
     "_occurrences": 2
   },
@@ -480,7 +480,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A551A",
     "en": "Daaaamn! [FFFC]So this is an (*TEXTBOX_PARAM*)[0500]Avatar(*TEXTBOX_PARAM*) , huh?[FFFC]{SAUT}",
-    "fr": "Ouaaah! [FFFC]Alors c'est ça, un (*TEXTBOX_PARAM*)[0500]Avatar(*TEXTBOX_PARAM*)?[FFFC]{SAUT}",
+    "fr": "Ouaaah! [FFFC]Alors c'est ça, un (*TEXTBOX_PARAM*)[0500]Avatar(*TEXTBOX_PARAM*) ?[FFFC]{SAUT}",
     "max": 36
   },
   {
@@ -498,7 +498,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A55E0",
     "en": "Isn't this an (*TEXTBOX_PARAM*)[0500]Avatar(*TEXTBOX_PARAM*) {SAUT}",
-    "fr": "C'est pas un (*TEXTBOX_PARAM*)[0500]Avatar(*TEXTBOX_PARAM*)?{SAUT}",
+    "fr": "C'est pas un (*TEXTBOX_PARAM*)[0500]Avatar(*TEXTBOX_PARAM*) ?{SAUT}",
     "max": 21
   },
   {
@@ -510,7 +510,7 @@
   {
     "id": "EBOOT.BIN:BE2:OFF_2A5678",
     "en": "Avatar(*TEXTBOX_PARAM*) !{FERME}",
-    "fr": "Avatar(*TEXTBOX_PARAM*)!{FERME}",
+    "fr": "Avatar(*TEXTBOX_PARAM*) !{FERME}",
     "max": 8
   },
   {

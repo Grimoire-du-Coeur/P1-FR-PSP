@@ -333,7 +333,7 @@
     "locuteur": "Female student",
     "en": "Uch, you're always so rude. The sports{SAUT}festival is still a month off.{ATTENTE}",
     "locuteur_fr": "Élève",
-    "fr": "Pff, toujours aussi grossier. La fête{SAUT}du sport, c'est dans un mois.{ATTENTE}"
+    "fr": "Pff, toujours aussi grossier. Le festival{SAUT}sportif, c'est dans un mois.{ATTENTE}"
   },
   {
     "id": "E0.BIN:064:0048",

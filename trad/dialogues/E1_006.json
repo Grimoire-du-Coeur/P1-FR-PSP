@@ -41,14 +41,14 @@
     "locuteur": "Mysterious butterfly",
     "en": "Be fully prepared for the menace within.{SAUT}Though you may be equal to the task...{ATTENTE}",
     "locuteur_fr": "Papillon mystérieux",
-    "fr": "Prépare-toi bien à la menace qui y rôde.{SAUT}Tu es peut-être de taille, pourtant...{ATTENTE}"
+    "fr": "Préparez-vous à la menace qui y rôde.{SAUT}Vous êtes peut-être de taille...{ATTENTE}"
   },
   {
     "id": "E1.BIN:013:0016",
     "locuteur": "Mysterious butterfly",
     "en": "Your chances of survival are low, but if{SAUT}you insist on going, I will not stop you.{ATTENTE}",
     "locuteur_fr": "Papillon mystérieux",
-    "fr": "Tes chances de survie sont minces, mais{SAUT}si tu insistes, je ne t'arrêterai pas.{ATTENTE}"
+    "fr": "Vos chances sont minces, mais si vous{SAUT}insistez, je ne vous arrêterai pas.{ATTENTE}"
   },
   {
     "id": "E1.BIN:013:0019",
@@ -196,7 +196,7 @@
     "locuteur": "Nanjo",
     "en": "I pity them, but there isn't time to{SAUT}waste. We could be next.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Dommage, mais pas de temps{SAUT}à perdre. On est les prochains.{ATTENTE}"
+    "fr": "Dommage, mais le temps presse.{SAUT}Nous serons les prochains.{ATTENTE}"
   },
   {
     "id": "E1.BIN:033:0005",
@@ -217,7 +217,7 @@
     "locuteur": "Brown",
     "en": "Damn that Snow Queen!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Rah Reine des Neiges!{ATTENTE}"
+    "fr": "Maudite Reine des Neiges!{ATTENTE}"
   },
   {
     "id": "E1.BIN:033:0008",
@@ -266,7 +266,7 @@
     "locuteur": "Nanjo",
     "en": "Even if they are only sleeping, it's odd{SAUT}they should be here and not at school.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Même s'ils dorment, c'est étrange{SAUT}qu'ils soient ici et pas à l'école.{ATTENTE}"
+    "fr": "Même s'ils dorment, c'est étrange qu'ils{SAUT}soient ici et non au lycée.{ATTENTE}"
   },
   {
     "id": "E1.BIN:033:0015",
@@ -385,7 +385,7 @@
     "locuteur": "Nanjo",
     "en": "If they're not in mortal peril, it should{SAUT}be fine to leave them. We don't have time.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "S'ils ne risquent pas la mort, on peut{SAUT}les laisser. Le temps presse.{ATTENTE}"
+    "fr": "S'ils ne risquent pas la mort,{SAUT}laissons-les. Le temps presse.{ATTENTE}"
   },
   {
     "id": "E1.BIN:033:0032",
@@ -413,7 +413,7 @@
     "locuteur": "Nanjo",
     "en": "I'd like it if we could spend as little{SAUT}time here as possible.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "J'aimerais qu'on reste ici{SAUT}le moins longtemps possible.{ATTENTE}"
+    "fr": "Restons ici le moins longtemps{SAUT}possible, je vous prie.{ATTENTE}"
   },
   {
     "id": "E1.BIN:033:0036",

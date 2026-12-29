@@ -130,7 +130,7 @@
     "locuteur": "Mark",
     "en": "I mean, my mom, crying over it...{SAUT}It bugs the hell out of me.{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "Enfin, ma mère, en pleurer...{SAUT}Ça me rend dingue.{ATTENTE}"
+    "fr": "Enfin, ma mère, en larmes...{SAUT}Ça me rend dingue.{ATTENTE}"
   },
   {
     "id": "E2.BIN:166:0007",
@@ -198,7 +198,7 @@
   {
     "id": "E2.BIN:167:0003",
     "en": "{FERME}  (*TEXTBOX_PARAM,0300*)> Yuko Himeno{SAUT}You knew her as a kind girl working part-{SAUT}time to support her family, but...(*TEXTBOX_PARAM,0000*){ATTENTE}",
-    "fr": "{FERME}  (*TEXTBOX_PARAM,0300*)> Yuko Himeno{SAUT}Vous la connaissiez gentille, au petit{SAUT}boulot pour sa famille, mais...(*TEXTBOX_PARAM,0000*){ATTENTE}",
+    "fr": "{FERME}  (*TEXTBOX_PARAM,0300*)> Yuko Himeno{SAUT}Vous la connaissiez gentille: elle{SAUT}travaillait pour sa famille, mais...(*TEXTBOX_PARAM,0000*){ATTENTE}",
     "_occurrences": 2
   },
   {
@@ -507,7 +507,7 @@
     "locuteur": "Nurse Natsumi",
     "en": "Oh, (*APELLIDO_HEROE*), did you hurt yourself?{ATTENTE}",
     "locuteur_fr": "Natsumi",
-    "fr": "Oh, (*APELLIDO_HEROE*), vous êtes blessé?{ATTENTE}"
+    "fr": "Oh, (*APELLIDO_HEROE*), tu es blessé?{ATTENTE}"
   },
   {
     "id": "E2.BIN:169:0013",
@@ -621,7 +621,7 @@
     "locuteur": "Mark",
     "en": "Heh, guy got what he deserved!{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "Hé, bien fait pour lui!{ATTENTE}"
+    "fr": "Heh, bien fait pour lui!{ATTENTE}"
   },
   {
     "id": "E2.BIN:170:0004",

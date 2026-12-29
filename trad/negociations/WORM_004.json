@@ -12,7 +12,7 @@
   {
     "id": "WORM.BIN:text:0304",
     "en": "...YOU TOO BIG! ME WOULD DISLOCATE{SAUT}JAW...(*OPTION*)",
-    "fr": "...TOI TROP GROS! MOI DÉBOÎTER{SAUT}MÂCHOIRE...(*OPTION*)"
+    "fr": "...TOI TROP GROS!{SAUT}MOI DÉBOÎTER MÂCHOIRE...(*OPTION*)"
   },
   {
     "id": "WORM.BIN:text:0305",
@@ -232,7 +232,7 @@
   {
     "id": "WORM.BIN:text:0348",
     "en": "   GWAOHHHH! ME EAT YOU WHOLE!{SAUT}REALLY MAD!(*OPTION*)",
-    "fr": "   GWAOHHHH! MOI MANGER TOI ENTIER!{SAUT}VRAI FOU!(*OPTION*)"
+    "fr": "   GWAOHHHH! MOI MANGER TOI ENTIER!{SAUT}VRAI FÂCHÉ!(*OPTION*)"
   },
   {
     "id": "WORM.BIN:text:0349",
@@ -323,7 +323,7 @@
   {
     "id": "WORM.BIN:text:0366",
     "en": "AWOOOOH! LIFE STONE! LIFE STONE!{SAUT}AWOOOOH!(*RESPONSE*)",
-    "fr": "AWOOOOH! PIERRE DE VIE! PIERRE!{SAUT}AWOOOOH!(*RESPONSE*)"
+    "fr": "AWOOOOH! PIERRE DE VIE!{SAUT}PIERRE! AWOOOOH!(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0367",
@@ -388,7 +388,7 @@
   {
     "id": "WORM.BIN:text:0380",
     "en": "  YOU UNDERSTAND... ME WON'T GNAW{SAUT}ON YOU.(*RESPONSE*)",
-    "fr": "  TOI PIGER... MOI PAS MORDRE{SAUT}TOI.(*RESPONSE*)"
+    "fr": "  TOI PIGER...{SAUT}MOI PAS MORDRE TOI.(*RESPONSE*)"
   },
   {
     "id": "WORM.BIN:text:0381",

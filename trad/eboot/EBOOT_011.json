@@ -103,7 +103,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D9ED6",
     "en": "[0000]Dis-Poison{FERME}",
-    "fr": "Antipoison{FERME}",
+    "fr": "Anti-poison{FERME}",
     "max": 10,
     "_occurrences": 3
   },
@@ -130,7 +130,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2D9F36",
     "en": "[0000]Flash[0000]Tablet{FERME}",
-    "fr": "Plaque[0000]Flash{FERME}",
+    "fr": "Plaque[0000]éclair{FERME}",
     "max": 11
   },
   {
@@ -163,7 +163,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2DA016",
     "en": "[0000]Dark[0000]Wave[0000]Tablet{FERME}",
-    "fr": "Plaque[0000]Dark[0000]Wave{FERME}",
+    "fr": "Plaque[0000]d'ombre{FERME}",
     "max": 14
   },
   {
@@ -221,7 +221,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2DA15A",
     "en": "[0000]Light[0000]Wave[0000]Tablet{FERME}",
-    "fr": "Plaque[0000]Light[0000]Wave{FERME}",
+    "fr": "Plaque[0000]de[0000]lumière{FERME}",
     "max": 15
   },
   {
@@ -272,7 +272,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2DA3D8",
     "en": "Platinum[0000]Queen{FERME}",
-    "fr": "Reine[0000]Platine{FERME}",
+    "fr": "Reine[0000]platine{FERME}",
     "max": 13
   },
   {
@@ -303,7 +303,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2DA5A6",
     "en": "[0000]Bead{FERME}",
-    "fr": "Bead{FERME}",
+    "fr": "Perle{FERME}",
     "max": 4,
     "_occurrences": 2
   },
@@ -341,7 +341,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2DA8F8",
     "en": "Millionaire[0000]Bomb{FERME}",
-    "fr": "Bombe[0000]Million{FERME}",
+    "fr": "Bombe[0000]million{FERME}",
     "max": 15
   },
   {
@@ -359,7 +359,7 @@
   {
     "id": "EBOOT.BIN:BE:OFF_2DAA6A",
     "en": "[0000]Half[0000]Moon[0000]Tablet{FERME}",
-    "fr": "Plaque[0000]Half[0000]Moon{FERME}",
+    "fr": "Plaque[0000]demi-lune{FERME}",
     "max": 14
   },
   {

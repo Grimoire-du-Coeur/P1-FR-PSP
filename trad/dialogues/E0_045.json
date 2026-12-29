@@ -444,7 +444,7 @@
     "locuteur": "Maki",
     "en": "So it's not just me... Everyone has{SAUT}different selves.{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "Donc pas que moi... Chacun a des{SAUT}moi différents.{ATTENTE}"
+    "fr": "Donc pas seulement moi... Chacun a des{SAUT}moi différents.{ATTENTE}"
   },
   {
     "id": "E0.BIN:199:0035",
@@ -466,7 +466,7 @@
   {
     "id": "E0.BIN:199:0038",
     "en": "{FERME}   > Obtained (*TEXTBOX_STYLE*)β(*TEXTBOX_PARAM,0500*)Rosetta Stone(*TEXTBOX_PARAM,0000*), (*TEXTBOX_STYLE*)β(*TEXTBOX_PARAM,0500*)Pasque{SAUT}Flower(*TEXTBOX_PARAM,0000*), (*TEXTBOX_STYLE*)β(*TEXTBOX_PARAM,0500*)Purified Water(*TEXTBOX_PARAM,0000*)...{ATTENTE}",
-    "fr": "{FERME}   > Obtenu : (*TEXTBOX_STYLE*)β(*TEXTBOX_PARAM,0500*)Pierre de Rosette(*TEXTBOX_PARAM,0000*), (*TEXTBOX_STYLE*)β(*TEXTBOX_PARAM,0500*)Fleur de{SAUT}Pâques(*TEXTBOX_PARAM,0000*), (*TEXTBOX_STYLE*)β(*TEXTBOX_PARAM,0500*)Eau purifiée(*TEXTBOX_PARAM,0000*)...{ATTENTE}"
+    "fr": "{FERME}   > Obtenu: (*TEXTBOX_STYLE*)β(*TEXTBOX_PARAM,0500*)Pierre de Rosette(*TEXTBOX_PARAM,0000*), (*TEXTBOX_STYLE*)β(*TEXTBOX_PARAM,0500*)Fleur de{SAUT}Pâques(*TEXTBOX_PARAM,0000*), (*TEXTBOX_STYLE*)β(*TEXTBOX_PARAM,0500*)Eau purifiée(*TEXTBOX_PARAM,0000*)...{ATTENTE}"
   },
   {
     "id": "E0.BIN:199:0039",
@@ -476,7 +476,7 @@
   {
     "id": "E0.BIN:199:0040",
     "en": "{FERME}  > Obtained (*TEXTBOX_STYLE*)β(*TEXTBOX_PARAM,0500*)Rosetta Stone(*TEXTBOX_PARAM,0000*), (*TEXTBOX_STYLE*)β(*TEXTBOX_PARAM,0500*)Pasque{SAUT}Flower(*TEXTBOX_PARAM,0000*), (*TEXTBOX_STYLE*)β(*TEXTBOX_PARAM,0500*)Purified Water(*TEXTBOX_PARAM,0000*)...{ATTENTE}",
-    "fr": "{FERME}  > Obtenu : (*TEXTBOX_STYLE*)β(*TEXTBOX_PARAM,0500*)Pierre de Rosette(*TEXTBOX_PARAM,0000*), (*TEXTBOX_STYLE*)β(*TEXTBOX_PARAM,0500*)Fleur de{SAUT}Pâques(*TEXTBOX_PARAM,0000*), (*TEXTBOX_STYLE*)β(*TEXTBOX_PARAM,0500*)Eau purifiée(*TEXTBOX_PARAM,0000*)...{ATTENTE}"
+    "fr": "{FERME}  > Obtenu: (*TEXTBOX_STYLE*)β(*TEXTBOX_PARAM,0500*)Pierre de Rosette(*TEXTBOX_PARAM,0000*), (*TEXTBOX_STYLE*)β(*TEXTBOX_PARAM,0500*)Fleur de{SAUT}Pâques(*TEXTBOX_PARAM,0000*), (*TEXTBOX_STYLE*)β(*TEXTBOX_PARAM,0500*)Eau purifiée(*TEXTBOX_PARAM,0000*)...{ATTENTE}"
   },
   {
     "id": "E0.BIN:199:0041",
@@ -486,7 +486,7 @@
   {
     "id": "E0.BIN:199:0042",
     "en": "{FERME} > Obtained (*TEXTBOX_STYLE*)β(*TEXTBOX_PARAM,0500*)Rosetta Stone(*TEXTBOX_PARAM,0000*), (*TEXTBOX_STYLE*)β(*TEXTBOX_PARAM,0500*)Pasque{SAUT}Flower(*TEXTBOX_PARAM,0000*), (*TEXTBOX_STYLE*)β(*TEXTBOX_PARAM,0500*)Purified Water(*TEXTBOX_PARAM,0000*)...{ATTENTE}",
-    "fr": "{FERME} > Obtenu : (*TEXTBOX_STYLE*)β(*TEXTBOX_PARAM,0500*)Pierre de Rosette(*TEXTBOX_PARAM,0000*), (*TEXTBOX_STYLE*)β(*TEXTBOX_PARAM,0500*)Fleur de{SAUT}Pâques(*TEXTBOX_PARAM,0000*), (*TEXTBOX_STYLE*)β(*TEXTBOX_PARAM,0500*)Eau purifiée(*TEXTBOX_PARAM,0000*)...{ATTENTE}",
+    "fr": "{FERME} > Obtenu: (*TEXTBOX_STYLE*)β(*TEXTBOX_PARAM,0500*)Pierre de Rosette(*TEXTBOX_PARAM,0000*), (*TEXTBOX_STYLE*)β(*TEXTBOX_PARAM,0500*)Fleur de{SAUT}Pâques(*TEXTBOX_PARAM,0000*), (*TEXTBOX_STYLE*)β(*TEXTBOX_PARAM,0500*)Eau purifiée(*TEXTBOX_PARAM,0000*)...{ATTENTE}",
     "_occurrences": 2
   },
   {
@@ -516,7 +516,7 @@
     "locuteur": "Maki",
     "en": "Aha! Found you, real-me!{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "Aha! Te voilà, vrai moi!{ATTENTE}"
+    "fr": "Aha! Te voilà, vraie moi!{ATTENTE}"
   },
   {
     "id": "E0.BIN:201:0002",
@@ -565,7 +565,7 @@
     "locuteur": "Maki",
     "en": "Stop that! I don't want to hear that{SAUT}kind of talk from my own mouth!{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "Arrête! Je veux pas entendre ça{SAUT}de ma propre bouche!{ATTENTE}",
+    "fr": "Arrête! Je ne veux pas entendre ça{SAUT}de ma propre bouche!{ATTENTE}",
     "_occurrences": 4
   },
   {
@@ -662,7 +662,7 @@
     "locuteur": "Maki",
     "en": "I... really didn't want you to see me{SAUT}this way, (*APELLIDO_HEROE*)...{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "Je... voulais pas que tu me voies{SAUT}comme ça, (*APELLIDO_HEROE*)...{ATTENTE}"
+    "fr": "Je... ne voulais pas que tu me voies{SAUT}comme ça, (*APELLIDO_HEROE*)...{ATTENTE}"
   },
   {
     "id": "E0.BIN:201:0041",

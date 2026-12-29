@@ -2,7 +2,7 @@
   {
     "id": "KOROU.BIN:text:0304",
     "en": " Wh-Whatchya plannin' on rippin'!?{SAUT}I don't understand you scary humans at{SAUT}all...(*RESPONSE*)",
-    "fr": " Qu-Qu'est-ce que tu comptes arracher!?{SAUT}Je comprends rien à vous, humains{SAUT}effrayants...(*RESPONSE*)"
+    "fr": " Qu-Qu'est-ce que tu comptes arracher!?{SAUT}Je comprends rien à vous,{SAUT}humains effrayants...(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0305",
@@ -55,7 +55,7 @@
   {
     "id": "KOROU.BIN:text:0314",
     "en": "   Oh... You knew... Well roll me in corn{SAUT}flour and call me dinner. I got upset{SAUT}over nothin'.(*RESPONSE*)",
-    "fr": "   Oh... Tu savais... Eh bien, j'en reviens{SAUT}pas. Je me suis fâché pour{SAUT}rien.(*RESPONSE*)"
+    "fr": "   Oh... Tu savais...{SAUT}Eh bien, j'en reviens pas.{SAUT}Je me suis fâché pour rien.(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0315",
@@ -95,7 +95,7 @@
   {
     "id": "KOROU.BIN:text:0322",
     "en": "   Hrm... That one wasn't too bad. Kinda{SAUT}soothing.(*RESPONSE*)",
-    "fr": "   Hrm... Celle-là était pas si mal. Plutôt{SAUT}apaisante.(*RESPONSE*)"
+    "fr": "   Hrm... Celle-là était pas si mal.{SAUT}Plutôt apaisante.(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0323",
@@ -200,7 +200,7 @@
   {
     "id": "KOROU.BIN:text:0343",
     "en": "Oh... That all? Well roll me in corn{SAUT}flour and call me dinner. I got upset{SAUT}over nothin'.(*RESPONSE*)",
-    "fr": "Oh... C'est tout? Eh bien, j'en reviens{SAUT}pas. Je me suis fâché pour{SAUT}rien.(*RESPONSE*)"
+    "fr": "Oh... C'est tout?{SAUT}Eh bien, j'en reviens pas.{SAUT}Je me suis fâché pour rien.(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0344",
@@ -225,7 +225,7 @@
   {
     "id": "KOROU.BIN:text:0348",
     "en": "Argh! It's a matter of fact! Stop{SAUT}your jibberjabberin'!(*RESPONSE*)",
-    "fr": "Argh! C'est un fait! Arrête ton{SAUT}baratin!(*RESPONSE*)"
+    "fr": "Argh! C'est un fait!{SAUT}Arrête ton baratin!(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0349",
@@ -420,7 +420,7 @@
   {
     "id": "KOROU.BIN:text:0387",
     "en": "No! That's not good! I'll fix ya right{SAUT}up!(*RESPONSE*)",
-    "fr": "Non! C'est pas bon! Je vais te remettre{SAUT}d'aplomb!(*RESPONSE*)"
+    "fr": "Non! C'est pas bon!{SAUT}Je vais te remettre d'aplomb!(*RESPONSE*)"
   },
   {
     "id": "KOROU.BIN:text:0388",

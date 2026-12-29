@@ -2,7 +2,7 @@
   {
     "id": "KOUMAN.BIN:text:0000",
     "en": "Hmm... Your opinion is foolish, but{SAUT}amusing nonetheless. Consider yourself{SAUT}lucky.{ATTENTE}",
-    "fr": "Hmm... Ton avis est sot, mais amusant{SAUT}malgré tout. Estime-toi{SAUT}chanceux.{ATTENTE}"
+    "fr": "Hmm... Ton avis est sot,{SAUT}mais amusant malgré tout.{SAUT}Estime-toi chanceux.{ATTENTE}"
   },
   {
     "id": "KOUMAN.BIN:text:0001",
@@ -279,7 +279,7 @@
   {
     "id": "KOUMAN.BIN:text:0055",
     "en": "  That is your principle? Then answer me{SAUT}this! Are you contented with killing{SAUT}demons?[FFFD][2DFF][F500]  A fool's expression of foolishness!{SAUT}Place a priority on thinking before you{SAUT}open your mouth![FFFD][2EFF][F500] Don't make me laugh! You would be lucky{SAUT}to hold a dead man's attention with{SAUT}such childish preaching!(*RESPONSE*)",
-    "fr": "  C'est là ton principe? Alors réponds à{SAUT}ceci! Te contentes-tu de tuer des{SAUT}démons?[FFFD][2DFF][F500]  L'expression de la sottise par un sot!{SAUT}Donne la priorité à la pensée avant{SAUT}d'ouvrir la bouche![FFFD][2EFF][F500] Ne me fais pas rire! Tu aurais de la{SAUT}chance de retenir l'attention d'un mort{SAUT}avec un prêche si puéril!(*RESPONSE*)"
+    "fr": "  C'est là ton principe?{SAUT}Alors réponds à ceci!{SAUT}Te contentes-tu de tuer des démons?[FFFD][2DFF][F500]  L'expression de la sottise par un sot!{SAUT}Donne la priorité à la pensée avant{SAUT}d'ouvrir la bouche![FFFD][2EFF][F500] Ne me fais pas rire! Tu aurais de la{SAUT}chance de retenir l'attention d'un mort{SAUT}avec un prêche si puéril!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0056",
@@ -294,7 +294,7 @@
   {
     "id": "KOUMAN.BIN:text:0058",
     "en": "Hm... Do you inferior beings have no{SAUT}sense of fear? What emotions do I stir{SAUT}in you?[FFFD][30FF][F500]  Child! I am the wrong demon for this{SAUT}display of arrogance! Now is your only{SAUT}chance to apologize.[FFFD][31FF][F500] What are you weaklings saying!? I hope{SAUT}you die from hitting your head on the{SAUT}corner of tofu!(*RESPONSE*)",
-    "fr": "Hm... Vous les êtres inférieurs n'avez{SAUT}aucun sens de la peur? Quelles émotions{SAUT}éveille-je en toi?[FFFD][30FF][F500]  Enfant! Je suis le mauvais démon pour{SAUT}cette arrogance! C'est ta seule chance{SAUT}de t'excuser.[FFFD][31FF][F500] Que dites-vous, faibles!? J'espère que{SAUT}tu mourras en te cognant la tête au{SAUT}coin d'un tofu!(*RESPONSE*)"
+    "fr": "Hm... Vous les êtres inférieurs n'avez{SAUT}aucun sens de la peur? Quelles émotions{SAUT}éveillé-je en toi?[FFFD][30FF][F500]  Enfant! Je suis le mauvais démon pour{SAUT}cette arrogance! C'est ta seule chance{SAUT}de t'excuser.[FFFD][31FF][F500] Que dites-vous, faibles!? J'espère que{SAUT}tu mourras en te cognant la tête au{SAUT}coin d'un tofu!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0059",
@@ -414,7 +414,7 @@
   {
     "id": "KOUMAN.BIN:text:0083",
     "en": " Hmm... I like your song. Did you write{SAUT}it yourself?[FFFD][44FF][F500]  You can stop that now! Your voice is not{SAUT}something to be endured for this long!(*RESPONSE*)",
-    "fr": " Hmm... J'aime ton chant. L'as-tu écrit{SAUT}toi-même?[FFFD][44FF][F500]  Tu peux arrêter! Ta voix n'est pas{SAUT}une chose à endurer si longtemps!(*RESPONSE*)"
+    "fr": " Hmm... J'aime ton chant.{SAUT}L'as-tu écrit toi-même?[FFFD][44FF][F500]  Tu peux arrêter! Ta voix n'est pas{SAUT}une chose à endurer si longtemps!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0084",

@@ -46,7 +46,7 @@
     "locuteur": "Nanjo",
     "en": "Kandori... We meet again.{ATTENTE}",
     "locuteur_fr": "Nanjo",
-    "fr": "Kandori... Nous nous retrouvons.{ATTENTE}"
+    "fr": "Kandori... Nous revoilà.{ATTENTE}"
   },
   {
     "id": "E0.BIN:133:0007",
@@ -60,7 +60,7 @@
     "locuteur": "Maki",
     "en": "Aki! He's not your Daddy. Don't you{SAUT}know that!?{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "Aki! C'est pas ton papa. Tu le sais{SAUT}pas!?{ATTENTE}",
+    "fr": "Aki! Ce n'est pas ton papa. Tu ne{SAUT}le sais pas!?{ATTENTE}",
     "_occurrences": 2
   },
   {
@@ -194,7 +194,7 @@
     "locuteur": "Reiji",
     "en": "Shut up! My name's Kido! Reiji Kido!{ATTENTE}",
     "locuteur_fr": "Reiji",
-    "fr": "Tais-toi! Je m'appelle Kido! Reiji Kido!{ATTENTE}"
+    "fr": "Tais-toi! Moi, c'est Kido! Reiji Kido!{ATTENTE}"
   },
   {
     "id": "E0.BIN:133:0028",
@@ -264,7 +264,7 @@
     "locuteur": "Mark",
     "en": "Wh... What is that...? Don't tell me{SAUT}that's our town...{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "Qu... Qu'est-ce que c'est...? Pas{SAUT}notre ville, si...?{ATTENTE}"
+    "fr": "Qu... C'est quoi, ça...? Dites-moi{SAUT}que c'est pas notre ville...{ATTENTE}"
   },
   {
     "id": "E0.BIN:134:0001",
@@ -467,7 +467,7 @@
     "locuteur": "Kandori",
     "en": "But the joy of overcoming obstacles to{SAUT}obtain them is the highest bliss...{ATTENTE}",
     "locuteur_fr": "Kandori",
-    "fr": "Mais la joie de surmonter les obstacles{SAUT}pour les obtenir est la plus haute...{ATTENTE}"
+    "fr": "Mais la joie de vaincre les obstacles{SAUT}est la plus haute des félicités...{ATTENTE}"
   },
   {
     "id": "E0.BIN:134:0030",
@@ -481,7 +481,7 @@
     "locuteur": "Maki",
     "en": "Wait!{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "Stop!{ATTENTE}",
+    "fr": "Attendez!{ATTENTE}",
     "_occurrences": 2
   },
   {
@@ -489,6 +489,6 @@
     "locuteur": "Saurva",
     "en": "It is showtime! I'll make you dance...{SAUT}A dance of death!{ATTENTE}",
     "locuteur_fr": "Saurva",
-    "fr": "Place au spectacle! Tu vas danser...{SAUT}La danse de la mort!{ATTENTE}"
+    "fr": "Place au spectacle! Vous allez danser...{SAUT}La danse de la mort!{ATTENTE}"
   }
 ]

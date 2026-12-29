@@ -95,7 +95,7 @@
     "locuteur": "Brown",
     "en": "Like me!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Tel moi!{ATTENTE}"
+    "fr": "Comme moi!{ATTENTE}"
   },
   {
     "id": "E1.BIN:055:0014",
@@ -270,7 +270,7 @@
     "locuteur": "Hypnos",
     "en": "Then we can return to the bliss of{SAUT}dreams, just the two of us.{ATTENTE}",
     "locuteur_fr": "Hypnos",
-    "fr": "Puis on retrouvera la félicité des{SAUT}rêves, tous les deux.{ATTENTE}"
+    "fr": "Puis nous retrouverons la félicité des{SAUT}rêves, tous les deux.{ATTENTE}"
   },
   {
     "id": "E1.BIN:055:0039",
@@ -410,7 +410,7 @@
     "locuteur": "Hypnos",
     "en": "Insolent fool! Don't you dare touch Kumi!{ATTENTE}",
     "locuteur_fr": "Hypnos",
-    "fr": "Sombre insolent! N'ose pas toucher Kumi!{ATTENTE}"
+    "fr": "Insolent! Ne touche pas à Kumi!{ATTENTE}"
   },
   {
     "id": "E1.BIN:055:0059",

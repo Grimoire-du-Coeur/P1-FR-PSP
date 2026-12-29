@@ -67,7 +67,7 @@
   {
     "id": "KOUMAN.BIN:text:0115",
     "en": " ...That spirit... Is it real or not...?{SAUT}Do you fear death?[FFFD][5FFF][F500]   You say that to me...? Are you a fool,{SAUT}or...(*RESPONSE*)",
-    "fr": " ...Cet esprit... Est-il réel ou non...?{SAUT}Crains-tu la mort?[FFFD][5FFF][F500]   Tu me dis cela...? Es-tu un sot,{SAUT}ou...(*RESPONSE*)"
+    "fr": " ...Cet esprit... Est-il réel ou non...?{SAUT}Crains-tu la mort?[FFFD][5FFF][F500]   Tu me dis cela...?{SAUT}Es-tu un sot, ou...(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0116",
@@ -112,7 +112,7 @@
   {
     "id": "KOUMAN.BIN:text:0124",
     "en": "The weaker the dog, the louder the bark.{SAUT}How fitting. Would you like a bone to{SAUT}chew on?[FFFD][67FF][F500]  Normally, I would have already sent you{SAUT}to hell for that. However, on behalf of{SAUT}your courage, I will forgive you.(*RESPONSE*)",
-    "fr": "Plus le chien est faible, plus il aboie.{SAUT}Comme il sied. Veux-tu un os à{SAUT}ronger?[FFFD][67FF][F500]  Normalement, je t'aurais déjà envoyé en{SAUT}enfer pour cela. Mais au nom de ton{SAUT}courage, je te pardonne.(*RESPONSE*)"
+    "fr": "Plus le chien est faible,{SAUT}plus il aboie. Comme il sied.{SAUT}Veux-tu un os à ronger?[FFFD][67FF][F500]  Normalement, je t'aurais déjà envoyé en{SAUT}enfer pour cela. Mais au nom de ton{SAUT}courage, je te pardonne.(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0125",
@@ -227,7 +227,7 @@
   {
     "id": "KOUMAN.BIN:text:0147",
     "en": " YOU want to use my power!? Enough of{SAUT}your nonsense!(*RESPONSE*)",
-    "fr": " TOI, user de ma force!? Assez de tes{SAUT}absurdités!(*RESPONSE*)"
+    "fr": " TOI, user de ma force!?{SAUT}Assez de tes absurdités!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0148",
@@ -387,7 +387,7 @@
   {
     "id": "KOUMAN.BIN:text:0179",
     "en": "   What are you doing...? I don't get{SAUT}humans...(*RESPONSE*)",
-    "fr": "   Que fais-tu...? Je ne comprends pas les{SAUT}humains...(*RESPONSE*)"
+    "fr": "   Que fais-tu...?{SAUT}Je ne comprends pas les humains...(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0180",

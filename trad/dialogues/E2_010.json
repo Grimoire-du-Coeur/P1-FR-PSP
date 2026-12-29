@@ -287,7 +287,7 @@
     "locuteur": "Brown",
     "en": "This school can't contain my full glory!{SAUT}Mwahahahaha!{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "Ce lycée ne peut pas contenir toute ma{SAUT}splendeur! Mouhahaha!{ATTENTE}"
+    "fr": "Ce lycée ne peut pas contenir toute ma{SAUT}splendeur! Mwahahaha!{ATTENTE}"
   },
   {
     "id": "E2.BIN:173:0005",
@@ -413,7 +413,7 @@
     "locuteur": "Mark",
     "en": "Huh. There's no hole here.{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "Hm. Il n'y a pas de trou ici.{ATTENTE}"
+    "fr": "Hm. Y a pas de trou ici.{ATTENTE}"
   },
   {
     "id": "E2.BIN:174:0005",

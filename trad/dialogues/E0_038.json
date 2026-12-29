@@ -67,7 +67,7 @@
     "locuteur": "Brown",
     "en": "What the hell!? What, all of a sudden{SAUT}you're not in the mood anymore?{ATTENTE}",
     "locuteur_fr": "Brown",
-    "fr": "C'est quoi ce bordel!? Quoi, d'un coup{SAUT}tu n'es plus d'humeur?{ATTENTE}"
+    "fr": "C'est quoi ce bordel!? Quoi, d'un coup{SAUT}t'es plus d'humeur?{ATTENTE}"
   },
   {
     "id": "E0.BIN:147:0011",
@@ -201,7 +201,7 @@
     "locuteur": "Kandori",
     "en": "Boy... I allowed you to come here in{SAUT}order to ask you this:{ATTENTE}",
     "locuteur_fr": "Kandori",
-    "fr": "Garçon... je t'ai laissé venir ici{SAUT}pour te poser une question :{ATTENTE}"
+    "fr": "Garçon... je t'ai laissé venir ici{SAUT}pour te poser une question:{ATTENTE}"
   },
   {
     "id": "E0.BIN:147:0030",
@@ -496,7 +496,7 @@
     "locuteur": "Mark",
     "en": "Heh, looks like you're finally ready{SAUT}to throw down!{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "Hé, on dirait que tu es enfin prêt{SAUT}à te battre!{ATTENTE}"
+    "fr": "Heh, on dirait que tu es enfin prêt{SAUT}à te battre!{ATTENTE}"
   },
   {
     "id": "E0.BIN:147:0073",

@@ -122,14 +122,14 @@
     "id": "E2.BIN:183:0017",
     "locuteur": "Clerk",
     "en": "Welcome! Care to see our selection{SAUT}of weapons?{ATTENTE}",
-    "locuteur_fr": "Vendeur",
+    "locuteur_fr": "Vendeuse",
     "fr": "Bienvenue! Vous voulez voir notre choix{SAUT}d'armes?{ATTENTE}"
   },
   {
     "id": "E2.BIN:183:0018",
     "locuteur": "Clerk",
     "en": "Eek! {PAUSE}[2000]That doesn't open! {PAUSE}[2000]If you want to{SAUT}buy something, come to the counter!{ATTENTE}",
-    "locuteur_fr": "Vendeur",
+    "locuteur_fr": "Vendeuse",
     "fr": "Aïe! {PAUSE}[2000]Ça ne s'ouvre pas! {PAUSE}[2000]Pour acheter{SAUT}quelque chose, venez au comptoir!{ATTENTE}"
   },
   {
@@ -137,7 +137,7 @@
     "locuteur": "Maki",
     "en": "I don't get that lady... She says she's{SAUT}nervous when things are too nice.{ATTENTE}",
     "locuteur_fr": "Maki",
-    "fr": "Je comprends pas cette dame... Elle dit{SAUT}être nerveuse quand tout va trop bien.{ATTENTE}"
+    "fr": "Je ne la comprends pas... Elle dit{SAUT}être nerveuse quand tout va trop bien.{ATTENTE}"
   },
   {
     "id": "E2.BIN:184:0001",

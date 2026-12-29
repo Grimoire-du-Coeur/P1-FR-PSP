@@ -2,7 +2,7 @@
   {
     "id": "POLUTAR.BIN:text:0100",
     "en": "  Uuuurrrrgh! So what!? Will you shut up{SAUT}already!?(*RESPONSE*)",
-    "fr": "Rrraaah! Et alors!? Tu vas te taire,{SAUT}oui!?(*RESPONSE*)"
+    "fr": "Rrraaah! Et alors!?{SAUT}Tu vas te taire, oui!?(*RESPONSE*)"
   },
   {
     "id": "POLUTAR.BIN:text:0101",
@@ -392,7 +392,7 @@
   {
     "id": "POLUTAR.BIN:text:0178",
     "en": "{PAGE}I-I'm not good to eat... And I'm not{SAUT}crunchy in milk either...(*RESPONSE*)",
-    "fr": "{PAGE}J-Je suis pas bon à manger... Et je{SAUT}reste pas croustillant dans le lait...(*RESPONSE*)"
+    "fr": "{PAGE}J-Je suis pas bon à manger... Ni{SAUT}croustillant dans le lait...(*RESPONSE*)"
   },
   {
     "id": "POLUTAR.BIN:text:0179",
@@ -492,7 +492,7 @@
   {
     "id": "POLUTAR.BIN:text:0198",
     "en": "Ooohehehehe! Ooohehehe! That was REALLY{SAUT}fun! I'm so happy!(*OPTION*)",
-    "fr": "Ooohéhéhéhé! Ooohéhéhé! C'était VRAIMENT{SAUT}marrant! Je suis trop content!(*OPTION*)"
+    "fr": "Ooohéhéhéhé! Ooohéhéhé! C'était VRAIMENT{SAUT}marrant! Trop content!(*OPTION*)"
   },
   {
     "id": "POLUTAR.BIN:text:0199",

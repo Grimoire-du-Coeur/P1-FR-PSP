@@ -56,7 +56,7 @@
     "locuteur": "Yukino",
     "en": "I'm worried about the school... For some{SAUT}reason, I'm real nervous about it.{ATTENTE}",
     "locuteur_fr": "Yukino",
-    "fr": "Je m'inquiète pour l'école... Je sais{SAUT}pas pourquoi, ça me rend nerveuse.{ATTENTE}"
+    "fr": "Je m'inquiète pour le lycée... Je sais{SAUT}pas pourquoi, ça me rend nerveuse.{ATTENTE}"
   },
   {
     "id": "E2.BIN:046:0008",
@@ -143,7 +143,7 @@
     "locuteur": "Elly",
     "en": "You get to the shrine by going south{SAUT}past the shopping district.{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "On atteint le sanctuaire en allant au{SAUT}sud, après le quartier commerçant.{ATTENTE}"
+    "fr": "On atteint le temple en allant au{SAUT}sud, après le quartier commerçant.{ATTENTE}"
   },
   {
     "id": "E2.BIN:047:0008",
@@ -296,7 +296,7 @@
     "locuteur": "Mark",
     "en": "I like casinos too, but right now I{SAUT}just wanna hit up the shrine.{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "J'aime bien les casinos aussi, mais là{SAUT}je veux juste filer au sanctuaire.{ATTENTE}"
+    "fr": "J'aime bien les casinos aussi, mais là{SAUT}je veux juste filer au temple.{ATTENTE}"
   },
   {
     "id": "E2.BIN:048:0006",
@@ -521,7 +521,7 @@
     "locuteur": "Mark",
     "en": "Damn, this is pissin' me off... We gotta{SAUT}hurry and go to the shrine.{ATTENTE}",
     "locuteur_fr": "Mark",
-    "fr": "Zut, ça me gonfle... On doit se{SAUT}dépêcher d'aller au sanctuaire.{ATTENTE}"
+    "fr": "Zut, ça me gonfle... On doit se{SAUT}dépêcher d'aller au temple.{ATTENTE}"
   },
   {
     "id": "E2.BIN:049:0004",

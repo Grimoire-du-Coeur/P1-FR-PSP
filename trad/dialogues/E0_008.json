@@ -158,15 +158,15 @@
     "id": "E0.BIN:018:0022",
     "locuteur": "Clerk",
     "en": "Welcome!{ATTENTE}",
-    "locuteur_fr": "Vendeur",
-    "fr": "Salut!{ATTENTE}",
+    "locuteur_fr": "Vendeuse",
+    "fr": "Bonjour!{ATTENTE}",
     "_occurrences": 3
   },
   {
     "id": "E0.BIN:018:0023",
     "locuteur": "Clerk",
     "en": "Our store doesn't carry weapons...{SAUT}Is that all right?{ATTENTE}",
-    "locuteur_fr": "Vendeur",
+    "locuteur_fr": "Vendeuse",
     "fr": "Nous ne vendons pas d'armes...{SAUT}Cela vous convient?{ATTENTE}",
     "_occurrences": 2
   },

@@ -17,7 +17,7 @@
   {
     "id": "YOUEN.BIN:text:0455",
     "en": " What amazing pitch... Hey, are you{SAUT}really human?(*RESPONSE*)",
-    "fr": "Quelle justesse... Dis, t'es vraiment{SAUT}humaine?(*RESPONSE*)"
+    "fr": "Quelle justesse...{SAUT}Dis, t'es vraiment humaine?(*RESPONSE*)"
   },
   {
     "id": "YOUEN.BIN:text:0456",
@@ -128,7 +128,7 @@
   {
     "id": "YOUEN.BIN:text:0485",
     "en": "   Oh, are you scared now? Well, considering{SAUT}it's me you're dealing with, that's no{SAUT}surprise.(*RESPONSE*)",
-    "fr": "Oh, t'as peur, maintenant? Vu que c'est{SAUT}à moi que tu as affaire, ça n'a rien{SAUT}d'étonnant.(*RESPONSE*)"
+    "fr": "Oh, t'as peur, maintenant?{SAUT}Vu que c'est à moi que tu as affaire,{SAUT}ça n'a rien d'étonnant.(*RESPONSE*)"
   },
   {
     "id": "YOUEN.BIN:text:0486",
@@ -435,7 +435,7 @@
   {
     "id": "YOUEN.BIN:text:0571",
     "en": "  \"Heh,\" my ass! What's with that \"heh\"{SAUT}of yours!?(*RESPONSE*)",
-    "fr": "\"Héhé\", mon cul! C'est quoi, ce{SAUT}\"héhé\"!?(*RESPONSE*)"
+    "fr": "\"Héhé\", mon cul!{SAUT}C'est quoi, ce \"héhé\"!?(*RESPONSE*)"
   },
   {
     "id": "YOUEN.BIN:text:0572",

@@ -85,7 +85,7 @@
   {
     "id": "GAKI.BIN:text:0016",
     "en": " Damn girl, you're schemin' somethin',{SAUT}huh?(*RESPONSE*)",
-    "fr": "Purée, meuf, tu manigances un truc,{SAUT}hein?(*RESPONSE*)"
+    "fr": "Purée, meuf,{SAUT}tu manigances un truc, hein?(*RESPONSE*)"
   },
   {
     "id": "GAKI.BIN:text:0017",
@@ -430,7 +430,7 @@
   {
     "id": "GAKI.BIN:text:0088",
     "en": "   Gyahahaha! Gyahahaha!{SAUT}Bring it on!(*RESPONSE*)",
-    "fr": "Gyahahaha! Gyahahaha!{SAUT}Amène-toi!(*RESPONSE*)"
+    "fr": "Gyahahaha!{SAUT}Gyahahaha! Amène-toi!(*RESPONSE*)"
   },
   {
     "id": "GAKI.BIN:text:0089",

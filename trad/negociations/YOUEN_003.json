@@ -7,7 +7,7 @@
   {
     "id": "YOUEN.BIN:text:0204",
     "en": "I'll hand over my spell card... please,{SAUT}forgive me!(*OPTION*)",
-    "fr": "Je te remets ma carte de sort... pitié,{SAUT}pardonne-moi!(*OPTION*)"
+    "fr": "Je te remets ma carte de sort...{SAUT}pitié, pardonne-moi!(*OPTION*)"
   },
   {
     "id": "YOUEN.BIN:text:0205",
@@ -298,7 +298,7 @@
   {
     "id": "YOUEN.BIN:text:0262",
     "en": "Even if that's true, you're not supposed{SAUT}to say so yourself!(*RESPONSE*)",
-    "fr": "Même si c'est vrai, on ne le dit pas{SAUT}soi-même!(*RESPONSE*)",
+    "fr": "Même si c'est vrai,{SAUT}on ne le dit pas soi-même!(*RESPONSE*)",
     "_occurrences": 6
   },
   {
@@ -435,7 +435,7 @@
   {
     "id": "YOUEN.BIN:text:0294",
     "en": "   That voice... I can't believe it's coming{SAUT}from a human!(*RESPONSE*)",
-    "fr": "Cette voix... Dire qu'elle vient d'un{SAUT}humain!(*RESPONSE*)"
+    "fr": "Cette voix...{SAUT}Dire qu'elle vient d'un humain!(*RESPONSE*)"
   },
   {
     "id": "YOUEN.BIN:text:0295",

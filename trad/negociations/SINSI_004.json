@@ -34,7 +34,7 @@
   {
     "id": "SINSI.BIN:text:0337",
     "en": "   What do you have to fear now? Hahaha,{SAUT}allow me!(*RESPONSE*)",
-    "fr": "   Que craignez-vous donc? Hahaha,{SAUT}permettez!(*RESPONSE*)"
+    "fr": "   Que craignez-vous donc?{SAUT}Hahaha, permettez!(*RESPONSE*)"
   },
   {
     "id": "SINSI.BIN:text:0338",
@@ -205,7 +205,7 @@
   {
     "id": "SINSI.BIN:text:0371",
     "en": "{PAGE}But next time, be sure to explain{SAUT}yourself first.(*RESPONSE*)",
-    "fr": "{PAGE}Mais la prochaine fois, expliquez-vous{SAUT}d'abord.(*RESPONSE*)"
+    "fr": "{PAGE}Mais la prochaine fois,{SAUT}expliquez-vous d'abord.(*RESPONSE*)"
   },
   {
     "id": "SINSI.BIN:text:0372",

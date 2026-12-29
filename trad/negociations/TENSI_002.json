@@ -440,7 +440,7 @@
   {
     "id": "TENSI.BIN:text:0181",
     "en": "Th-That would be a sin... Get thee{SAUT}behind me!(*RESPONSE*)",
-    "fr": "C-Ce serait un péché... Arrière,{SAUT}tentateur!(*RESPONSE*)",
+    "fr": "C-Ce serait un péché...{SAUT}Arrière, tentateur!(*RESPONSE*)",
     "_occurrences": 2
   },
   {

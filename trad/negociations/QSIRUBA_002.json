@@ -92,7 +92,7 @@
   {
     "id": "QSIRUBA.BIN:text:0129",
     "en": "Eeeeeeeee! You-you make mesoirritated!{SAUT}Eeeeeeeee!(*RESPONSE*)",
-    "fr": "Iiiiiiiii! Tu-tu l'énervestellement!{SAUT}Iiiiiiiii!(*RESPONSE*)"
+    "fr": "Iiiiiiiii!{SAUT}Tu-tu l'énervestellement! Iiiiiiiii!(*RESPONSE*)"
   },
   {
     "id": "QSIRUBA.BIN:text:0130",
@@ -262,7 +262,7 @@
   {
     "id": "QSIRUBA.BIN:text:0163",
     "en": "Well th-th-thennn... Q willgiveyou{SAUT}thi-thissss!(*OPTION*)",
-    "fr": "Bon, al-al-lors... Q vatedonner{SAUT}ç-çaaaa!(*OPTION*)"
+    "fr": "Bon, al-al-lors...{SAUT}Q vatedonner ç-çaaaa!(*OPTION*)"
   },
   {
     "id": "QSIRUBA.BIN:text:0164",
@@ -292,7 +292,7 @@
   {
     "id": "QSIRUBA.BIN:text:0169",
     "en": "Q thinks y-you-you're boring! So she's{SAUT}gonnagosomewhere elssssse!(*OPTION*)",
-    "fr": "Q te trouve en-en-ennuyeux! Alors elle{SAUT}vaailleuuuurs!(*OPTION*)"
+    "fr": "Q te trouve en-en-ennuyeux!{SAUT}Alors elle vaailleuuuurs!(*OPTION*)"
   },
   {
     "id": "QSIRUBA.BIN:text:0170",
@@ -457,7 +457,7 @@
   {
     "id": "QSIRUBA.BIN:text:0202",
     "en": "   S-S-Sooo scaredddd... Q is ver-ver-very{SAUT}scareddddd!(*OPTION*)",
-    "fr": "   S-S-Siii peuuuur... Q a très-très-très{SAUT}peuuuuuur!(*OPTION*)"
+    "fr": "   S-S-Siii peuuuur...{SAUT}Q a très-très-très peuuuuuur!(*OPTION*)"
   },
   {
     "id": "QSIRUBA.BIN:text:0203",
@@ -492,7 +492,7 @@
   {
     "id": "QSIRUBA.BIN:text:0209",
     "en": "You-you're amazing, forahuman! Q is{SAUT}surprisedddd!(*OPTION*)",
-    "fr": "T-T'es incroyable, pourunhumain! Q est{SAUT}surpriiiise!(*OPTION*)"
+    "fr": "T-T'es incroyable, pourunhumain!{SAUT}Q est surpriiiise!(*OPTION*)"
   },
   {
     "id": "QSIRUBA.BIN:text:0210",

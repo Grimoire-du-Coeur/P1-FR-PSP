@@ -98,7 +98,7 @@
   {
     "id": "KOUMAN.BIN:text:0628",
     "en": "Silence! I'll prevent you from{SAUT}screaming!(*RESPONSE*)",
-    "fr": "Silence! Je t'empêcherai de{SAUT}crier!(*RESPONSE*)"
+    "fr": "Silence!{SAUT}Je t'empêcherai de crier!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0629",
@@ -133,7 +133,7 @@
   {
     "id": "KOUMAN.BIN:text:0635",
     "en": "  I am asking a question! Answer it{SAUT}immediately!(*RESPONSE*)",
-    "fr": "  Je pose une question! Réponds{SAUT}sur-le-champ!(*RESPONSE*)"
+    "fr": "  Je pose une question!{SAUT}Réponds sur-le-champ!(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0636",
@@ -253,7 +253,7 @@
   {
     "id": "KOUMAN.BIN:text:0660",
     "en": "Hmm... That's it? I was a fool for{SAUT}hoping.(*RESPONSE*)",
-    "fr": "Hmm... C'est tout? J'étais sot{SAUT}d'espérer.(*RESPONSE*)"
+    "fr": "Hmm... C'est tout?{SAUT}J'étais sot d'espérer.(*RESPONSE*)"
   },
   {
     "id": "KOUMAN.BIN:text:0661",

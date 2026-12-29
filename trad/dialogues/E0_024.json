@@ -172,7 +172,7 @@
     "locuteur": "Igor",
     "en": "I'm afraid you don't have enough (*TEXTBOX_PARAM,0700*)spell{SAUT}cards(*TEXTBOX_PARAM,0000*) to give birth to a new Persona.{ATTENTE}",
     "locuteur_fr": "Igor",
-    "fr": "Hélas, vos (*TEXTBOX_PARAM,0700*)cartes de{SAUT}sort(*TEXTBOX_PARAM,0000*) sont trop peu pour une Persona.{ATTENTE}",
+    "fr": "Hélas, il vous manque des (*TEXTBOX_PARAM,0700*)cartes{SAUT}de sort(*TEXTBOX_PARAM,0000*) pour créer une Persona.{ATTENTE}",
     "_occurrences": 47
   },
   {

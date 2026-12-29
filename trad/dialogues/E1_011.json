@@ -179,7 +179,7 @@
     "locuteur": "Elly",
     "en": "We need them to save the school. Do you{SAUT}have any idea what we're talking about?{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Il nous les faut pour sauver l'école.{SAUT}Sais-tu de quoi on parle au juste?{ATTENTE}"
+    "fr": "Il nous les faut pour sauver le lycée.{SAUT}Sais-tu de quoi on parle au juste?{ATTENTE}"
   },
   {
     "id": "E1.BIN:065:0026",
@@ -391,7 +391,7 @@
     "locuteur": "Ayase",
     "en": "Caaaan youuuu heaaaaar meeeee? Weee neeed{SAUT}aaaa shaaaard! Are you even awake!?{ATTENTE}",
     "locuteur_fr": "Ayase",
-    "fr": "Tuuu m'entennnds? Onnn veuut{SAUT}unnn eclaaaat! Tu es réveillée!?{ATTENTE}"
+    "fr": "Vouuus m'entennndez? Onnn veuut{SAUT}unnn fragmennnt! Vous dormez!?{ATTENTE}"
   },
   {
     "id": "E1.BIN:065:0059",

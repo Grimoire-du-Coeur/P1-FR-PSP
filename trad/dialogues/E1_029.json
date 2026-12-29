@@ -217,7 +217,7 @@
     "locuteur": "Elly",
     "en": "Ayase! Can't you think rationally for{SAUT}a change?{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Ayase! Tu peux pas réfléchir un peu,{SAUT}pour une fois?{ATTENTE}"
+    "fr": "Ayase! Tu ne peux pas réfléchir un{SAUT}peu, pour une fois?{ATTENTE}"
   },
   {
     "id": "E1.BIN:193:0008",
@@ -527,7 +527,7 @@
     "locuteur": "Elly",
     "en": "Is Ayase really in high school...?{ATTENTE}",
     "locuteur_fr": "Elly",
-    "fr": "Ayase est vraiment au lycée...?{ATTENTE}"
+    "fr": "Ayase est vraiment lycéenne...?{ATTENTE}"
   },
   {
     "id": "E1.BIN:196:0000",
